@@ -1,0 +1,2074 @@
+{
+  "control-011222334": [
+    true,
+    true
+  ],
+  "order-001122334": [
+    false,
+    true
+  ],
+  "order-001122343": [
+    false,
+    true
+  ],
+  "order-001122433": [
+    false,
+    false
+  ],
+  "order-001123234": [
+    false,
+    true
+  ],
+  "order-001123243": [
+    false,
+    true
+  ],
+  "order-001123324": [
+    false,
+    false
+  ],
+  "order-001123342": [
+    false,
+    false
+  ],
+  "order-001123423": [
+    false,
+    false
+  ],
+  "order-001123432": [
+    false,
+    false
+  ],
+  "order-001124233": [
+    false,
+    false
+  ],
+  "order-001124323": [
+    false,
+    false
+  ],
+  "order-001124332": [
+    false,
+    false
+  ],
+  "order-001142233": [
+    false,
+    false
+  ],
+  "order-001142323": [
+    false,
+    false
+  ],
+  "order-001142332": [
+    false,
+    false
+  ],
+  "order-001212334": [
+    false,
+    true
+  ],
+  "order-001212343": [
+    false,
+    true
+  ],
+  "order-001212433": [
+    false,
+    false
+  ],
+  "order-001213234": [
+    false,
+    true
+  ],
+  "order-001213243": [
+    false,
+    true
+  ],
+  "order-001213324": [
+    false,
+    false
+  ],
+  "order-001213342": [
+    false,
+    false
+  ],
+  "order-001213423": [
+    false,
+    false
+  ],
+  "order-001213432": [
+    false,
+    false
+  ],
+  "order-001214233": [
+    false,
+    false
+  ],
+  "order-001214323": [
+    false,
+    false
+  ],
+  "order-001214332": [
+    false,
+    false
+  ],
+  "order-001221334": [
+    false,
+    false
+  ],
+  "order-001221343": [
+    false,
+    false
+  ],
+  "order-001221433": [
+    false,
+    false
+  ],
+  "order-001223134": [
+    false,
+    false
+  ],
+  "order-001223143": [
+    false,
+    false
+  ],
+  "order-001223314": [
+    false,
+    false
+  ],
+  "order-001223341": [
+    false,
+    false
+  ],
+  "order-001223413": [
+    false,
+    false
+  ],
+  "order-001223431": [
+    false,
+    false
+  ],
+  "order-001224133": [
+    false,
+    false
+  ],
+  "order-001224313": [
+    false,
+    false
+  ],
+  "order-001224331": [
+    false,
+    false
+  ],
+  "order-001231234": [
+    false,
+    true
+  ],
+  "order-001231243": [
+    false,
+    false
+  ],
+  "order-001231324": [
+    false,
+    false
+  ],
+  "order-001231342": [
+    false,
+    false
+  ],
+  "order-001231423": [
+    false,
+    false
+  ],
+  "order-001231432": [
+    false,
+    false
+  ],
+  "order-001232134": [
+    false,
+    false
+  ],
+  "order-001232143": [
+    false,
+    false
+  ],
+  "order-001232314": [
+    false,
+    false
+  ],
+  "order-001232341": [
+    false,
+    false
+  ],
+  "order-001232413": [
+    false,
+    false
+  ],
+  "order-001232431": [
+    false,
+    false
+  ],
+  "order-001233124": [
+    false,
+    false
+  ],
+  "order-001233142": [
+    false,
+    false
+  ],
+  "order-001233214": [
+    false,
+    false
+  ],
+  "order-001233241": [
+    false,
+    false
+  ],
+  "order-001233412": [
+    false,
+    false
+  ],
+  "order-001233421": [
+    false,
+    false
+  ],
+  "order-001234123": [
+    false,
+    false
+  ],
+  "order-001234132": [
+    false,
+    false
+  ],
+  "order-001234213": [
+    false,
+    false
+  ],
+  "order-001234231": [
+    false,
+    false
+  ],
+  "order-001234312": [
+    false,
+    false
+  ],
+  "order-001234321": [
+    false,
+    false
+  ],
+  "order-001241233": [
+    false,
+    false
+  ],
+  "order-001241323": [
+    false,
+    false
+  ],
+  "order-001241332": [
+    false,
+    false
+  ],
+  "order-001242133": [
+    false,
+    false
+  ],
+  "order-001242313": [
+    false,
+    false
+  ],
+  "order-001242331": [
+    false,
+    false
+  ],
+  "order-001243123": [
+    false,
+    false
+  ],
+  "order-001243132": [
+    false,
+    false
+  ],
+  "order-001243213": [
+    false,
+    false
+  ],
+  "order-001243231": [
+    false,
+    false
+  ],
+  "order-001243312": [
+    false,
+    false
+  ],
+  "order-001243321": [
+    false,
+    false
+  ],
+  "order-001412323": [
+    false,
+    false
+  ],
+  "order-001412332": [
+    false,
+    false
+  ],
+  "order-001421323": [
+    false,
+    false
+  ],
+  "order-001421332": [
+    false,
+    false
+  ],
+  "order-001422313": [
+    false,
+    false
+  ],
+  "order-001422331": [
+    false,
+    false
+  ],
+  "order-001423123": [
+    false,
+    false
+  ],
+  "order-001423132": [
+    false,
+    false
+  ],
+  "order-001423213": [
+    false,
+    false
+  ],
+  "order-001423231": [
+    false,
+    false
+  ],
+  "order-001423312": [
+    false,
+    false
+  ],
+  "order-001423321": [
+    false,
+    false
+  ],
+  "order-004112323": [
+    false,
+    false
+  ],
+  "order-004112332": [
+    false,
+    false
+  ],
+  "order-004121323": [
+    false,
+    false
+  ],
+  "order-004121332": [
+    false,
+    false
+  ],
+  "order-004122313": [
+    false,
+    false
+  ],
+  "order-004122331": [
+    false,
+    false
+  ],
+  "order-004123123": [
+    false,
+    false
+  ],
+  "order-004123132": [
+    false,
+    false
+  ],
+  "order-004123213": [
+    false,
+    false
+  ],
+  "order-004123231": [
+    false,
+    false
+  ],
+  "order-004123312": [
+    false,
+    false
+  ],
+  "order-004123321": [
+    false,
+    false
+  ],
+  "order-010122334": [
+    false,
+    true
+  ],
+  "order-010122343": [
+    false,
+    true
+  ],
+  "order-010123234": [
+    false,
+    true
+  ],
+  "order-010123243": [
+    false,
+    true
+  ],
+  "order-010123324": [
+    false,
+    false
+  ],
+  "order-010123342": [
+    false,
+    false
+  ],
+  "order-010123423": [
+    false,
+    false
+  ],
+  "order-010123432": [
+    false,
+    false
+  ],
+  "order-010124323": [
+    false,
+    false
+  ],
+  "order-010124332": [
+    false,
+    false
+  ],
+  "order-010142323": [
+    false,
+    false
+  ],
+  "order-010142332": [
+    false,
+    false
+  ],
+  "order-010212334": [
+    false,
+    true
+  ],
+  "order-010212343": [
+    false,
+    true
+  ],
+  "order-010213234": [
+    false,
+    true
+  ],
+  "order-010213243": [
+    false,
+    true
+  ],
+  "order-010213324": [
+    false,
+    false
+  ],
+  "order-010213342": [
+    false,
+    false
+  ],
+  "order-010213423": [
+    false,
+    false
+  ],
+  "order-010213432": [
+    false,
+    false
+  ],
+  "order-010214323": [
+    false,
+    false
+  ],
+  "order-010214332": [
+    false,
+    false
+  ],
+  "order-010221334": [
+    false,
+    true
+  ],
+  "order-010221343": [
+    false,
+    true
+  ],
+  "order-010223134": [
+    false,
+    true
+  ],
+  "order-010223143": [
+    false,
+    true
+  ],
+  "order-010223314": [
+    false,
+    true
+  ],
+  "order-010223341": [
+    false,
+    true
+  ],
+  "order-010223413": [
+    false,
+    true
+  ],
+  "order-010223431": [
+    false,
+    true
+  ],
+  "order-010224313": [
+    false,
+    false
+  ],
+  "order-010224331": [
+    false,
+    false
+  ],
+  "order-010231234": [
+    false,
+    true
+  ],
+  "order-010231243": [
+    false,
+    true
+  ],
+  "order-010231324": [
+    false,
+    false
+  ],
+  "order-010231342": [
+    false,
+    false
+  ],
+  "order-010231423": [
+    false,
+    false
+  ],
+  "order-010231432": [
+    false,
+    false
+  ],
+  "order-010232134": [
+    false,
+    true
+  ],
+  "order-010232143": [
+    false,
+    true
+  ],
+  "order-010232314": [
+    false,
+    true
+  ],
+  "order-010232341": [
+    false,
+    true
+  ],
+  "order-010232413": [
+    false,
+    true
+  ],
+  "order-010232431": [
+    false,
+    true
+  ],
+  "order-010233124": [
+    false,
+    false
+  ],
+  "order-010233142": [
+    false,
+    false
+  ],
+  "order-010233214": [
+    false,
+    false
+  ],
+  "order-010233241": [
+    false,
+    false
+  ],
+  "order-010233412": [
+    false,
+    false
+  ],
+  "order-010233421": [
+    false,
+    false
+  ],
+  "order-010234123": [
+    false,
+    false
+  ],
+  "order-010234132": [
+    false,
+    false
+  ],
+  "order-010234213": [
+    false,
+    false
+  ],
+  "order-010234231": [
+    false,
+    false
+  ],
+  "order-010234312": [
+    false,
+    false
+  ],
+  "order-010234321": [
+    false,
+    false
+  ],
+  "order-010241323": [
+    false,
+    false
+  ],
+  "order-010241332": [
+    false,
+    false
+  ],
+  "order-010242313": [
+    false,
+    false
+  ],
+  "order-010242331": [
+    false,
+    false
+  ],
+  "order-010243123": [
+    false,
+    false
+  ],
+  "order-010243132": [
+    false,
+    false
+  ],
+  "order-010243213": [
+    false,
+    false
+  ],
+  "order-010243231": [
+    false,
+    false
+  ],
+  "order-010243312": [
+    false,
+    false
+  ],
+  "order-010243321": [
+    false,
+    false
+  ],
+  "order-010412332": [
+    false,
+    false
+  ],
+  "order-010421332": [
+    false,
+    false
+  ],
+  "order-010422331": [
+    false,
+    false
+  ],
+  "order-010423123": [
+    false,
+    false
+  ],
+  "order-010423132": [
+    false,
+    false
+  ],
+  "order-010423213": [
+    false,
+    false
+  ],
+  "order-010423231": [
+    false,
+    false
+  ],
+  "order-010423312": [
+    false,
+    false
+  ],
+  "order-010423321": [
+    false,
+    false
+  ],
+  "order-011022334": [
+    false,
+    true
+  ],
+  "order-011022343": [
+    false,
+    true
+  ],
+  "order-011023234": [
+    false,
+    true
+  ],
+  "order-011023243": [
+    false,
+    true
+  ],
+  "order-011023324": [
+    false,
+    false
+  ],
+  "order-011023342": [
+    false,
+    false
+  ],
+  "order-011023423": [
+    false,
+    false
+  ],
+  "order-011023432": [
+    false,
+    false
+  ],
+  "order-011024332": [
+    false,
+    false
+  ],
+  "order-011042332": [
+    false,
+    false
+  ],
+  "order-011202334": [
+    false,
+    true
+  ],
+  "order-011202343": [
+    false,
+    true
+  ],
+  "order-011203234": [
+    false,
+    true
+  ],
+  "order-011203243": [
+    false,
+    true
+  ],
+  "order-011203324": [
+    false,
+    false
+  ],
+  "order-011203342": [
+    false,
+    false
+  ],
+  "order-011203423": [
+    false,
+    false
+  ],
+  "order-011203432": [
+    false,
+    false
+  ],
+  "order-011204332": [
+    false,
+    false
+  ],
+  "order-011220334": [
+    false,
+    true
+  ],
+  "order-011220343": [
+    false,
+    true
+  ],
+  "order-011223034": [
+    false,
+    true
+  ],
+  "order-011223043": [
+    false,
+    true
+  ],
+  "order-011223304": [
+    false,
+    true
+  ],
+  "order-011223340": [
+    false,
+    true
+  ],
+  "order-011223403": [
+    false,
+    true
+  ],
+  "order-011223430": [
+    false,
+    true
+  ],
+  "order-011224330": [
+    false,
+    false
+  ],
+  "order-011230234": [
+    false,
+    true
+  ],
+  "order-011230243": [
+    false,
+    true
+  ],
+  "order-011230324": [
+    false,
+    false
+  ],
+  "order-011230342": [
+    false,
+    false
+  ],
+  "order-011230423": [
+    false,
+    false
+  ],
+  "order-011230432": [
+    false,
+    false
+  ],
+  "order-011232034": [
+    false,
+    true
+  ],
+  "order-011232043": [
+    false,
+    true
+  ],
+  "order-011232304": [
+    false,
+    true
+  ],
+  "order-011232340": [
+    false,
+    true
+  ],
+  "order-011232403": [
+    false,
+    true
+  ],
+  "order-011232430": [
+    false,
+    true
+  ],
+  "order-011233024": [
+    false,
+    false
+  ],
+  "order-011233042": [
+    false,
+    false
+  ],
+  "order-011233204": [
+    false,
+    false
+  ],
+  "order-011233240": [
+    false,
+    false
+  ],
+  "order-011233402": [
+    false,
+    false
+  ],
+  "order-011233420": [
+    false,
+    false
+  ],
+  "order-011234023": [
+    false,
+    false
+  ],
+  "order-011234032": [
+    false,
+    false
+  ],
+  "order-011234203": [
+    false,
+    false
+  ],
+  "order-011234230": [
+    false,
+    false
+  ],
+  "order-011234302": [
+    false,
+    false
+  ],
+  "order-011234320": [
+    false,
+    false
+  ],
+  "order-011240332": [
+    false,
+    false
+  ],
+  "order-011242330": [
+    false,
+    false
+  ],
+  "order-011243023": [
+    false,
+    false
+  ],
+  "order-011243032": [
+    false,
+    false
+  ],
+  "order-011243203": [
+    false,
+    false
+  ],
+  "order-011243230": [
+    false,
+    false
+  ],
+  "order-011243302": [
+    false,
+    false
+  ],
+  "order-011243320": [
+    false,
+    false
+  ],
+  "order-011423023": [
+    false,
+    false
+  ],
+  "order-011423032": [
+    false,
+    false
+  ],
+  "order-011423203": [
+    false,
+    false
+  ],
+  "order-011423230": [
+    false,
+    false
+  ],
+  "order-011423302": [
+    false,
+    false
+  ],
+  "order-011423320": [
+    false,
+    false
+  ],
+  "order-012012334": [
+    false,
+    true
+  ],
+  "order-012012343": [
+    false,
+    true
+  ],
+  "order-012013234": [
+    false,
+    true
+  ],
+  "order-012013243": [
+    false,
+    true
+  ],
+  "order-012013324": [
+    false,
+    false
+  ],
+  "order-012013342": [
+    false,
+    false
+  ],
+  "order-012013423": [
+    false,
+    false
+  ],
+  "order-012013432": [
+    false,
+    false
+  ],
+  "order-012021334": [
+    false,
+    true
+  ],
+  "order-012021343": [
+    false,
+    true
+  ],
+  "order-012023134": [
+    false,
+    true
+  ],
+  "order-012023143": [
+    false,
+    true
+  ],
+  "order-012023314": [
+    false,
+    true
+  ],
+  "order-012023341": [
+    false,
+    true
+  ],
+  "order-012023413": [
+    false,
+    true
+  ],
+  "order-012023431": [
+    false,
+    true
+  ],
+  "order-012031234": [
+    false,
+    true
+  ],
+  "order-012031243": [
+    false,
+    true
+  ],
+  "order-012031324": [
+    false,
+    true
+  ],
+  "order-012031342": [
+    false,
+    false
+  ],
+  "order-012031423": [
+    false,
+    false
+  ],
+  "order-012031432": [
+    false,
+    false
+  ],
+  "order-012032134": [
+    false,
+    true
+  ],
+  "order-012032143": [
+    false,
+    true
+  ],
+  "order-012032314": [
+    false,
+    true
+  ],
+  "order-012032341": [
+    false,
+    true
+  ],
+  "order-012032413": [
+    false,
+    true
+  ],
+  "order-012032431": [
+    false,
+    true
+  ],
+  "order-012033124": [
+    false,
+    true
+  ],
+  "order-012033142": [
+    false,
+    false
+  ],
+  "order-012033214": [
+    false,
+    true
+  ],
+  "order-012033241": [
+    false,
+    false
+  ],
+  "order-012033412": [
+    false,
+    true
+  ],
+  "order-012033421": [
+    false,
+    true
+  ],
+  "order-012034123": [
+    false,
+    true
+  ],
+  "order-012034132": [
+    false,
+    true
+  ],
+  "order-012034213": [
+    false,
+    true
+  ],
+  "order-012034231": [
+    false,
+    true
+  ],
+  "order-012034312": [
+    false,
+    true
+  ],
+  "order-012034321": [
+    false,
+    true
+  ],
+  "order-012043123": [
+    false,
+    false
+  ],
+  "order-012043132": [
+    false,
+    false
+  ],
+  "order-012043213": [
+    false,
+    false
+  ],
+  "order-012043231": [
+    false,
+    false
+  ],
+  "order-012043312": [
+    false,
+    false
+  ],
+  "order-012043321": [
+    false,
+    false
+  ],
+  "order-012102334": [
+    false,
+    true
+  ],
+  "order-012102343": [
+    false,
+    true
+  ],
+  "order-012103234": [
+    false,
+    true
+  ],
+  "order-012103243": [
+    false,
+    true
+  ],
+  "order-012103324": [
+    false,
+    false
+  ],
+  "order-012103342": [
+    false,
+    false
+  ],
+  "order-012103423": [
+    false,
+    false
+  ],
+  "order-012103432": [
+    false,
+    false
+  ],
+  "order-012120334": [
+    false,
+    true
+  ],
+  "order-012120343": [
+    false,
+    true
+  ],
+  "order-012123034": [
+    false,
+    true
+  ],
+  "order-012123043": [
+    false,
+    true
+  ],
+  "order-012123304": [
+    false,
+    true
+  ],
+  "order-012123340": [
+    false,
+    true
+  ],
+  "order-012123403": [
+    false,
+    true
+  ],
+  "order-012123430": [
+    false,
+    true
+  ],
+  "order-012130234": [
+    false,
+    true
+  ],
+  "order-012130243": [
+    false,
+    true
+  ],
+  "order-012130324": [
+    false,
+    true
+  ],
+  "order-012130342": [
+    false,
+    false
+  ],
+  "order-012130423": [
+    false,
+    false
+  ],
+  "order-012130432": [
+    false,
+    false
+  ],
+  "order-012132034": [
+    false,
+    true
+  ],
+  "order-012132043": [
+    false,
+    true
+  ],
+  "order-012132304": [
+    false,
+    true
+  ],
+  "order-012132340": [
+    false,
+    true
+  ],
+  "order-012132403": [
+    false,
+    true
+  ],
+  "order-012132430": [
+    false,
+    true
+  ],
+  "order-012133024": [
+    false,
+    true
+  ],
+  "order-012133042": [
+    false,
+    false
+  ],
+  "order-012133204": [
+    false,
+    true
+  ],
+  "order-012133240": [
+    false,
+    false
+  ],
+  "order-012133402": [
+    false,
+    true
+  ],
+  "order-012133420": [
+    false,
+    true
+  ],
+  "order-012134023": [
+    false,
+    true
+  ],
+  "order-012134032": [
+    false,
+    true
+  ],
+  "order-012134203": [
+    false,
+    true
+  ],
+  "order-012134230": [
+    false,
+    true
+  ],
+  "order-012134302": [
+    false,
+    true
+  ],
+  "order-012134320": [
+    false,
+    true
+  ],
+  "order-012143032": [
+    false,
+    false
+  ],
+  "order-012143230": [
+    false,
+    false
+  ],
+  "order-012143302": [
+    false,
+    false
+  ],
+  "order-012143320": [
+    false,
+    false
+  ],
+  "order-012201334": [
+    false,
+    true
+  ],
+  "order-012201343": [
+    false,
+    true
+  ],
+  "order-012203134": [
+    false,
+    true
+  ],
+  "order-012203143": [
+    false,
+    true
+  ],
+  "order-012203314": [
+    false,
+    false
+  ],
+  "order-012203341": [
+    false,
+    false
+  ],
+  "order-012203413": [
+    false,
+    false
+  ],
+  "order-012203431": [
+    false,
+    false
+  ],
+  "order-012210334": [
+    false,
+    true
+  ],
+  "order-012210343": [
+    false,
+    true
+  ],
+  "order-012213034": [
+    false,
+    true
+  ],
+  "order-012213043": [
+    false,
+    true
+  ],
+  "order-012213304": [
+    false,
+    false
+  ],
+  "order-012213340": [
+    false,
+    false
+  ],
+  "order-012213403": [
+    false,
+    false
+  ],
+  "order-012213430": [
+    false,
+    false
+  ],
+  "order-012230134": [
+    false,
+    true
+  ],
+  "order-012230143": [
+    false,
+    true
+  ],
+  "order-012230314": [
+    false,
+    true
+  ],
+  "order-012230341": [
+    false,
+    false
+  ],
+  "order-012230413": [
+    false,
+    false
+  ],
+  "order-012230431": [
+    false,
+    false
+  ],
+  "order-012231034": [
+    false,
+    true
+  ],
+  "order-012231043": [
+    false,
+    true
+  ],
+  "order-012231304": [
+    false,
+    true
+  ],
+  "order-012231340": [
+    false,
+    false
+  ],
+  "order-012231403": [
+    false,
+    false
+  ],
+  "order-012231430": [
+    false,
+    false
+  ],
+  "order-012233014": [
+    false,
+    true
+  ],
+  "order-012233041": [
+    false,
+    false
+  ],
+  "order-012233104": [
+    false,
+    true
+  ],
+  "order-012233140": [
+    false,
+    false
+  ],
+  "order-012233401": [
+    false,
+    true
+  ],
+  "order-012233410": [
+    false,
+    true
+  ],
+  "order-012234013": [
+    false,
+    true
+  ],
+  "order-012234031": [
+    false,
+    true
+  ],
+  "order-012234103": [
+    false,
+    true
+  ],
+  "order-012234130": [
+    false,
+    true
+  ],
+  "order-012234301": [
+    false,
+    true
+  ],
+  "order-012234310": [
+    false,
+    true
+  ],
+  "order-012243301": [
+    false,
+    false
+  ],
+  "order-012243310": [
+    false,
+    false
+  ],
+  "order-012301234": [
+    false,
+    true
+  ],
+  "order-012301243": [
+    false,
+    true
+  ],
+  "order-012301324": [
+    false,
+    true
+  ],
+  "order-012301342": [
+    false,
+    false
+  ],
+  "order-012301423": [
+    false,
+    false
+  ],
+  "order-012301432": [
+    false,
+    false
+  ],
+  "order-012302134": [
+    false,
+    true
+  ],
+  "order-012302143": [
+    false,
+    true
+  ],
+  "order-012302314": [
+    false,
+    true
+  ],
+  "order-012302341": [
+    false,
+    false
+  ],
+  "order-012302413": [
+    false,
+    false
+  ],
+  "order-012302431": [
+    false,
+    false
+  ],
+  "order-012303124": [
+    false,
+    true
+  ],
+  "order-012303142": [
+    false,
+    false
+  ],
+  "order-012303214": [
+    false,
+    true
+  ],
+  "order-012303241": [
+    false,
+    false
+  ],
+  "order-012303412": [
+    false,
+    true
+  ],
+  "order-012303421": [
+    false,
+    true
+  ],
+  "order-012304123": [
+    false,
+    true
+  ],
+  "order-012304132": [
+    false,
+    true
+  ],
+  "order-012304213": [
+    false,
+    true
+  ],
+  "order-012304231": [
+    false,
+    true
+  ],
+  "order-012304312": [
+    false,
+    true
+  ],
+  "order-012304321": [
+    false,
+    true
+  ],
+  "order-012310234": [
+    false,
+    true
+  ],
+  "order-012310243": [
+    false,
+    true
+  ],
+  "order-012310324": [
+    false,
+    true
+  ],
+  "order-012310342": [
+    false,
+    false
+  ],
+  "order-012310423": [
+    false,
+    false
+  ],
+  "order-012310432": [
+    false,
+    false
+  ],
+  "order-012312034": [
+    false,
+    true
+  ],
+  "order-012312043": [
+    false,
+    true
+  ],
+  "order-012312304": [
+    false,
+    true
+  ],
+  "order-012312340": [
+    false,
+    true
+  ],
+  "order-012312403": [
+    false,
+    false
+  ],
+  "order-012312430": [
+    false,
+    false
+  ],
+  "order-012313024": [
+    false,
+    true
+  ],
+  "order-012313042": [
+    false,
+    false
+  ],
+  "order-012313204": [
+    false,
+    true
+  ],
+  "order-012313240": [
+    false,
+    false
+  ],
+  "order-012313402": [
+    false,
+    true
+  ],
+  "order-012313420": [
+    false,
+    true
+  ],
+  "order-012314023": [
+    false,
+    true
+  ],
+  "order-012314032": [
+    false,
+    true
+  ],
+  "order-012314203": [
+    false,
+    true
+  ],
+  "order-012314230": [
+    false,
+    true
+  ],
+  "order-012314302": [
+    false,
+    true
+  ],
+  "order-012314320": [
+    false,
+    true
+  ],
+  "order-012320134": [
+    false,
+    true
+  ],
+  "order-012320143": [
+    false,
+    true
+  ],
+  "order-012320314": [
+    false,
+    true
+  ],
+  "order-012320341": [
+    false,
+    false
+  ],
+  "order-012320413": [
+    false,
+    false
+  ],
+  "order-012320431": [
+    false,
+    false
+  ],
+  "order-012321034": [
+    false,
+    true
+  ],
+  "order-012321043": [
+    false,
+    true
+  ],
+  "order-012321304": [
+    false,
+    true
+  ],
+  "order-012321340": [
+    false,
+    false
+  ],
+  "order-012321403": [
+    false,
+    false
+  ],
+  "order-012321430": [
+    false,
+    false
+  ],
+  "order-012323014": [
+    false,
+    true
+  ],
+  "order-012323041": [
+    false,
+    false
+  ],
+  "order-012323104": [
+    false,
+    true
+  ],
+  "order-012323140": [
+    false,
+    false
+  ],
+  "order-012323401": [
+    false,
+    true
+  ],
+  "order-012323410": [
+    false,
+    true
+  ],
+  "order-012324013": [
+    false,
+    true
+  ],
+  "order-012324031": [
+    false,
+    true
+  ],
+  "order-012324103": [
+    false,
+    true
+  ],
+  "order-012324130": [
+    false,
+    true
+  ],
+  "order-012324301": [
+    false,
+    true
+  ],
+  "order-012324310": [
+    false,
+    true
+  ],
+  "order-012330124": [
+    false,
+    false
+  ],
+  "order-012330142": [
+    false,
+    false
+  ],
+  "order-012330214": [
+    false,
+    false
+  ],
+  "order-012330241": [
+    false,
+    false
+  ],
+  "order-012330412": [
+    false,
+    false
+  ],
+  "order-012330421": [
+    false,
+    false
+  ],
+  "order-012331024": [
+    false,
+    false
+  ],
+  "order-012331042": [
+    false,
+    false
+  ],
+  "order-012331204": [
+    false,
+    false
+  ],
+  "order-012331240": [
+    false,
+    false
+  ],
+  "order-012331402": [
+    false,
+    false
+  ],
+  "order-012331420": [
+    false,
+    false
+  ],
+  "order-012332014": [
+    false,
+    false
+  ],
+  "order-012332041": [
+    false,
+    false
+  ],
+  "order-012332104": [
+    false,
+    false
+  ],
+  "order-012332140": [
+    false,
+    false
+  ],
+  "order-012332401": [
+    false,
+    false
+  ],
+  "order-012332410": [
+    false,
+    false
+  ],
+  "order-012334012": [
+    false,
+    false
+  ],
+  "order-012334021": [
+    false,
+    false
+  ],
+  "order-012334102": [
+    false,
+    false
+  ],
+  "order-012334120": [
+    false,
+    false
+  ],
+  "order-012334201": [
+    false,
+    false
+  ],
+  "order-012334210": [
+    false,
+    false
+  ],
+  "order-012340123": [
+    true,
+    false
+  ],
+  "order-012340132": [
+    true,
+    false
+  ],
+  "order-012340213": [
+    true,
+    false
+  ],
+  "order-012340231": [
+    true,
+    false
+  ],
+  "order-012340312": [
+    true,
+    false
+  ],
+  "order-012340321": [
+    true,
+    false
+  ],
+  "order-012341032": [
+    true,
+    false
+  ],
+  "order-012341230": [
+    true,
+    false
+  ],
+  "order-012341302": [
+    true,
+    false
+  ],
+  "order-012341320": [
+    true,
+    false
+  ],
+  "order-012342301": [
+    true,
+    false
+  ],
+  "order-012342310": [
+    true,
+    false
+  ],
+  "order-012343012": [
+    false,
+    false
+  ],
+  "order-012343021": [
+    false,
+    false
+  ],
+  "order-012343120": [
+    false,
+    false
+  ],
+  "order-012343201": [
+    false,
+    false
+  ],
+  "order-012343210": [
+    false,
+    false
+  ],
+  "slice-0-00": false,
+  "slice-0-01": false,
+  "slice-0-02": false,
+  "slice-0-03": false,
+  "slice-0-04": false,
+  "slice-0-05": false,
+  "slice-0-06": false,
+  "slice-0-07": true,
+  "slice-0-08": false,
+  "slice-0-09": false,
+  "slice-0-10": false,
+  "slice-0-11": true,
+  "slice-0-12": false,
+  "slice-0-13": true,
+  "slice-0-14": true,
+  "slice-0-15": true,
+  "slice-0-16": false,
+  "slice-0-17": false,
+  "slice-0-18": false,
+  "slice-0-19": true,
+  "slice-0-20": false,
+  "slice-0-21": true,
+  "slice-0-22": true,
+  "slice-0-23": true,
+  "slice-0-24": false,
+  "slice-0-25": true,
+  "slice-0-26": true,
+  "slice-0-27": true,
+  "slice-0-28": true,
+  "slice-0-29": true,
+  "slice-0-30": true,
+  "slice-0-31": true,
+  "slice-1-00": false,
+  "slice-1-01": false,
+  "slice-1-02": false,
+  "slice-1-03": true,
+  "slice-1-04": false,
+  "slice-1-05": true,
+  "slice-1-06": true,
+  "slice-1-07": true,
+  "slice-1-08": false,
+  "slice-1-09": true,
+  "slice-1-10": true,
+  "slice-1-11": true,
+  "slice-1-12": true,
+  "slice-1-13": true,
+  "slice-1-14": true,
+  "slice-1-15": true,
+  "slice-1-16": false,
+  "slice-1-17": true,
+  "slice-1-18": true,
+  "slice-1-19": true,
+  "slice-1-20": true,
+  "slice-1-21": true,
+  "slice-1-22": true,
+  "slice-1-23": true,
+  "slice-1-24": true,
+  "slice-1-25": true,
+  "slice-1-26": true,
+  "slice-1-27": true,
+  "slice-1-28": true,
+  "slice-1-29": true,
+  "slice-1-30": true,
+  "slice-1-31": true,
+  "slice-2-00": false,
+  "slice-2-01": true,
+  "slice-2-02": true,
+  "slice-2-03": true,
+  "slice-2-04": true,
+  "slice-2-05": true,
+  "slice-2-06": true,
+  "slice-2-07": true,
+  "slice-2-08": true,
+  "slice-2-09": true,
+  "slice-2-10": true,
+  "slice-2-11": true,
+  "slice-2-12": true,
+  "slice-2-13": true,
+  "slice-2-14": true,
+  "slice-2-15": true,
+  "slice-2-16": true,
+  "slice-2-17": true,
+  "slice-2-18": true,
+  "slice-2-19": true,
+  "slice-2-20": true,
+  "slice-2-21": true,
+  "slice-2-22": true,
+  "slice-2-23": true,
+  "slice-2-24": true,
+  "slice-2-25": true,
+  "slice-2-26": true,
+  "slice-2-27": true,
+  "slice-2-28": true,
+  "slice-2-29": true,
+  "slice-2-30": true,
+  "slice-2-31": true,
+  "slice-3-00": true,
+  "slice-3-01": true,
+  "slice-3-02": true,
+  "slice-3-03": true,
+  "slice-3-04": true,
+  "slice-3-05": true,
+  "slice-3-06": true,
+  "slice-3-07": true,
+  "slice-3-08": true,
+  "slice-3-09": true,
+  "slice-3-10": true,
+  "slice-3-11": true,
+  "slice-3-12": true,
+  "slice-3-13": true,
+  "slice-3-14": true,
+  "slice-3-15": true,
+  "slice-3-16": true,
+  "slice-3-17": true,
+  "slice-3-18": true,
+  "slice-3-19": true,
+  "slice-3-20": true,
+  "slice-3-21": true,
+  "slice-3-22": true,
+  "slice-3-23": true,
+  "slice-3-24": true,
+  "slice-3-25": true,
+  "slice-3-26": true,
+  "slice-3-27": true,
+  "slice-3-28": true,
+  "slice-3-29": true,
+  "slice-3-30": true,
+  "slice-3-31": true
+}

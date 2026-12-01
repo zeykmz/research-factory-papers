@@ -10,6 +10,16 @@
       "submission_status": "READY_FOR_SUBMISSION",
       "journal_submission": "NOT_SUBMITTED",
       "human_author_authorization": "CHECK_REQUIRED"
+    },
+    {
+      "slug": "five-bounded-input-multiplicities",
+      "version": "v1",
+      "title": "Threshold networks with five bounded input multiplicities",
+      "path": "papers/five-bounded-input-multiplicities/v1",
+      "status": "PUBLIC_PREPRINT",
+      "submission_status": "READY_FOR_SUBMISSION",
+      "journal_submission": "NOT_SUBMITTED",
+      "human_author_authorization": "CHECK_REQUIRED"
     }
   ]
 }

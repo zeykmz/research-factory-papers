@@ -1,0 +1,524 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs}
+\usepackage[margin=1.03in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Thr}{\mathsf{T}}
+\newcommand{\bits}{\{0,1\}}
+\title{Threshold networks with five bounded input multiplicities\thanks{Author-prepared preprint for the \href{https://github.com/zeykmz/research-factory-papers/tree/main/papers/five-bounded-input-multiplicities/v1}{Research Factory Papers archive}, public edition v1.}}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Suppose that four Boolean inputs may each control two contacts and a fifth may control only one. In a directed acyclic two-terminal network with free wires, the $k$-of-$n$ threshold is realizable under these bounds exactly when $k\leq3$ or $k\geq n-1$, for $n\geq5$. Eight contacts per additional input suffice throughout the feasible range. The distinction at threshold three comes from the order of the nine bounded contacts. A word realizes three-of-five precisely when it consists of two permutations of the four repeated labels separated by the singleton, and the two neighbors of the singleton differ. No such split word realizes four-of-five, even with completely different wiring. For a single forward-moving token controlled by one gap at a time, threshold three is also excluded in the interior range. We determine the two minimal capacity profiles for three-of-five in this latter model and separate hard capacity bounds from all nonnegative linear price tests. The proofs distinguish structural arguments from the finite computations used for the chronological lower bound.
+\end{abstract}
+
+\section{The resource and the two models}
+Threshold synthesis usually asks how many copies of input-controlled contacts a circuit needs in total. A nine-contact implementation is optimal for majority on five inputs~\cite{markov1962}. Suppose four relays can each supply two contacts and the fifth supplies one. The total is still nine. Can an optimal circuit be built with exactly this inventory? Can the same ordered inventory serve a second threshold if the wires are changed? These questions arise even with identical prices for all contacts. They test which input a physical contact must read.
+
+Write $\Thr_{k,n}(S)=[|S|\geq k]$, where $S$ is the set of live labels in $[n]$. Here $1\leq k\leq n$. A \emph{static network} is a finite directed acyclic graph with source $s$ and sink $t$. Each arc is either always enabled (a free wire) or enabled by a single positive label (a contact). The output is one if the enabled arcs contain an $s$--$t$ path. Several contacts may share a label. All contacts count towards a capacity, including contacts on disjoint paths. There is no charge for branching, merging or waiting on free wires.
+
+A \emph{chronological program} has one token on a finite chain of positions $0,\ldots,d$. An instruction at gap $j$ sends a token at $j$ to $j+1$ if its label is live; at every other starting position the token stays put. A protected instruction performs the same move unconditionally. The token starts at zero and the program accepts if it ends at $d$. Arbitrarily many protected instructions and an arbitrary finite width are allowed. In the time-expanded graph add a free waiting edge at each position and a forward edge for each protected or controlled move. The token update is nondecreasing in position and takes the rightmost allowed successor. By induction the token is always at the rightmost reachable position. This embeds a program in a static DAG with the same contact multiplicities.
+
+\begin{theorem}\label{thm:global}
+Let $n\geq5$. Fix five labels with caps $(2,2,2,2,1)$ and allow any finite number of occurrences of the other labels.
+\begin{enumerate}
+  \item A static network realizes $\Thr_{k,n}$ if and only if $k\leq3$ or $k\geq n-1$.
+  \item A chronological program realizes $\Thr_{k,n}$ if and only if $k\leq2$ or $k\geq n-1$.
+\end{enumerate}
+All attainable thresholds admit a realization with at most eight occurrences of each outside label. For a static network realizing $\Thr_{3,6}$, three occurrences of the sixth label are necessary and sufficient.
+\end{theorem}
+
+An \emph{order} of paid contacts is a word of their labels in a linear extension of the DAG. One may split each contact into an input and an output node. Between two contacts record a wire if the output of the first can reach the input of the second by free arcs alone, allowing a path of length zero at a shared endpoint. Record wires from $s$, into $t$, and directly from $s$ to $t$ in the same way. Compressing a path to its contacts, or expanding its wires, preserves reachability for every live set. Conversely any set of forward connectors on an ordered list is realized by this split graph. An unused capacity slot can be added as an isolated contact. Reversing a network and interchanging its terminals preserves the Boolean function and reverses its order.
+
+The proof uses two different obstructions. For static networks, restrictions leaving different numbers of outside labels live preserve the same order on the five distinguished labels. The next section characterizes the orders for three-of-five and excludes all of them for four-of-five. For chronological programs even one of these restricted thresholds already fails. Its finite proof checks the actions of protected moves at every width.
+
+\section{The order of nine contacts}
+
+Fix four labels that occur twice and a fifth label $e$ that occurs once.
+An order \emph{supports} a threshold if some choice of forward wires on
+its nine contacts realizes that threshold. We use the compressed graph
+from the preceding section, so the internal vertices are individual
+contacts and the arcs between them are free wires. On an input with
+exactly $k$ live labels, every path witnessing $\Thr_{k,5}$ must use all
+$k$ labels. Otherwise the same path would survive the deletion of an
+unused live label.
+
+\begin{theorem}\label{thm:order}
+An order supports $\Thr_{3,5}$ if and only if it has the form
+\[
+  x_1x_2x_3x_4\,e\,y_1y_2y_3y_4,
+\]
+where each block of four is a permutation of the doubled labels and
+$x_4\ne y_1$.
+\end{theorem}
+
+\begin{proof}
+Deleting any two contacts leaves a path. Indeed, disabling the labels
+of both contacts still leaves at least three live labels, and disabling
+them removes at least the two specified contacts. Every path uses at
+least three contacts. By the vertex form of Menger's theorem there are
+three internally disjoint source--sink paths. The inventory of nine
+forces each to use exactly three contacts and these paths exhaust the
+inventory.
+
+Put the first, second and third contacts of these paths in rows $L,M,R$,
+respectively. There is a source wire to every $L$ and a sink wire from
+every $R$. No wire can go from the source to $M$ or $R$, from $L$ or
+$M$ to the sink, or from $L$ to $R$. Each would yield a path with at
+most two contacts. An arbitrary accepting path may visit a row more
+than once. Take its first $R$ and the last $L$ before that $R$. The
+interior of this segment consists of one or more middle contacts.
+The terminal wires at its ends complete an accepting path on the same
+input. We may therefore retain just the terminal wires and wires of
+types $L\to M$, $M\to M$ and $M\to R$. This preserves all three
+disjoint paths and the function. Each row now meets every path, so its
+three labels are distinct. Otherwise disabling at most two labels would
+disconnect the terminals.
+
+Denote the contact of label $u$ in row $L$ by $L_u$, and similarly for
+$M$ and $R$. Suppose first that $e$ lies in $L$. Every doubled label
+occupies two different rows. Counting the three positions per row, one
+doubled label belongs to $L,M$, one to $L,R$, and two to $M,R$. Thus we
+can name the row labels
+\[
+  L=\{e,a,b\},\qquad M=\{b,c,d\},\qquad R=\{a,c,d\}.
+\]
+For each $x\in\{b,c,d\}$ an accepting path on $\{e,a,x\}$ starts at
+$L_e$ and has just one available middle contact, $M_x$. To use $a$ it
+must end at $R_a$. Hence every middle contact feeds $R_a$. On one of
+the three disjoint paths, $L_a$ feeds a middle contact, say $M_x$.
+Now $L_a,M_x,R_a$ accepts on just $\{a,x\}$. This contradiction
+excludes $e$ from $L$. Reversing all wires and exchanging the terminals
+excludes $e$ from $R$.
+
+With $e$ in $M$, the numbers of doubled labels in the row pairs
+$(L,M),(L,R),(M,R)$ are $1,2,1$, respectively. Write
+\[
+  L=\{a,p,q\},\qquad M=\{a,d,e\},\qquad R=\{p,q,d\}.
+\]
+For each $m\in\{a,d,e\}$, the triple $\{p,q,m\}$ has $M_m$ as its
+only available middle contact. The two outer contacts must contribute
+$p$ and $q$. If the path takes $L_p\to M_m\to R_q$, neither
+$L_q\to M_m$ nor $M_m\to R_p$ can be present, since either would
+give a path with only two labels. The same holds with $p,q$ exchanged.
+Choose their names so that $L_p\to M_e\to R_q$.
+
+Four triples determine which contacts can reach $M_e$ and which it
+can reach. On $\{a,e,p\}$ the only right contact is $R_p$. The path
+must use $M_e$, which cannot exit to $R_p$. It therefore takes
+$M_e\to M_a\to R_p$. This fixes the orientation at $M_a$ as
+$L_q\to M_a\to R_p$. On $\{a,e,q\}$ the path must now exit from
+$M_e$ to $R_q$. Since $M_a$ follows $M_e$, the required $a$ can only
+come from $L_a\to M_e$. On $\{d,e,q\}$ the only available left
+contact is $L_q$, which cannot feed $M_e$. The path must take
+$L_q\to M_d\to M_e$, fixing the orientation
+$L_q\to M_d\to R_p$. Finally, on $\{d,e,p\}$ the path starts with
+$L_p\to M_e$. Since $M_d$ precedes $M_e$, the required $d$ comes
+from $M_e\to R_d$.
+
+Thus $L_a,L_p,L_q,M_d$ precede $M_e$, and $M_a,R_p,R_q,R_d$ follow
+it. Two more triples determine the neighboring letters. On $\{a,d,p\}$,
+neither available middle contact can receive $L_p$. If $L_a$ fed
+$M_a$, the wire from $M_a$ to $R_p$ would complete an accepting path
+on just $\{a,p\}$. Hence $L_a\to M_d$. On
+$\{a,d,q\}$, neither middle contact can exit to $R_q$, and $M_d$
+cannot feed $R_d$ because $L_q$ feeds $M_d$. Hence $M_a\to R_d$.
+In the first block $d$ follows both $a,q$, so the last label is $p$
+or $d$. In the second block $a$ precedes both $p,d$, so the first
+label is $a$ or $q$. They differ.
+
+Conversely, put $d=x_4$ and $a=y_1$ and assign the remaining two
+names to $p,q$ in either order. Use the rows above. Connect the source
+to every $L$, every $R$ to the sink, and the middle contacts by
+$M_d\to M_e\to M_a$. The remaining wires are
+\[
+\begin{array}{c|l|l}
+ \text{middle} & \text{incoming from }L & \text{outgoing to }R\\ \hline
+ M_d & L_a,L_q & R_p\\
+ M_e & L_a,L_p & R_q,R_d\\
+ M_a & L_q     & R_d,R_p .
+\end{array}
+\]
+Place $M_d$ at the last contact before $e$ and $M_a$ at the first
+after $e$. All of these wires go forward. Every path through a single
+middle contact has three distinct labels by the table. A path through
+$M_d,M_e$ starts with $a$ or $q$, and one through $M_e,M_a$ ends
+with $d$ or $p$. A path through all three middle contacts already
+uses three labels. Thus all pairs are rejected. Reading the successive
+labels along the following paths gives ten different three-label supports.
+\[
+  qap,\quad qdp,\quad peq,\quad peap,\quad aeq,\qquad
+  qdeq,\quad ped,\quad adp,\quad qad,\quad aed .
+\]
+Positivity gives the required function on every input.
+\end{proof}
+
+\begin{lemma}\label{lem:four}
+If each doubled label occurs once on each side of the singleton $e$,
+the order cannot support $\Thr_{4,5}$.
+\end{lemma}
+
+\begin{proof}
+Let $D$ consist of the four doubled labels. For $S\subseteq D$ define
+$P(S)$ to mean that the source reaches the input of $e$, and $Q(S)$
+that the output of $e$ reaches the sink, using ordinary labels only
+from $S$. These are tests on disjoint halves of the order. When $e$
+is enabled, a path \emph{through} it exists exactly when $P(S)$ and
+$Q(S)$ both hold. If $|S|=3$, every accepting path with $e$ enabled
+must use $e$, since disabling $e$ rejects the same triple. If $|S|\le2$,
+even enabling $e$ must reject. Monotonicity at $S=D$ then gives
+\[
+  P(S)\wedge Q(S)=[\,|S|\ge3\,].
+\]
+In particular, each half remains connected after deletion of any one
+ordinary label, and deleting any two ordinary labels disconnects at
+least one half. Each label has exactly one contact in each half.
+
+In each half give every contact capacity one and every free wire
+capacity two, splitting contact vertices into edges for this purpose.
+A cut of capacity at most one would be empty or consist of a single
+contact. Both are impossible by connectivity after each single
+deletion. Integral max flow therefore gives two paths in each half
+that share no contact. Neither half can have an all-free path.
+Indeed, if one did, every pair of deletions would have to disconnect
+the other half, hitting both of its two chosen paths. If some label
+misses both paths there, deleting it and any other label misses at
+least one path. If every label is on a chosen path, two of the four
+lie on the same one and their deletion misses the other. Either way
+some pair fails to disconnect that half.
+
+In each half color the labels on the first chosen path $0$ and those
+on the second $1$. Give any remaining labels arbitrary colors in that
+half. A pair disconnecting a half must hit both paths and hence has
+different colors there. Since every deletion pair disconnects at
+least one half, the four labels have distinct ordered pairs of colors
+(prefix color, suffix color). They occupy all four elements of
+$\{0,1\}^2$.
+
+For any label $u$, take its partner differing only in prefix color.
+Deleting these two labels leaves the suffix connected, since labels of
+one suffix color cannot hit both suffix paths. The pair must disconnect
+the prefix. In particular $u$ belongs to a chosen prefix path.
+Taking its partner differing only in suffix color shows that $u$
+belongs to a chosen suffix path as well. Thus the two prefix paths
+partition $D$ into pairs, as do the two suffix paths. Each prefix pair
+intersects each suffix pair in one label, the one with the
+corresponding color vector.
+
+Finally disable $e$ and enable all of $D$. An accepting path is
+required. It crosses by a free wire from a prefix contact or the source
+to a suffix contact or the sink. Reach the tail of that wire along
+its chosen prefix path and continue from its head along its chosen
+suffix path. At a terminal use the empty segment. The wire and the
+two segments form a path avoiding $e$. When both segments contain
+contacts, their labels lie in the union of one prefix pair and one
+suffix pair, of size three. When a segment is empty, at most two
+labels occur. This path survives with at most three ordinary labels
+enabled, contradicting $\Thr_{4,5}$.
+\end{proof}
+
+
+\section{Restriction and realization for arbitrary size}
+Fixing an outside label to zero deletes its contacts. Fixing it to one turns them into free wires. After compressing the resulting free paths, one may choose new connectors for each specialization, but the original order of the surviving contacts still applies. For $4\leq k\leq n-2$ take $k-4$ and then $k-3$ of the $n-5$ outside labels live. The restrictions require four-of-five and three-of-five on one order. Theorem~\ref{thm:order} and Lemma~\ref{lem:four} exclude this possibility. A common order is used only as a necessary condition. Independent choices of wires for several restrictions need not glue to a single parent network.
+
+For $k=1,2,n-1,n$, process input $i$ in a block of descending gaps, from $\min(i-1,k-1)$ to $\max(0,k-1-(n-i))$ inclusive. A successful path increments once on each of $k$ distinct live inputs. Conversely every live $k$-subset supplies such a path: before its $j$th increment the current gap $j-1$ is present at that input because the remaining increments still fit. Time expansion then proves acceptance by the token itself. The number of instructions in block $i$ is $\min(i,n-i+1,k,n-k+1)$. In these four cases no label needs more than two contacts and an end label needs just one. Assign the designated singleton to an end. This is the occurrence count in the classical staircase~\cite{markov1962}.
+
+For $k=3$ the following independent construction extends the nine-contact base to any number $m=n-5$ of outside labels. In the base, a vertex $L_i,M_i$ or $R_i$ is one contact of special label $i$. Its input receives the incoming wires and its output supplies the outgoing ones. The base has wires
+\begin{align*}
+s&\to L_0,L_1,L_2, & L_0&\to M_3,M_4, & L_1&\to M_0,M_3,\\
+L_2&\to M_4, & M_3&\to M_4,R_2, & M_4&\to M_0,R_1,R_3,\\
+M_0&\to R_2,R_3, & R_1&\to t, & R_2,R_3&\to t .
+\end{align*}
+Each line of Table~\ref{tab:modules} adds a separate outside-label module. When at least $d$ outside labels are live it connects every listed tail to every listed head. It otherwise makes no connections.
+\begin{table}[ht]
+\centering
+\begin{tabular}{cll}\toprule
+$d$ & Tails & Heads\\\midrule
+1 & $L_0,L_1,M_4,R_1$ & $R_2,R_3$\\
+1 & $s,L_0,L_1$ & $L_2,M_3,M_4$\\
+1 & $M_0,R_1$ & $R_2,R_3,t$\\
+2 & $L_0,L_1,L_2,M_3,M_4$ & $t$\\
+3 & $s$ & $t$\\\bottomrule
+\end{tabular}
+\caption{Transfer modules for the three-threshold construction.}\label{tab:modules}
+\end{table}
+Implement a module with its own entry, exit and counting states $(i,j)$ after inspecting $i$ outside labels and selecting $j$ of them. A free edge can skip the next label; its positive edge can increment $j$ up to $d$. Drop states from which count $d$ cannot be reached. Exactly the live sets containing a $d$-subset reach the exit. Each label controls at most $d$ edges in this module. Omit the module if $m<d$. The order $s,L_0,L_1,L_2,M_3,M_4,M_0,R_1,R_2,R_3,t$ puts every listed tail before every corresponding head, so inserting the five disjoint modules preserves acyclicity. Each outside label costs at most $1+1+1+2+3=8$ contacts.
+
+Here is a short check of the finite transfer calculation. Encode a Boolean column on the five labels by a 32-bit word whose bit at $b$ gives the value on mask $b$, with label zero in the low bit of $b$. Start $s$ at all ones. At a contact take the bitwise union of predecessor words, then intersect with that contact's label column. At $t$ take the union alone. For each enabled module insert the tail-to-head wires of the table. In increasing order of the outside counts $0,1,2,\geq3$, the sink words in hexadecimal are
+\[
+\mathtt{FEE8E880},\quad\mathtt{FFFEFEE8},\quad\mathtt{FFFFFFFE},\quad\mathtt{FFFFFFFF}.
+\]
+These are exactly the masks of special weight at least $3,2,1,0$. Module path expansion proves the conclusion for every $m$. When $m=1$ only the three threshold-one modules are present. In this case deleting any three contacts leaves a path: even disabling all their labels leaves at least three live inputs. Four contact-disjoint paths therefore exist, each using at least three contacts. The classical lower bound $k(n-k+1)=12$ at $(n,k)=(6,3)$ forces at least three outside contacts, since the other five labels supply at most nine in all. This proves the static assertions of Theorem~\ref{thm:global}.
+
+\section{Prices and copy limits for chronological gates}
+
+For nonnegative prices \(w\), let \(L(w)\) be the minimum cost of a
+program for the given threshold, charging \(w_i\) at every occurrence of
+\(i\). A budget \(c\) passes the price test for \(w\) if \(w\cdot c\ge L(w)\).
+
+The price identity below is a restriction and relabeling consequence of
+Markov's scalar bound and staircase~\cite{markov1962}. We give the
+argument because it identifies all linear price tests in this model.
+The additional conclusions concern the integer frontier and its
+separation from these tests.
+
+\begin{theorem}\label{thm:chronological}
+For the \(k\)-of-\(n\) threshold with \(1\le k\le n\), set
+\(h=\min(k,n-k+1)\). Write the prices in decreasing order
+\(w_{(1)}\ge\cdots\ge w_{(n)}\). Then
+\[
+ L(w)=\sum_{i=1}^n w_{(i)}\min\{\lceil i/2\rceil,h\}.
+\]
+The price tests characterize feasible nonnegative integer budgets if
+and only if \(h\le2\). For \(3\)-of-\(5\), the feasible budgets are
+precisely those whose increasingly sorted coordinates dominate
+\((1,1,2,2,3)\) or \((2,2,2,2,2)\) coordinatewise.
+\end{theorem}
+
+\begin{proof}
+\emph{Restrictions and prices.}
+Markov's unit-cost threshold construction and lower bound give
+\(k(n-k+1)\) contacts in the contact--valve model
+\cite{markov1962,hrs1993}. We give the chronological argument to
+track individual label multiplicities. Retain any \(m\) inputs.
+Fixing the others gives a \(t\)-of-\(m\) threshold for every
+\(\max(1,k-n+m)\le t\le\min(k,m)\). Delete fixed-zero instructions
+and protect fixed-one instructions. All retained multiplicities persist.
+
+Expand the computation into time layers, with free waiting edges and
+one advance edge per instruction. On any assignment, the physical
+update is nondecreasing in position and
+takes the rightmost allowed successor. Induction makes the physical
+position the rightmost reachable one. Each source-to-terminal path
+therefore uses at least \(t\) distinct labels, since enabling just
+those labels accepts. Give advance edges of controlled instructions
+length one and all other edges length zero. For each \(j=0,\ldots,t-1\)
+the edges leaving the sublevel set of source distances at most \(j\)
+form a cut. Such an edge goes from distance \(j\) to \(j+1\), so the
+cuts use disjoint controlled instructions. Each cut has at least
+\(m-t+1\) distinct labels, since disabling fewer would leave at least
+\(t\) live inputs. This is the length-times-width argument of
+Moore and Shannon \cite{moore1956} used by Markov \cite{markov1962}.
+
+Hence every set of \(m\) retained labels uses at least \(F(m)\)
+instructions, where \(F(0)=0\) and \(F(m)\) maximizes
+\(t(m+1-t)\) over the stated interval. Reflection
+\((k,t)\mapsto(n+1-k,m+1-t)\) preserves this maximum. For \(k=h\),
+one maximizing integer is \(\min(h,\lfloor(m+1)/2\rfloor)\),
+which meets the lower endpoint since \(2h\le n+1\) and \(m\le n\).
+Thus \(F(m)-F(m-1)=\min(\lceil m/2\rceil,h)\).
+Apply these bounds to the \(m\) most expensive labels for every \(m\).
+Multiplying by \(w_{(m)}-w_{(m+1)}\), with \(w_{(n+1)}=0\), and summing
+gives the asserted price lower bound, including ties and zero prices.
+
+For equality, use the chronological staircase on \(k\) gaps. In block
+\(j=1,\ldots,n\) one label occupies the gaps from \(\min(j-1,k-1)\)
+down to \(\max(0,k-1-(n-j))\), in that order. The descending order
+counts a live label once. The lowest tested level is the smallest count
+that could still reach \(k\) with this and all remaining labels live.
+Consequently the position tracks the live count until acceptance or
+until too few labels remain. Block \(j\) uses
+\(\min(j,n-j+1,k,n-k+1)\) contacts, the multiplicities of Markov's
+staircase. Their increasing rearrangement is \(F(i)-F(i-1)\). Assign
+the most expensive labels to the shortest blocks. This attains the
+bound. In particular, testing all nonnegative prices is equivalent to
+testing \(\sum_{i\in J}c_i\ge F(|J|)\) for every subset \(J\). The forward
+implication uses indicator prices and the converse uses the nested-prefix sum.
+
+\emph{A finite decision for a prescribed order.}
+For \(3\)-of-\(5\) keep the ten positive rows of weight three and
+the ten negative rows of weight two. Each instruction is monotone in
+the input and position, so these rows determine correctness. Record
+their occupied levels as blocks ordered from left to right. Protected
+steps can merge consecutive blocks. Starting from a single block, use
+the following recurrence for an optional sequence of controlled slots.
+\begin{verbatim}
+orders = {the one-block order}
+for label in half_word:
+    next_orders = copy(orders)
+    for order in orders:
+        for contiguous nonempty interval I of blocks in order:
+            divide the rows of I by their bit at label
+            if both parts occur:
+                replace I by its zero part followed by its one part
+                add the resulting order to next_orders
+    orders = next_orders
+\end{verbatim}
+At every step some stored order refines the physical order. A tested
+physical level consists of a contiguous interval of its refinement.
+After splitting this interval a physical instruction can also merge
+the advancing rows into the next block. The stored order still refines
+the result. In a monochromatic interval the old refinement suffices.
+Conversely, each prescribed split can be realized. If \(j\) is the
+rightmost occupied position in the interval, first shift all occupied
+positions above \(j\) one step right in descending order. Sweep the
+interval's gaps in increasing order up to \(j-1\) to coalesce it at
+\(j\), then test the label there. The maximum position increases by at
+most one per retained test. In particular a full realizing order on
+\(m\) slots fits in \(m\) gaps, where a final protected sweep sends
+the good levels to \(m\) when they are strictly above all bad ones.
+
+Split a word into halves and run the recurrence on its prefix and
+its reversed suffix. Indeed, the positions from which a suffix accepts
+form an upper interval. Scanning backward across a gate at \(j\)
+lowers its cutoff from \(j+1\) to \(j\) exactly when enabled, with all
+other cutoffs fixed. Reflecting about \(W\) converts this into an
+ordinary forward gate at \(W-1-j\), for both kinds of instruction.
+Write \(p,q\) for the two forward ranks. A pair of orders works exactly
+when for every positive \(a\) and negative \(b\),
+\[
+                  p(a)>p(b)\quad\text{or}\quad q(a)>q(b).
+\]
+Necessity follows from physical acceptance \(p+q\ge W\) in actual
+coordinates, since refinement preserves strict inequalities. For
+sufficiency realize both orders physically, taking \(W\) large enough
+that all reflected thresholds \(T(a)=W-q(a)\), and all \(T(b)\), lie
+well to the right of the prefix. At prefix level \(i\) take the
+destination \(\max\{T(a):p(a)\le i\}\), with a common default between
+the prefix and all thresholds when the set is empty. These destinations
+are nondecreasing. Route the occupied levels to them with protected
+steps in descending order. Each positive reaches its threshold. At
+the level of a negative \(b\), every contributing positive has
+\(q(a)>q(b)\), hence \(T(a)<T(b)\). Appending the suffix gives the
+required truth table.
+
+Any bounded program can be padded with skipped slots to use a full
+multiset word. Enumerate those words, naming equal-capacity labels
+in order of first appearance, and keep one representative under
+reversal and renaming. The public verification materials give the
+domain generator, per-word Boolean answers and replay code. For each
+word the finite test seeks two orders covering all \(10\cdot10\)
+positive--negative pairs by the displayed disjunction.
+\[
+\begin{array}{c|r|r}
+ \text{counts in label order}&\text{reversal orbits}&\text{feasible orbits}\\
+ \hline
+ (1,2,2,2,2)&485&0\\
+ (2,2,2,2,2)&513&12\\
+ (1,2,3,2,1)&1{,}908&3
+\end{array}
+\]
+The staircase already realizes the last row. A physical witness for the
+middle row has four gaps. Writing \((j,x)\) for a gate and \(*\) for
+a protected gate, its instructions are
+\[
+ \begin{gathered}
+ (0,a),(0,b),(1,c),(0,c),(2,d),(1,d),\\
+ (2,e),(1,e),(3,*),(2,a),(3,b).
+ \end{gathered}
+\]
+Direct simulation of this program and the three-gap staircase on all
+32 inputs gives exactly the target.
+
+\emph{The frontier and its consequences.}
+Every label is essential. For \(3\)-of-\(5\), \(F(3)=4\) excludes
+three singleton capacities. If the largest capacity is at least three,
+these requirements give dominance of the sorted staircase. Among
+remaining positive budgets all coordinates are at most two, and any
+singleton puts the budget below a permutation of the first, infeasible
+table row. The all-two witness completes the frontier. Its two minimal
+vectors are incomparable. The all-two minimum never optimizes
+a nonzero nonnegative price. The average of the relabeled staircases
+uses \(9/5\) copies per coordinate, so some relabeling costs strictly less.
+
+For \(h=1\), one occurrence per label realizes the threshold.
+For \(h=2\), \(F(1)=1\) and \(F(3)=4\) leave at most two singleton
+capacities, so every integer budget passing the tests dominates the
+realizable profile \((1,1,2,\ldots,2)\).
+Finally fix any \(h\ge3\). Give five labels capacities
+\((1,2,2,2,2)\) and each other label capacity \(F(n)=k(n-k+1)\).
+Subsets of the five have minimum sums \(1,3,5,7,9\) at sizes one
+through five, which meet \(F(1),\ldots,F(5)=1,2,4,6,9\).
+Any subset containing an outside label already meets \(F(n)\).
+Nevertheless, fixing \(k-3\) outside labels live and all remaining
+outside labels dead reduces any proposed realization to the forbidden
+first row. This restriction exists because \(0\le k-3\le n-5\).
+Thus every such parameter pair admits a price-feasible integer budget
+with no chronological realization.
+\end{proof}
+
+
+For the remaining chronological assertion of Theorem~\ref{thm:global}, let $3\leq k\leq n-2$. Fix exactly $k-3$ outside bits to one, and the rest to zero. Substitution respectively yields protected moves and deletions. The resulting chronological program would realize three-of-five with the excluded five caps of Theorem~\ref{thm:chronological}. The endpoint constructions above finish the classification.
+
+\section{Relation to contact synthesis}
+
+For the $k$-of-$n$ threshold, Markov proved that $k(n-k+1)$ positive
+contacts suffice and are necessary in a two-terminal network with directed
+rectifiers~\cite{markov1962}. Moskatov and Ostianu recorded both assertions
+in their account of Markov's 1957 presentation~\cite[p.~898]{moskatov1958}.
+The separate conference abstract has not been examined here. Markov's lower
+bound adapts the path-length times cut-width inequality of Moore and
+Shannon~\cite[Theorem~3]{moore1956}. Their Theorem~4 describes equality
+for undirected unit contacts in terms of identifications within layers.
+It leaves the controlling input of each contact unspecified.
+Halld\'orsson, Radhakrishnan and Subrahmanyam distinguish directed
+contact networks from contact--rectifier networks, in which constant-one
+arcs carry no charge~\cite{hrs1993}. Our static model uses this latter
+convention and requires acyclicity.
+
+The multiplicities in Markov's staircase give a useful comparison at the
+same total cost. Grouping contacts by input in the order of the staircase
+gives loads $(1,2,3,2,1)$ for three-of-five and $(1,2,2,2,1)$ for
+four-of-five. One spare occurrence of the middle label therefore lets the
+word $0\,1\,1\,2\,2\,2\,3\,3\,4$ serve both thresholds with separate
+wirings. Changing the inventory to four pairs and a singleton preserves
+the total of nine. Theorem~\ref{thm:order} determines which orders then
+serve three-of-five. Lemma~\ref{lem:four} excludes four-of-five on each.
+Simultaneous threshold outputs also have an explicit physical construction.
+Safonov and Pelevina's contact-and-diode matrix supplies every threshold at
+a separate pole. Its five-input instance uses fifteen contacts with loads
+$(1,2,3,4,5)$~\cite[Fig.~2 and claim]{safonov2001}.
+
+Shannon posed the problem of prescribing the spring load on individual
+relays. His Theorem~8 describes the distributions obtainable in a
+disjunctive tree by redistributing an initial sequence of powers of
+two~\cite[Part~II]{shannon1949}. Each unit there is a transfer element,
+combining a make and a break contact, and branches may test inputs in
+different orders. Grinchuk studied ordinary two-terminal contact networks
+for functions of Hamming weight. When the minimum size $L(n)$ has
+$\liminf L(n)/n<\infty$, he obtained $L(n)=An-B$ eventually and an
+eventual bound of $A$ contacts per input in every minimum network. He
+also constructed families compatible with deleting any input by setting
+it to zero~\cite[Lemmas~1--2 and the observation on p.~788]{grinchuk1989}.
+
+Red'kin proved that every irredundant ordinary contact network for
+two-of-five has an input controlling at least three
+contacts~\cite[Lemma~1, p.~401 of the Russian original]{redkin2020}.
+Conducting contacts in this model join their endpoints in both directions,
+and both polarities are allowed. An immediate consequence covers any five
+named inputs of capacity two. For $2\le k\le n-3$, fix exactly $k-2$ outside
+inputs to one and the rest to zero. A putative network for $k$-of-$n$
+would restrict to two-of-five, and removing redundant contacts could only
+decrease the five loads. In particular, three-of-$n$ is impossible with
+these undirected contacts for $n\ge6$. The free forward wires in our
+construction are essential to this difference. Red'kin also describes
+Karpova's 1973 five-input tables as giving one minimum network of closing
+contacts per monotone function type~\cite[p.~398]{redkin2020}. We have
+relied on his description of those tables.
+
+McColl obtained the range $k\in\{1,2,n-1,n\}$ for $n\ge5$ in planar
+monotone AND/OR circuits with one boundary node per input and a prescribed
+boundary order~\cite[pp.~219--220]{mccoll1984}. The range agrees with our
+chronological classification under the five stated caps. The hypotheses
+differ even on five inputs, where permitting a third contact of one
+label restores a chronological realization of majority.
+
+
+\section{Scope and open problems}
+The obstruction in Theorem~\ref{thm:global} requires a topological order common to the restrictions. Its application to cyclic directed networks is open. The least uniform outside cap for three-of-$n$ at general $n$ is also open. The bound eight comes from five physically separate modules; sharing contacts between their transfers could improve it. At six inputs the exact count three follows from the construction and the classical total optimum. Beyond five inputs the chronological price criterion does not enumerate all minimal integer profiles.
+
+\section*{Declarations}
+Research Factory used OpenAI Codex AI sessions to develop the questions, derive the constructions and proofs, search the published literature, write and run code, draft the text and challenge the results. Two fresh AI sessions received preregistered questions and raw inputs, independently generated the finite domains and sealed their answers before inspecting the proposed proofs. The structural order proofs were developed after the computational census; their later critical audit had access to the results. These are internal AI technical checks. No proof assistant was used. Human authorship, responsibility for a journal submission and consent to submit have yet to be established.
+
+\appendix
+\input{appendix}
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,7 @@
+{
+  "orders": {"multiplicities": [2, 2, 2, 2, 1], "thresholds": [3, 4]},
+  "quotient": "Within the four labels of multiplicity two, number labels by first occurrence, using digits 0,1,2,3; the singleton has digit 4. Identify a word and its reversed, renumbered word. Use their lexicographic minimum.",
+  "slices": {"outside_live": [0, 1, 2, 3], "special_mask": [0, 31]},
+  "control_word": "011222334",
+  "strata": "order and slice and control. Use order-<nine digits> with a two-Boolean list for feasibility of thresholds 3 and 4. Use slice-<outside_live>-<two-digit decimal special_mask> with one Boolean for reachability in the supplied networks; bit i of the mask enables label i. The control-<nine digits> case asks the same two order questions with the exact alternative word (no normalization)."
+}

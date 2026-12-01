@@ -1,0 +1,29 @@
+{
+  "ids": "For each profile list every full multiset word on the digits 0 to 4. Among equal-capacity digits retain the representative in which their first appearances are increasing in numerical order. Case ID is the profile letter followed by a hyphen and the complete digit word. Under reversal, renumber the reversed digits in order of first appearance within each equal-capacity class. Keep the lexicographically smaller of the original canonical word and its renumbered reverse.",
+  "k": 3,
+  "n": 5,
+  "output": "Boolean feasibility for the specified sequence. A symbol denotes an optional controlled test at an arbitrary gap. Arbitrarily many protected increments at arbitrary gaps may occur anywhere, and the finite chain width is unrestricted.",
+  "profiles": {
+    "A": [
+      1,
+      2,
+      2,
+      2,
+      2
+    ],
+    "B": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "C": [
+      1,
+      2,
+      3,
+      2,
+      1
+    ]
+  }
+}

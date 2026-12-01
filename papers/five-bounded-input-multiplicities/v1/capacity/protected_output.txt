@@ -1,0 +1,5 @@
+{'capacities': (1, 2, 2, 2, 2), 'word_count': 945, 'max_distinct_conflicts': [91, 283], 'candidate_pairs': 1095568, 'compatible_words': 0, 'first': None}
+{'capacities': (1, 2, 3, 2, 1), 'word_count': 3780, 'max_distinct_conflicts': [51, 160], 'candidate_pairs': 482606, 'compatible_words': 4, 'first': (0, 1, 1, 2, 2, 2, 3, 3, 4)}
+{'capacities': (2, 2, 2, 2, 2), 'word_count': 945, 'max_distinct_conflicts': [566, 566], 'candidate_pairs': 40974826, 'compatible_words': 16, 'first': (0, 1, 2, 2, 3, 3, 4, 4, 0, 1)}
+All 32 assignments passed on 3 gaps with gates [(0, 0), (1, 1), (0, 1), (2, 2), (1, 2), (0, 2), (2, 3), (1, 3), (2, 4)].
+All 32 assignments passed on 4 gaps with gates [(0, 0), (0, 1), (1, 2), (0, 2), (2, 3), (1, 3), (2, 4), (1, 4), (3, None), (2, 0), (3, 1)].

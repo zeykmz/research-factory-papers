@@ -1,0 +1,10 @@
+{
+  "base": "../capacity/dag-witness.json",
+  "modules": [
+    {"threshold": 1, "tails": ["L0","L1","M4","R1"], "heads": ["R2","R3"]},
+    {"threshold": 1, "tails": ["s","L0","L1"], "heads": ["L2","M3","M4"]},
+    {"threshold": 1, "tails": ["M0","R1"], "heads": ["R2","R3","t"]},
+    {"threshold": 2, "tails": ["L0","L1","L2","M3","M4"], "heads": ["t"]},
+    {"threshold": 3, "tails": ["s"], "heads": ["t"]}
+  ]
+}

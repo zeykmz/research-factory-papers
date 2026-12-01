@@ -1,0 +1,444 @@
+{
+  "schema": 1,
+  "slug": "five-bounded-input-multiplicities",
+  "version": "v1",
+  "title": "Threshold networks with five bounded input multiplicities",
+  "draft": "f4af6d5f9b6d81b8fdda2c92c009079306e005123df5e3b30ab1ca80b4ae1762",
+  "pdf_sha256": "8cc863d7d6fc6783419d70bd01a47d4f6d282518d7a650c5a55dade5e68c7ba9",
+  "rights_notice": "The listed original materials are authorized for this public preprint. No separate open license has been granted. Applicable law and GitHub terms govern reuse. Bibliographic references identify works available from their authors or publishers.",
+  "files": [
+    {
+      "path": "blind/reversal-domain.json",
+      "sha256": "b1cfe7928c823ddf1f0919e89dbb6eccea7d23395110d5156a57c8400b224964",
+      "rights": "Original computational inputs, outputs or witnesses generated for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "blind/reversal-packet.json",
+      "sha256": "d3ed1f11555cac458706e167026c887a5a31f97b6f1352c44de64090ae143b1d",
+      "rights": "Original computational inputs, outputs or witnesses generated for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "blind/reversal-reference.json",
+      "sha256": "92207a6d3ae788940eadf2efe2748389b948991806c87a7333573f77893c8527",
+      "rights": "Original computational inputs, outputs or witnesses generated for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "blind/static-packet.json",
+      "sha256": "b86520b537cdc8d4e231b08f728493e88e42cc77526cb9016bcec07d6042bf95",
+      "rights": "Original computational inputs, outputs or witnesses generated for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "blind/static-reference.json",
+      "sha256": "b4b91efadc6deb03256a228c84e65c271db97bf3f0ca3c94c67d9750fdbdf577",
+      "rights": "Original computational inputs, outputs or witnesses generated for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "blind/static-spec.json",
+      "sha256": "94c9f17a2fbaf983baf937b5c0b8fe0d7da3e562fce5f9fb8d73e643b6cf2fcc",
+      "rights": "Original computational inputs, outputs or witnesses generated for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "capacity/compact_width.py",
+      "sha256": "57a3ae7d1f65654011aee573178e049d6267c95cfe2eb8fd5b80c04be476812c",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "capacity/dag-witness.json",
+      "sha256": "df282dba70a7b1f82de6813a6cf14cf3b6ed6131badb10725be730e9376c9fd1",
+      "rights": "Original computational inputs, outputs or witnesses generated for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "capacity/dag_witness.py",
+      "sha256": "db91f3c1ec7d8de1f3d55cf53a94e30aa98bb7ded889d32e35d36aed61fc2c74",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "capacity/protected_output.txt",
+      "sha256": "49f9d04fe5d55274f9ca13dd9a8dea1809feefb6448d4e62dbbdadbfdfde4f8e",
+      "rights": "Original computational inputs, outputs or witnesses generated for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "capacity/protected_search.py",
+      "sha256": "e477dff000547270618416ad8d174d72cdd9dd42ea07daf9d3bf6e732ce72f09",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "capacity/three_gap_output.txt",
+      "sha256": "23f5add740be5d5aa77185d8fd22108b8c81117e48d2b0ffc5668453a78b1241",
+      "rights": "Original computational inputs, outputs or witnesses generated for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "capacity/three_gap_search.py",
+      "sha256": "56af2f97c52123a34dc6d771af26175961e071211cf68b2576ef93e37e96ceff",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "lift-upper/compare_census.py",
+      "sha256": "a423143723465917344b3779db9ce8a6e8f5473ddbcc7f5fd40d97dfbc488025",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "lift-upper/feasible-orders.json",
+      "sha256": "95635613faa6138eb2ba01af63e7002ce8269e45f2f91cde92f491e5cf838ca9",
+      "rights": "Original computational inputs, outputs or witnesses generated for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "lift-upper/find_nested.py",
+      "sha256": "700a682eceb0eacc3ef46df83037e6aa9dc2af847ce456389179d99b2c974dd7",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "lift-upper/negative_controls.py",
+      "sha256": "1fee2b7836410b62f6bf1a2917227164f6b4cfc526c66d98bdda3c0c2165017c",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "lift-upper/orders.py",
+      "sha256": "fb3bbef6fcd4f2774d0d413491696ca1f731ea5f11e1a5d853fb8fc17669dff6",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "lift-upper/subgraphs.py",
+      "sha256": "a3b2de8858b7d1f9d00c5ba0ebac9dba98bdf16fa381cda0503000c43d29fbb5",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "lift-upper/upper_certificate.py",
+      "sha256": "a23cc3f1bf8ada8f708f0a564850acfd68cc52a749fe89b3b68ddef27f2edbf0",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "lift/check/check.py",
+      "sha256": "344f750e110aa86c67a6db0375b3800b4d001516e60081f14a066be09ad36b86",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "lift/check/results.json",
+      "sha256": "f99e439c102511a6a46088fb0960c2b1cd16da761b6061309a3284c66c28f5a4",
+      "rights": "Original computational inputs, outputs or witnesses generated for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "lift/geodesic/three_rows.py",
+      "sha256": "0b3d93a0e91935c51855c06b6eae856d2fe24bb7d082b3fdc0b1a24e15978857",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "lift/hand-audit/stress.py",
+      "sha256": "4ba65c8ef1419b57c765238be48882c330cd4ff0c54cbab1f1b10deee41aba17",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "lift/lower-gates.json",
+      "sha256": "6d8db44eaaf76b925bea02a636807701e36b853e63a3a060191c4d73b69ac60c",
+      "rights": "Original computational inputs, outputs or witnesses generated for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "lift/lower.py",
+      "sha256": "6f68109b609e2ac878349d772047001d7ebaa7d3c19620e3d8bb636c8efdb571",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "lift/observed.txt",
+      "sha256": "c595f5ecffbb73c438661a3673a274e6edf089048b7035fef65f877ffd061b76",
+      "rights": "Original computational inputs, outputs or witnesses generated for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "lift/restrict-review/path_cut.py",
+      "sha256": "d7a33a59ac5357ac8694d2e04fa8ea47244569d4d5eeabe2514cd7e8e1b0fb2d",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "lift/staircase_control.py",
+      "sha256": "0186fc5fae6f9c579138cf3b8ce2efaa0a2d0c23b1b669ddbc757e44b295bcb4",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "paper.pdf",
+      "sha256": "8cc863d7d6fc6783419d70bd01a47d4f6d282518d7a650c5a55dade5e68c7ba9",
+      "rights": "Original manuscript or project-authored supporting material cleared for this public preprint. Bibliographic records identify their respective sources.",
+      "category": "manuscript"
+    },
+    {
+      "path": "paper/v2/REPRODUCE.md",
+      "sha256": "f6fa52802f9ff61d729bb7765eb9bb82dd259cb94577b2e7dd892c9dc29b2415",
+      "rights": "Original manuscript or project-authored supporting material cleared for this public preprint. Bibliographic records identify their respective sources.",
+      "category": "supplement"
+    },
+    {
+      "path": "paper/v2/appendix.tex",
+      "sha256": "21504bee95380460457657313b6945b30000dcda538e3968717927f5e099b3ea",
+      "rights": "Original manuscript or project-authored supporting material cleared for this public preprint. Bibliographic records identify their respective sources.",
+      "category": "source"
+    },
+    {
+      "path": "paper/v2/main.tex",
+      "sha256": "709c1827c872b2da08bf957e60c5a31fee2788ca19f308cb8783db321b86837d",
+      "rights": "Original manuscript or project-authored supporting material cleared for this public preprint. Bibliographic records identify their respective sources.",
+      "category": "source"
+    },
+    {
+      "path": "paper/v2/references.bib",
+      "sha256": "492dd3bacc32e4c023c88ed2ab32b917abec72080b27ee120bfc42f1ef7b38b2",
+      "rights": "Original manuscript or project-authored supporting material cleared for this public preprint. Bibliographic records identify their respective sources.",
+      "category": "source"
+    },
+    {
+      "path": "price-input.json",
+      "sha256": "bbfce27dad137d511e140b08178e33e438f0527459a1ebc8adc59447f0a9ccf8",
+      "rights": "Original computational inputs, outputs or witnesses generated for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "price-output.json",
+      "sha256": "1e3c1384f4abcdba907504d5ffa83cd8a9667d430c0ddb402f26ef96790c5e41",
+      "rights": "Original computational inputs, outputs or witnesses generated for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "public-release/COMPUTATIONS.md",
+      "sha256": "965f593ec517935366a3241a55f3890ade999fc97b1ac5a9e749fbe62abe4f9f",
+      "rights": "Original explanatory account of the finite proof and the reproduction procedure. Cleared for this public preprint.",
+      "category": "proof"
+    },
+    {
+      "path": "public-release/INDEPENDENT-CHECKS.md",
+      "sha256": "df9327b300806dd4f1fef3bb059302fc196d632597ffdff1a857144c5648671d",
+      "rights": "Original public summary of the independent scientific checks. Cleared for this public preprint.",
+      "category": "review"
+    },
+    {
+      "path": "public-release/MANUSCRIPT-REVIEW.md",
+      "sha256": "4429dd4eea6a99122bdd66fb84430e51bf65299372cc5f5de641143e204d5988",
+      "rights": "Original manuscript or project-authored supporting material cleared for this public preprint. Bibliographic records identify their respective sources.",
+      "category": "review"
+    },
+    {
+      "path": "public-release/PRIORITY.md",
+      "sha256": "e2ab4c70ae15889db914a02e2eac9394821862e788b77f540c891e49df7cae1f",
+      "rights": "Original manuscript or project-authored supporting material cleared for this public preprint. Bibliographic records identify their respective sources.",
+      "category": "novelty"
+    },
+    {
+      "path": "public-release/SCOPE.md",
+      "sha256": "0b59c20b20bec6f78bb639fa41b350b503687cfa75305902e4b83cd7322370f6",
+      "rights": "Original manuscript or project-authored supporting material cleared for this public preprint. Bibliographic records identify their respective sources.",
+      "category": "scope"
+    },
+    {
+      "path": "public-release/order-exclusions.txt",
+      "sha256": "64fef542b6e384d1126036175b10f59148006d41996943732fbf6b543104ba72",
+      "rights": "Uncompressed project-generated integer proof clauses, without third-party software or documents. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "public-release/reproduce.py",
+      "sha256": "89b17a3ac7c78500bc6a483a29f33b5a2dba5ae29bf4d3ffaecbdb34e1ed3468",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "review-caps/physical.json",
+      "sha256": "e6b605b4f5bdf716e134f4dd41c88b1d40e54c8f306330b909542d99f6e2b661",
+      "rights": "Original computational inputs, outputs or witnesses generated for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "static-review/only/check_contacts.py",
+      "sha256": "cc2752a19387ec5004ebf272a28904eca3a03e21cd7956894dd35e1c59a083b8",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "submission/ai-disclosure.md",
+      "sha256": "ff977e9889eb039d4bfb04a6cd112624f9ba6f752d5a1c47cb82bc8431b23a38",
+      "rights": "Original journal comparison and prospective submission materials generated from checked project metadata, cleared for this public preprint.",
+      "category": "ai_disclosure"
+    },
+    {
+      "path": "submission/checklist.md",
+      "sha256": "88b44b946a13ea58af153c4b38bb26bb57471e2a7ac6b4e6e11d87204b3ab6f8",
+      "rights": "Original journal comparison and prospective submission materials generated from checked project metadata, cleared for this public preprint.",
+      "category": "venue_checklist"
+    },
+    {
+      "path": "submission/cover-letter.md",
+      "sha256": "65fae9b836b6a9c1c0e0ab1b3fc43a2053808cc8ef2d6e3db0f1bb5486724050",
+      "rights": "Original journal comparison and prospective submission materials generated from checked project metadata, cleared for this public preprint.",
+      "category": "supplement"
+    },
+    {
+      "path": "submission/cover-letter.pdf",
+      "sha256": "3fe7f25159fd524a91662f51bfd0956468e075696a5331485892980dd56ebdc7",
+      "rights": "Original journal comparison and prospective submission materials generated from checked project metadata, cleared for this public preprint.",
+      "category": "supplement"
+    },
+    {
+      "path": "submission/journal-fit.md",
+      "sha256": "4650d2fc6b6cd09d881ff8f67d30852d6f975f90e58f05552791aff8fea39113",
+      "rights": "Original journal comparison and prospective submission materials generated from checked project metadata, cleared for this public preprint.",
+      "category": "supplement"
+    },
+    {
+      "path": "uniform_prices.py",
+      "sha256": "7afd0682a02d8bfc52ed5f9ed7cec3a99db0b36e8a1de189294c801786c545a4",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-chron-current/check.py",
+      "sha256": "d3733cf23d2336eacc9779286eea8da3b41b38a911ebd19a7ea20f96957161a3",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-chron-current/check_packet.py",
+      "sha256": "63fdbfedd625314c8ed493d8434e3a5916d8cc8f1d5b78d776cb90d061937b49",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-chron-current/disclosure_checks.py",
+      "sha256": "97867914c6e633659ac6369ef75dd833ef105aae91f37c17b902428bd461835c",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-chron-current/domain-run/stdout.json",
+      "sha256": "47878bd25f83cca0ad4ba1ee02e51bf86320fba0171992f693bad1ef96d267a6",
+      "rights": "Original computational inputs, outputs or witnesses generated for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-chron-current/domain.py",
+      "sha256": "fdeff2767512d7c06b03cd6f3a7b3443290edbd6d1c94b722b0bd057ea1de8f9",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-chron-current/results.json",
+      "sha256": "40a667a573c641c01c4e749d946733e196d9faeb879a02a727e5f5814512a230",
+      "rights": "Original computational inputs, outputs or witnesses generated for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-chron-current/run/stdout.json",
+      "sha256": "40a667a573c641c01c4e749d946733e196d9faeb879a02a727e5f5814512a230",
+      "rights": "Original computational inputs, outputs or witnesses generated for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-chron-current/small.py",
+      "sha256": "36b7f1fc2daf4a6ce97969f88c1431a8344a3b7c804f2606c57e2bd2f1bc6e07",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-static-current/check.py",
+      "sha256": "e7f9c4db3a8c681b9043c8bc484cfc71b9d93ed89cad865234a6a90fce49d658",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-static-current/checked.json",
+      "sha256": "a261bbdf0df8a84c65117d67d0d3ed4599a306bb27bb21bc0aaa1929f8d30084",
+      "rights": "Original computational inputs, outputs or witnesses generated for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-static-current/disclosure_checks.py",
+      "sha256": "1b10f425c9e66d8e9595d79f21ceef1c40f7dd2a8d7468b46bdd04a2fbd8a21c",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-static-current/domain-run/stdout.json",
+      "sha256": "a93bf3b1b5ae614db884e5ed0a87b4c55575f7d17c9cbcfbaab264835d0f32f6",
+      "rights": "Original computational inputs, outputs or witnesses generated for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-static-current/domain.py",
+      "sha256": "df18c8033432ab40c7c56157f31ff87e0c49d1df3e8f79bb3320c1922b8792c5",
+      "rights": "Original implementation created for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-static-current/run/stdout.json",
+      "sha256": "a261bbdf0df8a84c65117d67d0d3ed4599a306bb27bb21bc0aaa1929f8d30084",
+      "rights": "Original computational inputs, outputs or witnesses generated for this research. Cleared for this public preprint.",
+      "category": "reproduction"
+    }
+  ],
+  "replay": [
+    {
+      "script": "public-release/reproduce.py",
+      "args": [
+        "--registered-separately"
+      ],
+      "expect": [
+        "Verified 485 proof rows, 244512 RUP steps and corruption controls.",
+        "Matched 2906 chron case identities and reference answers.",
+        "Matched 614 static case identities and reference answers.",
+        "Matched physical constructions, order censuses, capacity witnesses and mutation checks."
+      ]
+    },
+    {
+      "script": "verify-chron-current/check_packet.py",
+      "args": [
+        "blind/reversal-packet.json"
+      ],
+      "expect_json": "verify-chron-current/run/stdout.json"
+    },
+    {
+      "script": "verify-chron-current/domain.py",
+      "args": [
+        "blind/reversal-domain.json"
+      ],
+      "expect_json": "verify-chron-current/domain-run/stdout.json"
+    },
+    {
+      "script": "verify-static-current/check.py",
+      "args": [
+        "blind/static-packet.json"
+      ],
+      "expect_json": "verify-static-current/run/stdout.json"
+    },
+    {
+      "script": "verify-static-current/domain.py",
+      "args": [
+        "blind/static-spec.json"
+      ],
+      "expect_json": "verify-static-current/domain-run/stdout.json"
+    }
+  ],
+  "reproduction_sha256": "11438e23767daac67636ea76d25457e87bfc8e90a9aaa7881aa549fea92edf75"
+}

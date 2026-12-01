@@ -1,0 +1,4 @@
+caps (1, 2, 2, 2, 2): visited=17074 leaves=1458 canonical_solutions=0
+caps (1, 2, 3, 2, 1): visited=51000 leaves=2630 canonical_solutions=4
+  witness in (zero-based gap, variable) order: (0,a) (1,b) (0,b) (2,c) (1,c) (0,c) (2,d) (1,d) (2,e)
+  scalar replay: all 32 truth rows agree

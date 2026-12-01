@@ -1,0 +1,7 @@
+# Interpreting the contact bounds
+
+For n≥5, let four distinct labels have at most two positive physical contacts each and a fifth at most one. For every other label the construction may choose any finite number of contacts. A static directed acyclic network implements k-of-n exactly for k≤3 or k≥n−1. A chronological one-token program implements it exactly for k≤2 or k≥n−1. In the positive cases eight contacts per outside input suffice. At n=6 and k=3 the least number on the single outside label is three.
+
+There is also a five-variable order criterion. Three-of-five is possible with the specified nine slots exactly when the singleton separates two permutations of the four repeated labels and its immediate neighbors are different. Four-of-five cannot be realized on an order in which every repeated label straddles the singleton. The wires are allowed to differ between these two tests.
+
+The conclusions require positive Boolean contacts, directed acyclic wiring or the explicitly defined chronological dynamics, and a cap on global physical copies. The paper gives no classification for general directed cycles, no optimum of eight for arbitrary architectures, and no classification of all integral cap profiles in larger dimensions. The structural static result has a paper proof and an independent finite certificate. The negative five-input chronological instance uses a finite enumeration and a proof that it covers arbitrary chain width and free advances. No proof-assistant verification or human peer review is claimed.
