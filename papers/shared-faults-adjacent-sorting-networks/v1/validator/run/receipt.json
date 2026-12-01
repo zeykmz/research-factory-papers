@@ -1,0 +1,98 @@
+{
+  "command": "python -B -I -X utf8 validator/independent.py blind/question-v2.json",
+  "implementation_sha256": "5b35c1a2c73d9d1e97ec5a27ee2b7888aeb0193b5d7e2d840ea78ee4bf38303a",
+  "inputs_sha256": [
+    "9b8e529b85a5f56177b0b0945f3028768c6ccf797739c31db41fe42ff0bc0aeb"
+  ],
+  "negative_controls": [
+    {
+      "case": "n01",
+      "mutation": "protect the second occurrence",
+      "observed": {
+        "cost": null,
+        "size": null
+      },
+      "outcome": "rejected"
+    },
+    {
+      "case": "n02",
+      "mutation": "remove every gate",
+      "observed": {
+        "cost": 0,
+        "size": 0
+      },
+      "outcome": "rejected"
+    },
+    {
+      "case": "n09",
+      "mutation": "increase price of label zero by one",
+      "observed": {
+        "cost": 1152921504606846983,
+        "size": 2
+      },
+      "outcome": "rejected"
+    },
+    {
+      "case": "n11",
+      "mutation": "append one protected gate at wire zero",
+      "observed": {
+        "cost": null,
+        "size": null
+      },
+      "outcome": "rejected"
+    }
+  ],
+  "packet_sha256": "17d6777300f89bb356a6133330f152106c9f9217423c2a74fc4fac6de20bc013",
+  "python": "3.11.15",
+  "results": {
+    "n01": {
+      "cost": 3,
+      "size": 1
+    },
+    "n02": {
+      "cost": null,
+      "size": null
+    },
+    "n03": {
+      "cost": 0,
+      "size": 0
+    },
+    "n04": {
+      "cost": 18,
+      "size": 3
+    },
+    "n05": {
+      "cost": 3,
+      "size": 1
+    },
+    "n06": {
+      "cost": 0,
+      "size": 1
+    },
+    "n07": {
+      "cost": 1,
+      "size": 1
+    },
+    "n08": {
+      "cost": null,
+      "size": null
+    },
+    "n09": {
+      "cost": 1152921504606846982,
+      "size": 2
+    },
+    "n10": {
+      "cost": 6,
+      "size": 2
+    },
+    "n11": {
+      "cost": 0,
+      "size": 0
+    },
+    "n12": {
+      "cost": 1,
+      "size": 1
+    }
+  },
+  "stdout": "validator/run/stdout.json"
+}

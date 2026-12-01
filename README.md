@@ -1,0 +1,7 @@
+# Research Factory Papers
+
+<!-- research-factory:catalog:start -->
+## Published papers
+
+- [Shared faults in adjacent sorting networks: Formula realization, wire complexity, and the cost of failure](papers/shared-faults-adjacent-sorting-networks/v1/) (v1) · [PDF](papers/shared-faults-adjacent-sorting-networks/v1/paper.pdf)
+<!-- research-factory:catalog:end -->

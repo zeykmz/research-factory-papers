@@ -1,0 +1,461 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage[margin=1.08in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Opt}{\operatorname{OPT}}
+\newcommand{\Cut}{\operatorname{MaxCut}}
+\title{Shared faults in adjacent sorting networks:\\
+Formula realization, wire complexity, and the cost of failure}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A passive fault lets two keys pass through a comparator unchanged.
+Suppose that gates in a given adjacent sorting network carry component
+labels and that one fault disables every gate carrying its label.
+Finding the minimum number of components whose failure leaves some input
+unsorted is polynomial-time solvable when every label occurs once.
+It is APX-complete when every label occurs at most twice, even for
+unit prices and an initially sorting network with no protected gates.
+The reduction compiles a monotone formula into a schedule whose
+sorting predicate agrees with the formula on every live-label
+assignment, using one controlled gate per leaf occurrence and additional
+protected comparisons. For a read-once formula with \(A\) binary
+conjunctions, the minimum number of wires is exactly \(A+2\) when
+acceptance is determined by a single largest key reaching the last
+wire. A three-wire sorter separates this measure from the width needed
+when acceptance means sorting every input. For weighted faults, a
+backward path certificate gives an exact algorithm exponential only in
+the maximum number of labels crossing a cut in time and a
+multiplicity-factor approximation with a sharp example for that
+algorithm.
+\end{abstract}
+
+\section{Introduction}
+A sorting schedule may use the same physical component at several times.
+If that component fails passively, each of its scheduled comparisons
+becomes an identity operation. A diagnosis that counts damaged components
+must pay for their common cause only once. How many uses per component
+does it take for finding the cheapest destructive failure to become hard?
+
+Consider the ascending comparisons on gaps \(1,2,1\) of three wires.
+Repeat the first comparison twice, giving both copies the same label.
+Suppose the other two comparisons are protected. A single component
+fault now removes both copies. On the descending input \(3,2,1\),
+the surviving comparisons on gaps \(2,1\) produce \(1,3,2\).
+If the two copies had separate unit-price labels, both would have to
+fail. This local price change can be read off by inspection. Our
+complexity result allows a component's two uses to lie arbitrarily far
+apart in the schedule.
+
+The proof has two parts. We first build an explicit comparator word for
+a monotone formula. A largest key performs the computation by moving
+right, and protected comparisons turn its final position into a test
+of whether the word sorts every input. Counting the conjunctions yields
+the exact minimum size of the chain for this single-key computation
+(Theorems~\ref{thm:compiler} and~\ref{thm:width}). We then transfer the
+two-bundle choice in Monnot's labeled matching reduction~\cite{monnot}
+to the gates of one adjacent sorter. Its minimum destructive cost
+encodes the size of a maximum cut (Theorem~\ref{thm:hard}). The
+polynomial algorithm for singly occurring labels also supplies the
+constant-factor upper bound at multiplicity two.
+
+\paragraph{Related work.}
+Shannon's relay networks implement conjunction by series composition
+and disjunction by parallel composition~\cite{shannon}.
+Eiben and Kanj represent a monotone formula by a colored graph in
+which an allowed color set supports a terminal path precisely on a
+satisfying assignment \cite[Lemma~6.11]{eiben}. Their bounded-color-use
+hardness results include Lemma~6.5. Label cuts have also been studied
+with explicit bounds on label frequency and path length~\cite{zhang}.
+Monnot's two alternating matchings on each even cycle provide the
+two-bundle choice and the distinct-label objective at frequency two
+\cite[proof of Theorem~2.1]{monnot}. Our construction must realize its
+predicate in a deterministic sequence of adjacent compare-exchanges
+whose input keys can be arbitrary.
+
+Yao and Yao study pass-through failures and serial reinforcement in
+sorting networks~\cite{yao}. Piotr\'ow studies the depth of networks
+constructed to tolerate a prescribed number of passive faults~\cite{piotrow}.
+Here the network is part of the input, and a component may control
+several positions. We use an earlier positional backward-walk
+calculation~\cite{positional}, reproduced in
+Appendix~\ref{app:algorithms}, to price a failure that may span those
+positions.
+
+\section{Schedules and their worst input}
+There are \(n\ge2\) explicitly listed wires numbered from left to
+right. An instruction at gap \(j\in\{1,\ldots,n-1\}\) replaces keys
+\((a,b)\) on wires \(j,j+1\) by \((\min(a,b),\max(a,b))\). A
+\emph{word} is a finite list of such instructions executed in order.
+Each position is protected or bears a label \(x\) from a finite set
+\(X\). Its live bit is \(x=1\) when the component operates. A failed
+set \(D\subseteq X\) bypasses all gates bearing labels in \(D\).
+Protected gates always act. We count the \emph{frequency} of a label
+as its number of positions in the word.
+
+The word \emph{sorts} for a mask \(D\) if it correctly orders every
+input on a totally ordered key domain with at least two values. A
+\emph{destructive} set admits an input whose output has an inversion.
+Given nonnegative rational prices \(w_x\), the \emph{margin} is the
+minimum of \(\sum_{x\in D}w_x\) over destructive \(D\), with value
+\(+\infty\) if none exists. An initially unsorting word has margin zero.
+The ranking and threshold arguments below allow us to test sorting on
+permutations of distinct ranks or on binary inputs regardless of the
+size of the given key domain.
+
+\begin{lemma}\label{lem:descending}
+A fixed surviving adjacent word sorts all inputs if and only if it
+sorts \(n,n-1,\ldots,1\). If a deletion set is destructive, every
+superset is destructive.
+\end{lemma}
+\begin{proof}
+Thresholding keys into small and large values commutes with minimum and
+maximum. A final inversion admits a threshold separating its two values,
+so it suffices to test binary inputs. For an input with \(k\) zeros,
+let \(h_j\) count zeros in the first \(j\) positions, with \(h_0=0\)
+and \(h_n=k\). A live gate changes only \(h_j\) at its own gap \(j\).
+The new count is
+\[
+             h'_j=\min\{h_{j-1}+1,h_{j+1}\}.
+\]
+Indeed the left output is zero as soon as the pair contains any
+zero. The operation is order-preserving in the coordinatewise order and
+satisfies \(h'_j\ge h_j\). The word \(1^{\,n-k}0^k\) has the smallest
+initial prefix counts. If that word ends with \(h_k=k\), every input
+of this weight does, and hence all are sorted. The thresholds of the
+descending permutation give exactly these reverse binary words for
+\(1\le k<n\). Conversely every inversion of the final permutation is
+detected by one such threshold. Finally, omitting extra live gates can
+only decrease the evolving prefix counts, by induction on time.
+It therefore preserves any failure of the test \(h_k=k\).
+\end{proof}
+
+\section{Representing a formula by adjacent comparisons}
+Every formula below is a nonempty tree with variables at its leaves
+and binary \(\land,\lor\) at its internal nodes. It has no constants.
+Different leaves may bear the same variable. Write \(A(H)\) and \(L(H)\)
+for the number of conjunctions and leaf occurrences in the displayed
+tree \(H\).
+
+A unique largest key moves from wire \(j\) to \(j+1\) precisely when
+it occupies \(j\) and a live instruction acts at gap \(j\). Every
+other instruction fixes its position. We can therefore follow a single
+token independently of the values on the remaining wires. A protected
+\emph{sweep} from gap \(a\) through \(b\) is the ascending list
+\(a,a+1,\ldots,b\), interpreted as the empty word if \(a>b\).
+
+\begin{lemma}[Two entries]\label{lem:entries}
+For each live formula \(H\) there is a word on an interval \([s,t]\)
+with \(t-s=1+A(H)\). A token entering at \(s\) finishes at \(t\)
+when \(H=1\) and at \(t-1\) when \(H=0\). A token entering at
+\(s+1\) finishes at \(t\) for every assignment. The multiset of
+labels on its controlled instructions is the multiset of leaves of \(H\).
+\end{lemma}
+\begin{proof}
+For a leaf, use its variable at the single gap \(s\). For a disjunction,
+put the first child's word on \([s,u]\) and the second on \([u-1,t]\)
+and concatenate them. A token starting at \(s\) reaches \(u\) on left
+success, which is the second child's unconditional entry. Left failure
+puts it at \(u-1\), so the second child evaluates the right operand.
+Starting at \(s+1\) reaches \(u\) unconditionally by the first child's
+second-entry property.
+
+For a conjunction, put the children on \([s,u]\) and \([u,t]\).
+Prepend a protected sweep on \(s+1,\ldots,t-1\) to their concatenation
+and append one on \(s,\ldots,t-2\). The opening sweep carries a token
+from \(s+1\) to \(t\), where it stays. A token at \(s\) waits for the
+left child. Its success starts evaluation of the right child at \(u\).
+Its failure leaves the token at \(u-1\), outside the right child's
+interval. The final sweep carries every token below \(t\) to \(t-1\)
+and fixes \(t\). Consequently only success of both children sends the
+ordinary entry to \(t\).
+
+Only the leaf step introduces a controlled gate. The span starts at
+one, adds child spans at a conjunction, and adds the spans less one at
+a disjunction. This is precisely the recurrence for \(1+A(H)\).
+\end{proof}
+
+\begin{theorem}[Formula realization]\label{thm:compiler}
+For any live formula \(H\), an explicit adjacent word sorts all inputs
+exactly on the assignments satisfying \(H\). It uses \(A(H)+2\)
+wires, exactly one labeled gate per leaf occurrence, and
+\(O(L(H)^2)\) gates in total. Equivalently, any monotone formula \(F\)
+on failed-label bits is the exact failure predicate of a word with
+the same leaf multiplicities and with protected gates.
+\end{theorem}
+\begin{proof}
+Use Lemma~\ref{lem:entries} on \([1,n]\). Prepend a protected sweep
+on gaps \(2,\ldots,n-1\) and append a protected adjacent sorter of
+wires \(1,\ldots,n-1\). For distinct ranks, a maximum initially outside
+wire 1 reaches \(n\) in the opening sweep and remains there. A maximum
+initially on wire 1 reaches \(n\) if the formula is true. In either
+case the suffix sorts the remaining ranks. This also sorts tied keys
+on a true assignment, by refining their order to distinct ranks and
+then projecting back to the original keys. On a false assignment take
+a single one on wire 1 and zeros elsewhere. The core leaves the one
+at \(n-1\), and the suffix cannot move it to \(n\).
+
+Writing \(H_v\) for the subtree at \(v\), the core uses exactly
+\[
+    L(H)+2\sum_{v\text{ a conjunction}} A(H_v)
+\]
+gates, since each sweep added at \(v\) has \(A(H_v)\) positions.
+The outer sweep and a bubble sorter add \(n-2+\binom{n-1}{2}\).
+The total is quadratic in \(L(H)\), and the tree recursion prints it
+in polynomial time. Finally set \(H(x)=1-F(1-x)\) (coordinatewise
+complement). Interchanging the connectives in \(F\) gives this live
+formula with the same leaves.
+\end{proof}
+
+\paragraph{A three-leaf realization.}
+For \(H=(x\land y)\lor z\) on three wires, write \(j_x\) for
+gap \(j\) controlled by \(x\), and \(j_*\) for a protected gap. The
+core for \(x\land y\) is \(2_*\,1_x\,2_y\,1_*\). From wire 1 its
+token reaches wire 3 exactly when both gates operate. Otherwise it
+finishes at wire 2, where the final instruction \(2_z\) of the
+disjunction can complete its journey. The full wrapped word is
+\[
+                  2_* \quad
+                  2_*\,1_x\,2_y\,1_*\,2_z \quad 1_* .
+\]
+For example, on \(x=1,y=0,z=0\) the binary input \(100\) ends as
+\(010\). Enabling \(z\) moves the one to wire 3 and makes the whole
+word sort all inputs. The displayed word retains consecutive protected
+comparisons so that the recursive structure can be read directly.
+
+\section{The minimum chain for one token}
+Consider a program on the chain \(1,\ldots,n\) with one token initially
+at 1. An enabled instruction at gap \(j\) sends \(j\) to \(j+1\)
+and fixes every other position. The instructions are read in a fixed
+order. Each is unconditional or enabled by one positive live bit.
+Each distinct bit appears on exactly one instruction. Acceptance means
+that the token finishes at \(n\). The number of chain positions is its
+\emph{width}.
+
+\begin{theorem}\label{thm:width}
+For a read-once formula \(H\) (each variable labels exactly one leaf),
+the minimum width of a program computing \(H\) is \(A(H)+2\), over
+all orders of the bits and any number of unconditional instructions.
+\end{theorem}
+\begin{proof}
+The core in Lemma~\ref{lem:entries} gives the upper bound. Fix any
+candidate program and expose bits in their physical instruction order.
+While the remaining formula has an internal node, assign the next leaf
+the neutral value of its current parent, one for conjunction and zero
+for disjunction. Replace that parent and the leaf by the sibling
+subtree. The replacement implements exactly the restriction and removes
+one internal node. Give the last leaf value zero. The resulting full
+assignment is rejecting and exactly \(A(H)\) of its bits are one.
+
+At each query the current leaf is essential in the residual tree.
+Indeed, set each sibling subtree on its path to the root to the neutral
+value of that parent. Each subtree can attain either Boolean value by
+a constant assignment, and their variables are disjoint. This gives a
+common completion distinguishing the two possible values of the current
+bit after the fixed prefix. If its enabled instruction left the token
+where it was, the two values would yield the same position immediately
+after the query. They would then yield the same final position on the
+distinguishing completion, since that bit is never queried again. Thus
+each of the \(A(H)\) positive replies advances the token once.
+Unconditional instructions can only increase its position. The
+rejecting trajectory ends at or before \(n-1\), whence
+\(1+A(H)\le n-1\).
+\end{proof}
+
+The same integer already has a graph interpretation. In the binary
+series-parallel formula graph of Chen, Oliveira, Servedio and
+Tan~\cite[Section~3]{chen}, a leaf has two vertices. Series composition
+identifies one terminal pair and parallel composition identifies two.
+Induction gives \(A(H)+2\) vertices in their constructed graph.
+Theorem~\ref{thm:width} counts the minimum chain length among all
+chronological, one-token realizations. The chain transformations are
+the elementary maps of Ganyushkin and Mazorchuk up to reversal of
+indices~\cite[Section~2.7]{ganyushkin}. A token reaches \(n\) exactly
+when the enabled word contains \(1,2,\ldots,n-1\) as a subsequence,
+as in the greedy pattern scanner of Brzozowski, Davies and
+Madan~\cite[Section~7.4]{scanner}. Here both the chain length and the
+optional-letter template vary. Read-once formulas also admit branching
+programs with one test node per variable, with freely chosen branch
+destinations~\cite[Proposition~6]{once}. The neutral-value argument
+uses the familiar evasiveness of read-once formulas~\cite{heiman}.
+Its extra conclusion here is that a positive answer consumes a chain
+position on a particular rejecting trajectory.
+
+\begin{proposition}[Full sorting can use fewer wires]\label{prop:separation}
+If a protected adjacent word with one marked instruction per distinct
+variable sorts all inputs exactly on the satisfying assignments of a
+read-once \(H\), then \(\binom n2\ge A(H)+1\).
+For a conjunction of \(d\ge1\) distinct variables the minimum full-sorting
+width is the least \(n\ge2\) with \(\binom n2\ge d\).
+\end{proposition}
+\begin{proof}
+Test the word on the descending permutation, which decides sorting by
+Lemma~\ref{lem:descending}. Apply the same chronological adversary as
+in Theorem~\ref{thm:width}. Each positive answer must change the current
+permutation, since a common completion distinguishes the two values of
+that bit. An active adjacent swap removes one inversion. At least one
+inversion remains at the end of the rejecting run, so the initial
+permutation had at least \(A(H)+1\) inversions. For a \(d\)-way
+conjunction \(A(H)=d-1\). Take a bubble sorter on the least qualifying
+\(n\), with exactly \(\binom n2\) comparisons. Label any \(d\) distinct
+positions and protect the rest. Bypassing even one comparison leaves
+too few to remove all inversions of the descending permutation.
+\end{proof}
+
+On three wires the word \(1_x\,2_y\,1_z\) realizes \(x\land y\land z\)
+as all-input sorting: the intact word sorts, and every proper subword
+leaves an inversion on \(321\). The single-token computation of this
+same conjunction needs four wires. The exact minimum for general
+mixed formulas with full sorting as observable remains open here.
+
+\section{The complexity transition at two occurrences}
+Let the optimization problem take an explicit adjacent word with unit
+label prices and return a minimum-cardinality destructive label set.
+With no protected gates such a set always exists, because bypassing
+all gates leaves the identity on at least two wires.
+
+\begin{theorem}\label{thm:hard}
+The problem is polynomial-time solvable if every label occurs once.
+For labels of frequency at most two it is APX-complete, even when the
+intact network sorts and every gate has a unit-price, unprotected label.
+The corresponding budget decision problem in the latter class is
+NP-complete.
+\end{theorem}
+\begin{proof}
+For the upper bounds, the positional backward-walk algorithm in
+Appendix~\ref{app:algorithms} gives an optimum when labels occur once.
+Charging each occurrence separately and then disabling its entire label
+gives a polynomial factor-two approximation when the maximum frequency
+is two (Theorem~\ref{thm:projection}). A proposed failed set and a
+binary input with an unsorted output give a polynomial decision
+certificate.
+
+For hardness use unweighted Max Cut on simple graphs of maximum degree
+three, an APX-complete problem by Alimonti and Kann
+\cite[Theorem~4.2]{maxcut}. The regular cubic case follows in their
+paragraph immediately after that proof. The construction below works in
+arbitrary degree. Discard isolated vertices and assume \(m=|E|\ge1\),
+since a graph without edges has cut value zero. The two alternatives
+per vertex are the two-bundle mechanism of Monnot's reduction from
+Boolean choices to the two alternating matchings on each even cycle
+\cite[Theorem~2.1, Fig.~1]{monnot}. We specify a cut instance of that
+mechanism to obtain an exact relation between the objective values.
+
+Orient each edge \(e=(u,v)\) arbitrarily. Introduce two distinct failed
+bits \(p_e,q_e\), private to that edge. At each vertex \(w\) form
+bundles \(B_w^0,B_w^1\), inserting one label per incident edge in
+each. For the edge from \(u\) to \(v\), make the following insertions.
+\[
+\begin{array}{c|cc}
+     & B^0 & B^1\\ \hline
+ u   & p_e & q_e\\
+ v   & q_e & p_e
+\end{array}
+\]
+Use the failed-label formula
+\[
+ F=\bigwedge_{w\in V}
+   \left(\left(\bigwedge_{x\in B_w^0}x\right)
+                \lor
+         \left(\bigwedge_{x\in B_w^1}x\right)\right),
+\]
+associating connectives in binary trees and treating singleton
+conjunctions as leaves. There are \(4m\) leaves and every edge label
+appears twice. Theorem~\ref{thm:compiler} gives a protected comparator
+word for its failure predicate. The word sorts when all its labels
+are live, since \(F\) is false on the all-zero failure assignment.
+
+Choose a vertex bit \(\sigma_w\) and fail the union of the selected
+bundles \(B_w^{\sigma_w}\). Opposite endpoint bits choose the same
+edge label, whereas equal endpoint bits choose different labels. For
+a cut of size \(c\) the union thus has size \(2m-c\). Conversely any
+set satisfying \(F\) contains a complete bundle at every vertex.
+Select either complete bundle in a tie. Their union lies inside the
+given set, so the resulting cut satisfies \(2m-c\le |D|\). This
+proves that the protected optimum is \(2m-\Cut(G)\).
+
+To remove protection, replace each protected position by \(2m+1\)
+consecutive copies of its comparison, all bearing fresh and mutually
+distinct singleton labels. Idempotence makes every nonempty surviving
+part of such a run act as one comparator. Since the word before
+replacement has polynomial length, these private runs have polynomial
+total size. Failing all \(2m\) original labels is feasible, and a set
+of cost at most \(2m\) leaves a survivor in every run. Its original
+labels therefore satisfy \(F\) whenever the physical set is destructive.
+Conversely a satisfying original set works with all private labels
+live. Hence the unprotected optimum is still
+\[
+             \Opt=2m-\Cut(G).
+\]
+Larger masks can destroy a whole private run. For \emph{every}
+destructive solution \(D\) we obtain a polynomial decoder as follows.
+If \(|D|\le2m\), use the complete bundles guaranteed above. If
+\(|D|>2m\), return any cut, for instance the empty cut. In both cases
+\(2m-c\le|D|\).
+
+Put \(c^*=\Cut(G)\). A random bipartition has expected cut size \(m/2\),
+so \(c^*\ge m/2\). Consequently
+\[
+    \Opt=2m-c^*\le3c^*,\qquad
+    c^*-c\le |D|-\Opt .
+\]
+These inequalities give an L-reduction with constants \(3\) and \(1\).
+They establish APX-hardness, and the approximation above gives APX
+membership. The exact optimum relation sends a Max Cut decision
+threshold \(K\) to the budget \(2m-K\), proving the decision lower
+bound as well.
+\end{proof}
+
+For a triangle, \(m=3\) and a maximum cut crosses two edges. Choosing
+the bundles for such a cut spends one label on each crossing edge and
+two on the third, for a total of four. Every destructive set of size
+three would decode to a cut crossing all three edges. Replacing protected
+positions by runs of seven private comparisons preserves this argument
+for the unprotected word.
+
+\section{Scope and verification}
+The occurrence-preserving construction allows protected instructions.
+Its conversion to an unprotected optimization instance preserves the
+optimum and the all-solution decoder. Failures of an entire private run
+can introduce additional destructive assignments. The hardness result
+allows the number of wires to grow with the graph. Whether there is a
+better polynomial approximation than the multiplicity bound at
+frequency two remains open here. Proposition~\ref{prop:projection-sharp}
+in the appendix determines the worst case of the specific algorithm
+that charges positions independently.
+
+The accompanying programs test the formula construction on every ordered
+binary tree through four leaves, both connectives at every internal
+node, and all partitions of the leaves into labels. Across 645 formulas
+and 3,950 live masks, direct simulation of 101,364 permutations agreed
+with Boolean evaluation. The width check enumerates reachable token
+transitions for up to three distinct bits, taking closure under protected
+instructions, and compares 53 ordered distinct-leaf formulas. The graph
+checks include all 71 nonempty simple graphs on fixed labeled vertex
+sets of orders two through four. These finite checks exercise the
+implementations. The theorems for arbitrary input sizes follow from
+the arguments above and in the appendix.
+
+\paragraph{Contributions and AI use.}
+Codex AI agents selected the problem, developed the proofs, wrote and ran the code, compared the literature, and drafted this manuscript.
+A separate AI review first examined a blinded question and twelve named
+computational instances, then audited the disclosed proofs. The checkers
+use direct enumeration on finite inputs. The work has not been
+formalized in a proof assistant. The contribution record for this
+local manuscript contains no human authorship attestation.
+
+\appendix
+\input{appendix}
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,148 @@
+{
+  "inputs_sha256": {
+    "blind/problem.json": "c534631a916cb9fb8dcc29743c30dc1b932ffb7508db53d4ccbe8b203f6b1839",
+    "blind/instances.json": "9b8e529b85a5f56177b0b0945f3028768c6ccf797739c31db41fe42ff0bc0aeb",
+    "blind/expected.json": "e7c2528001c7d9fa246c92beee883a45f0a6932eb57e028271e2df91a340cf31",
+    "blind/reference.py": "3bfe396cd82ecd62bb17e1be6ea029a0c484f557344d201b7d631096c07da5df",
+    "scout_formula.py": "57cf84d3115f961b741d7d4adf362aba707891c94edf0399bbc4943a2f245f21",
+    "reduction_check.py": "e0405f38a719b0b4f0811f6583cede8a8357d099027495acec8ed4c4626903fa",
+    "frontier_check.py": "f05682862a212be0e4a1c827e1f5826dfa515d501a8cc7e526f7cffe86be120c"
+  },
+  "python": "3.11.15",
+  "runs": {
+    "blind/reference.py": {
+      "exit_code": 0,
+      "stdout": {
+        "n01": {
+          "cost": 3,
+          "size": 1
+        },
+        "n02": {
+          "cost": null,
+          "size": null
+        },
+        "n03": {
+          "cost": 0,
+          "size": 0
+        },
+        "n04": {
+          "cost": 18,
+          "size": 3
+        },
+        "n05": {
+          "cost": 3,
+          "size": 1
+        },
+        "n06": {
+          "cost": 0,
+          "size": 1
+        },
+        "n07": {
+          "cost": 1,
+          "size": 1
+        },
+        "n08": {
+          "cost": null,
+          "size": null
+        },
+        "n09": {
+          "cost": 1152921504606846982,
+          "size": 2
+        },
+        "n10": {
+          "cost": 6,
+          "size": 2
+        },
+        "n11": {
+          "cost": 0,
+          "size": 0
+        },
+        "n12": {
+          "cost": 1,
+          "size": 1
+        }
+      }
+    },
+    "scout_formula.py": {
+      "exit_code": 0,
+      "stdout": "trees=645 assignments=3950 permutation executions=101364"
+    },
+    "reduction_check.py": {
+      "exit_code": 0,
+      "stdout": {
+        "domain": "all simple graphs on each fixed vertex set [n], n=2,3,4",
+        "counts": {
+          "edgeless_graphs_handled_at_source": 3,
+          "feasible_masks_decoded": 1349,
+          "graph_label_masks": 15752,
+          "nonempty_graphs": 71,
+          "partially_disabled_serial_binary_words": 988288,
+          "protected_binary_words": 988288,
+          "single_edge_physical_masks_through_q": 436
+        },
+        "controls": [
+          {
+            "graph": "triangle",
+            "protected_margin": 4,
+            "one_copy_margin": 3,
+            "one_copy_witness": [
+              0,
+              2,
+              10
+            ],
+            "serial_complete_block_witness_cost": 9
+          },
+          {
+            "graph": "K4",
+            "max_cut": 4,
+            "protected_margin": 8
+          }
+        ]
+      }
+    },
+    "frontier_check.py": {
+      "exit_code": 0,
+      "stdout": {
+        "counts": {
+          "named_cases": 12,
+          "named_label_masks": 184,
+          "named_permutation_runs": 2556,
+          "random_binary_words": 499536,
+          "random_cases": 600,
+          "random_finite_positive": 210,
+          "random_label_masks": 19832,
+          "random_unbreakable": 89,
+          "random_zero": 301
+        },
+        "observed_cut_width_counts": {
+          "0": 243,
+          "1": 182,
+          "2": 80,
+          "3": 56,
+          "4": 26,
+          "5": 12,
+          "6": 1
+        },
+        "position_cost_mutants": {
+          "n01": {
+            "independent_position_cost": 6,
+            "physical_label_cost": 3
+          },
+          "n04": {
+            "independent_position_cost": 25,
+            "physical_label_cost": 18
+          },
+          "n09": {
+            "independent_position_cost": 1152921504606846987,
+            "physical_label_cost": 1152921504606846982
+          },
+          "n12": {
+            "independent_position_cost": 2,
+            "physical_label_cost": 1
+          }
+        },
+        "seed": 20261201
+      }
+    }
+  }
+}

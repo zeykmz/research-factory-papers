@@ -1,0 +1,229 @@
+\section{Backward walks and the cost of a shared failure}\label{app:algorithms}
+
+Number the gaps between adjacent wires from \(1\) to \(n-1\). Fix \(k\) with
+\(1\le k<n\), and take the binary input \(1^{n-k}0^k\). Write \(h_i(t)\)
+for its number of zeros in the first \(i\) wires after the first \(t\) gates
+of the word. Lemma~\ref{lem:descending} gives the criterion for a fixed
+set of bypassed gates: some input with \(k\) zeros fails precisely when
+\(h_k(M)<k\), where \(M\) is the word length. In particular, this
+criterion covers a word that already fails with every gate live.
+
+Start a walk at gap \(k\) and scan the word from its last gate to its
+first. A gate at a different gap leaves the walk in place. At its current
+gap the walk can move one gap left or right. A third choice, to stay and
+mark this occurrence, is available only at an unprotected gate. Call the
+walk admissible if it makes at most \(k-1\) left moves and at most
+\(n-k-1\) right moves. Its price is the sum of the weights of the
+\emph{distinct} labels on its marked occurrences.
+
+\begin{lemma}\label{lem:walk}
+The minimum destructive cost equals the least price of an admissible
+walk, minimized over \(1\le k<n\). The minimum of the empty family is
+\(+\infty\).
+\end{lemma}
+
+\begin{proof}
+The positional walk is the certificate of~\cite{positional}. For
+completeness, a live gate at gap \(i\) has update
+\[
+ h_i(t)=\min\{h_{i-1}(t-1)+1,\ h_{i+1}(t-1)\}.
+\]
+Other coordinates retain their old values, and a bypass leaves the
+entire vector unchanged. The live update is isotone, and each term in
+the minimum is at least the old \(h_i\), since successive prefix counts
+differ by zero or one. Induction over gates therefore shows that
+additional bypasses can only decrease the final prefix counts.
+
+For a fixed destructive mask, choose a failing \(k\) and unwind a term
+attaining the final minimum \(h_k(M)\). At a matching live gate the
+left argument adds one and the right argument adds zero. At a matching
+bypassed gate the term stays and marks the occurrence. After \(L\) left
+and \(R\) right moves, the current index is \(k-L+R\). A branch reaching
+the boundary \(0\) has already added at least \(k\), and one reaching
+\(n\) encounters the constant \(h_n=k\). Neither can give a term below
+\(k\). At time zero, the initial prefix counts give the term
+\[
+ L+h_{k-L+R}(0)
+ = L+\max\{0,k-L+R-(n-k)\}
+ = \max\{L,2k-n+R\}.
+\]
+This is below \(k\) exactly when \(L\le k-1\) and \(R\le n-k-1\).
+These inequalities keep every intermediate index between \(1\) and
+\(n-1\) as well. Every label marked by the resulting walk belongs to the
+destructive mask, so the walk costs at most the mask's price.
+
+Conversely, take an admissible walk and provisionally bypass exactly
+its marked \emph{positions}. The walk supplies a term in the expansion
+of \(h_k(M)\) with the displayed value, hence \(h_k(M)<k\). Now fail
+every label with a marked position. This adds bypasses and preserves
+the strict inequality. The price of this physical failure is the walk
+price. This argument allows the walk to move through another occurrence
+of a label that it marked elsewhere.
+\end{proof}
+
+The last distinction can be seen on the three-wire word \(1,2,1\).
+Give the two outer gates a common label and protect the middle gate.
+For \(k=1\) a backward walk marks the last gate and moves right at the
+first gate. The input \(110\) finishes at \(101\) when only the last
+position is bypassed. It also finishes at \(101\) under the physical
+failure of both outer gates, even though that mask disables the gate
+at which the walk moved.
+
+\section{The positional approximation}
+
+Split each unprotected occurrence into a private label priced at the full
+weight of its original label. Solve this positional instance exactly,
+and return the original labels represented by the chosen positions.
+For a fixed \(k\), Lemma~\ref{lem:walk} gives an exact positional
+algorithm: at each cut retain the minimum cost for every pair \((L,R)\)
+of move counts. The pair determines the current gap, and only a marked
+stay incurs a charge. There are \(k(n-k)\) pairs and at most three
+successors per pair. Summing over \(k\) gives
+\(O((M+1)n^3)\) arithmetic operations. Predecessors for the minimizing
+\(k\) recover the positions. This also gives an exact polynomial
+algorithm for networks of label frequency one.
+
+\begin{theorem}\label{thm:projection}
+If each label occurs at most \(f\) times, where \(f\ge1\), positional
+projection gives a polynomial-time \(f\)-approximation to every finite
+margin with nonnegative rational weights.
+\end{theorem}
+
+\begin{proof}
+For an optimal destructive label set of weight \(C\), bypassing all of
+its positions is a feasible positional solution of weight at most
+\(fC\). Projecting a positional optimum back to labels charges each
+represented label only once. Bypassing the extra occurrences preserves
+failure by Lemma~\ref{lem:walk}. The returned price is at most \(fC\),
+including when \(C=0\). Infinity is detectable: bypass all unprotected
+gates and test the resulting word. Monotonicity implies that a
+destructive mask exists precisely when this test finds a failure.
+\end{proof}
+
+\begin{proposition}\label{prop:projection-sharp}
+For each fixed integer \(f\ge2\), the supremum of the approximation
+ratio of positional projection on positive finite instances is \(f\).
+Three wires, unit prices, an initially sorting word and a unique
+positional optimum suffice to approach the supremum.
+\end{proposition}
+
+\begin{proof}
+Choose an integer \(q\ge2\). Replace the three gates of the sorter
+\(1,2,1\) by respective runs of \(fq,\ fq-1,\ fq+1\) copies. In the
+first run use \(q\) labels, each on \(f\) copies. Use a fresh singleton
+label at every position of the other two runs. By idempotence, any
+nonempty surviving run acts as one comparator. If each run survives,
+the word sorts. Erasing a run leaves at most two effective comparisons,
+which cannot remove all three inversions of the descending permutation.
+Thus destruction is equivalent to erasing a whole run. The unique
+cheapest set of positions consists of the middle run and projects to
+\(fq-1\) labels. The cheapest set of labels erases the first run at cost
+\(q\). The ratio \(f-1/q\) tends to \(f\), giving the lower bound for
+this algorithm. Theorem~\ref{thm:projection} gives the upper bound.
+\end{proof}
+
+\section{An exact algorithm for time-local sharing}
+
+At the cut after position \(t\), let \(B_t\) be the set of labels
+occurring both in positions \(1,\ldots,t\) and in positions
+\(t+1,\ldots,M\). Define the temporal width \(b=\max_{0\le t\le M}|B_t|\).
+Every word of singletons has width zero. Conversely, two consecutive
+copies of the same list of \(d\) distinct labels have width \(d\) at
+their middle cut, although each label occurs only twice.
+
+\begin{theorem}\label{thm:frontier}
+For an explicitly listed word on \(n\) wires, the weighted margin can
+be computed in \(O((M+1)n^3(b+1)2^b)\) elementary operations and
+\(O(M+n^2(b+1)2^b)\) words of working storage. The algorithm is
+fixed-parameter tractable in \(b\).
+\end{theorem}
+
+\begin{proof}
+Fix \(k\) and process the word backward. At cut \(t\) store
+\(D_t(L,R,S)\) for \(S\subseteq B_t\). Its value is the smallest
+total price of a walk over the processed suffix with counts \((L,R)\)
+whose marked labels intersect \(B_t\) in exactly \(S\).
+Set \(D_M(0,0,\varnothing)=0\) and all other entries to infinity.
+
+From a finite entry, use the moves of Lemma~\ref{lem:walk} at gap
+\(k-L+R\), discarding moves that exceed a count bound. A marked stay
+at label \(x\) adds its weight if \(x\notin S\), and replaces \(S\)
+by \(S\cup\{x\}\). Other steps keep the subset and the price.
+In every transition intersect the resulting subset with \(B_{t-1}\).
+Keep the smallest candidate price at each destination.
+
+If \(x\) has already been marked in the suffix and occurs at position
+\(t\), it straddles cut \(t\). Its membership in \(S\) therefore
+determines exactly whether a stay incurs a new charge. A marked label
+discarded at the new cut never occurs in the remaining prefix. These
+facts prove the stated invariant by induction. Moves through positions
+carrying a paid label remain legal by the projection argument in
+Lemma~\ref{lem:walk}. Minimizing at cut zero over the counts and then
+over \(k\) gives the margin.
+
+For each \(k\) a layer has at most \(k(n-k)2^b\) entries. Local bit masks
+can index subsets in dense arrays. First and last occurrences identify
+entries and exits from the cut. Consecutive cuts differ only in the
+label at the gate being processed, so translating a subset to the next
+encoding takes \(O(b+1)\) operations. Two layers suffice for the value
+computation; the sum of the numbers of count pairs over \(k\) is
+\((n^3-n)/6\). This gives the stated bounds with labels indexed by
+integers. To obtain a witness, rerun the winning \(k\) and keep one
+predecessor per retained state at each layer, using at most
+\(O((M+1)n^2(b+1)2^b)\) additional words. The marked labels and input
+\(1^{n-k}0^k\) then witness the reported price.
+
+For rational weights, multiply all costs by the product of their
+denominators. This factor, the scaled prices, and the sum of all scaled
+prices have bit length polynomial in the input length. Thus exact
+integer arithmetic adds a polynomial bit-cost factor to the operation
+bound.
+\end{proof}
+
+\section{Finite checks and limits of the constructions}
+
+The author-side weighted census compared the walk algorithm against
+direct simulation of every binary input under every failed-label
+subset. It included all gap words on two and three wires through length
+five, all four-wire words through length four, and all sorting
+four-wire words of length six. Each word was tested with every choice
+of protected positions and every set partition of the other positions.
+The two weight profiles were all ones and \(w_i=i\bmod 3\), with label
+indices starting at zero in order of first occurrence. Across 206 words
+and 26,452 word--pattern pairs, all 52,904 comparisons agreed:
+31,571 zero margins, 20,321 positive finite margins, and 1,012 infinite
+margins. Each finite optimizing witness was replayed on its reported
+binary input. Separately, direct permutation simulation of the compiler
+covered 645 formulas through four leaf occurrences; the reduction test
+covered all 71 nonempty simple graphs on the fixed vertex sets of orders
+two through four. The finite guard test on those graphs varied a single
+surviving copy per block; the proof by idempotence covers every
+nonempty surviving subword of a block.
+
+An independent implementation received twelve raw schedules, enumerated
+their label masks and permutations, and agreed on both minimum cost and
+minimum cardinality, optimized separately. One control increased a
+price by one and changed the computed optimum from
+\(1{,}152{,}921{,}504{,}606{,}846{,}982\) to
+\(1{,}152{,}921{,}504{,}606{,}846{,}983\). Another made one of two
+shared-label gates permanent and changed a finite margin to infinity.
+The larger census above was an author-side experiment.
+
+Protection also has a structural role. Consider the sorting
+\emph{success} predicate \((a\land b)\lor c\) on three distinct
+live bits. Suppose an unprotected word realized this predicate with
+one comparator per bit. With only \(c\) live, one comparison would sort
+the descending permutation, so \(\binom n2\le1\) and \(n=2\). On two
+wires any surviving comparison sorts, so \(a\) alone would also suffice,
+a contradiction. Serial replacement of a protected comparator preserves
+its action below a specified deletion budget. That property does not
+give an unprotected representation of the original truth table using
+only its original leaves.
+
+Three questions remain. Can a polynomial-time algorithm at label
+frequency two achieve a guarantee smaller than two? Can the dependence
+on temporal width in Theorem~\ref{thm:frontier} be improved? For mixed
+read-once formulas, what is the exact minimum width for all-input
+sorting success when multiple keys may contribute inversions? The
+three-wire word \(1,2,1\), with distinct live bits, already realizes
+their conjunction, whereas a single token needs four wires.
