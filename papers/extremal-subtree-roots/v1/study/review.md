@@ -1,0 +1,3 @@
+# Independent AI technical and editorial checks
+
+Two independent AI sessions first saw only mathematical definitions, raw inputs and prespecified questions. One regenerated all 297 odd small tree identities and integer radius bins. The other recovered the 56 fixture values, the candidate family and its parity-dependent root loss. Neither first response completed the uniform all-tree proof. Their later informed audits traced the remaining structural, asymptotic and boundary arguments. A separate editorial session examined the compiled paper and accepted the revised version after checking the actual PDF, proofs and replay. No human peer review or proof-assistant kernel certification is asserted.

@@ -1,0 +1,3 @@
+# Scope and limitations
+
+The tree polynomial counts each nonempty connected induced vertex set once. The star is the unique maximizer at all odd orders at least three. Combined with the known even-order result this identifies the winner at every order at least two. At sufficiently large orders of either parity the unique second tree is the double star with two and n−4 leaves. Its loss has leading term 2 log(n−1)/(n−1)². The second assertion has no effective first order. A sufficient intermediate inequality can still fail at individual large finite orders. Programs certify finite arithmetic, while proofs in the English manuscript cover the infinite statements. The authorship and authorization steps for an actual journal submission remain pending.

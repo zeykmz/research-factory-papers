@@ -1,0 +1,12 @@
+{
+  "orders": [
+    3,
+    5,
+    7,
+    9,
+    11
+  ],
+  "domain": "Every isomorphism class of unrooted simple trees of each specified order.",
+  "id": "Use the lexicographically least parenthesis code among all roots, preceded by the order and a slash. A rooted vertex has code '(' + concatenation of its children's sorted codes + ')'. Characters compare in ASCII order.",
+  "value": "floor(16384 * maximum modulus of a zero of the subtree polynomial); supply the integer itself."
+}

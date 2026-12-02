@@ -1,0 +1,215 @@
+{
+  "schema": 1,
+  "slug": "extremal-subtree-roots",
+  "version": "v1",
+  "title": "Extremal trees for the modulus of a subtree root",
+  "draft": "22e4d445dcf8c9bc6513b3c72220592a6b6dbd461d3db6a3b9f12aee08700255",
+  "pdf_sha256": "1c4b7e9126f74fe744aecff927bb8f197b5ee31e6e1f1e37745f7c205eac4ebe",
+  "rights_notice": "Original proofs, synthetic trees, computations and cleared summaries for this preprint. Cited third-party works remain with their rights holders. No additional open license is granted.",
+  "files": [
+    {
+      "path": "blind/shape-inputs.json",
+      "sha256": "dfb3feb7de1b06cd92c7a49788fab12558f96c247cf64d1a152ecf5957af833e",
+      "rights": "Original deterministic research code, synthetic mathematical inputs, or computed outputs prepared for this preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "blind/shape-packet.json",
+      "sha256": "5887d95e8a37df17ec76d71a050a26ae1543d85a192634cb69240136e4fea894",
+      "rights": "Original deterministic research code, synthetic mathematical inputs, or computed outputs prepared for this preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "blind/shape-reference.json",
+      "sha256": "1d0a107e5184c4c20345c374f8fc1c953298074b250ae38240c61c1a3976a2fe",
+      "rights": "Original deterministic research code, synthetic mathematical inputs, or computed outputs prepared for this preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "blind/small-domain.json",
+      "sha256": "c830e01de2e55833e8be8d370974c23a70dd6d56db687cfc41a6bb69f445b7e1",
+      "rights": "Original deterministic research code, synthetic mathematical inputs, or computed outputs prepared for this preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "blind/small-packet.json",
+      "sha256": "7acad4b8f4b25a994404b5cc29b143da73ec2843cacefce254aeca27fa70eac1",
+      "rights": "Original deterministic research code, synthetic mathematical inputs, or computed outputs prepared for this preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "blind/small-reference.json",
+      "sha256": "e912f121bb068390f5463e4801e5bc27cac6cebb24b190a6d6f6c5ca43ce2bc7",
+      "rights": "Original deterministic research code, synthetic mathematical inputs, or computed outputs prepared for this preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "exploration/phase-certificate.py",
+      "sha256": "b91773cdffd59bec5ebd18ae1a3200daf40bbb3dd8ab776392789e1cfb52aaf5",
+      "rights": "Original deterministic research code, synthetic mathematical inputs, or computed outputs prepared for this preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "paper.pdf",
+      "sha256": "1c4b7e9126f74fe744aecff927bb8f197b5ee31e6e1f1e37745f7c205eac4ebe",
+      "rights": "Project-produced scholarly PDF compiled from the accepted source. No third-party article or imagery is reproduced.",
+      "category": "manuscript"
+    },
+    {
+      "path": "paper/v1/replay.py",
+      "sha256": "fee90f5804b6c5b3bf3a8785dfd7b158b42ad68ba7fe33d4a4f1f93a45851cc7",
+      "rights": "Original deterministic research code, synthetic mathematical inputs, or computed outputs prepared for this preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "paper/v2/REPRODUCE.md",
+      "sha256": "55216bcb866d741fe9565b705c73d45916dd2ecf92344c377453de52367c0061",
+      "rights": "Original deterministic research code, synthetic mathematical inputs, or computed outputs prepared for this preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "paper/v2/appendix.tex",
+      "sha256": "38128016e43ebb86f265b086fe25932aba7b2353efea7126bc2611b5f3b2e0d6",
+      "rights": "Project-produced accepted source with bibliographic attribution and links.",
+      "category": "source"
+    },
+    {
+      "path": "paper/v2/main.tex",
+      "sha256": "1bd83ddbe2be0c130b1590c9a205df7f4551d57649b31640d80feb48d81003ba",
+      "rights": "Project-produced accepted source with bibliographic attribution and links.",
+      "category": "source"
+    },
+    {
+      "path": "paper/v2/references.bib",
+      "sha256": "77aed0f41e486fbce9aa6e97a715ca7ecba7765c1cc790a81bf2bfe8dde8294f",
+      "rights": "Project-produced accepted source with bibliographic attribution and links.",
+      "category": "source"
+    },
+    {
+      "path": "review-shapes/independent.py",
+      "sha256": "0f85ace4bb6eee0922c74eb96c4b3cdfac00c4191836c4c5ea694addecd8d394",
+      "rights": "Original deterministic research code, synthetic mathematical inputs, or computed outputs prepared for this preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "review-shapes/stdout.json",
+      "sha256": "4dbc564a4af1e915534f0620cecc359f4d8400cecf05ede80da21c32b0d523ae",
+      "rights": "Original deterministic research code, synthetic mathematical inputs, or computed outputs prepared for this preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "review-small/domain.json",
+      "sha256": "726f988379f13a265f308de9208ef8f69e292288cc619046dfafb0b580f0c369",
+      "rights": "Original deterministic research code, synthetic mathematical inputs, or computed outputs prepared for this preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "review-small/domain.py",
+      "sha256": "e92c2c6181dc53be3031890dd1fe040ecb774e54e1fb5e98717fcf69893a96ff",
+      "rights": "Original deterministic research code, synthetic mathematical inputs, or computed outputs prepared for this preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "review-small/radii.json",
+      "sha256": "c5aad99541505badad7f477ef855137a34aeaada2553ea35ac5015638e74be6f",
+      "rights": "Original deterministic research code, synthetic mathematical inputs, or computed outputs prepared for this preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "review-small/radii.py",
+      "sha256": "fefb23a433146985958274eabb0c1efe13591197c22baf0988c4458c020637e0",
+      "rights": "Original deterministic research code, synthetic mathematical inputs, or computed outputs prepared for this preprint.",
+      "category": "reproduction"
+    },
+    {
+      "path": "study/priority.md",
+      "sha256": "2f8916136f35dc24320ea953c00de3628979543103565a017a34a401414c6e75",
+      "rights": "Original public-facing summary of the mathematics, checks, scope or prior work. Primary literature is linked and privately retained reviews are excluded.",
+      "category": "novelty"
+    },
+    {
+      "path": "study/proof.md",
+      "sha256": "a041c21fe509ab634e44f8a004eafd9e4268ab929f29c8b0319f232086ec9ddd",
+      "rights": "Original public-facing summary of the mathematics, checks, scope or prior work. Primary literature is linked and privately retained reviews are excluded.",
+      "category": "proof"
+    },
+    {
+      "path": "study/review.md",
+      "sha256": "fc0cbe26456d500e190f15dfbcee4643a59959a725c5f4ad7954711872d53293",
+      "rights": "Original public-facing summary of the mathematics, checks, scope or prior work. Primary literature is linked and privately retained reviews are excluded.",
+      "category": "review"
+    },
+    {
+      "path": "study/scope.md",
+      "sha256": "fcbedeaeca7be60c646024ea58591acb7bbb7847db2b649a8a18ccdc88f4921c",
+      "rights": "Original public-facing summary of the mathematics, checks, scope or prior work. Primary literature is linked and privately retained reviews are excluded.",
+      "category": "scope"
+    },
+    {
+      "path": "submission/ai-disclosure.md",
+      "sha256": "a55dc100d8fc8b69cfec6220255ab5f1cd1641fa58f73b78e90f7182618b3ff0",
+      "rights": "Original generated unsigned prospective document reviewed for this exact public edition. Journal transmission remains paused.",
+      "category": "ai_disclosure"
+    },
+    {
+      "path": "submission/checklist.md",
+      "sha256": "be7a859a1f76b46b2c0aabd91b8ea8b46d4532c58b452323525700659fd95e20",
+      "rights": "Original generated unsigned prospective document reviewed for this exact public edition. Journal transmission remains paused.",
+      "category": "venue_checklist"
+    },
+    {
+      "path": "submission/cover-letter.md",
+      "sha256": "b56ec518bec5ef749d21eb31c572e21270ddd2af4d7ea84e125e7d1feab88fa0",
+      "rights": "Original generated unsigned prospective document reviewed for this exact public edition. Journal transmission remains paused.",
+      "category": "supplement"
+    },
+    {
+      "path": "submission/cover-letter.pdf",
+      "sha256": "cc3bdf2245053edc8ba6239e85451b737e3a22744181978387110f90a997229b",
+      "rights": "Original generated unsigned prospective document reviewed for this exact public edition. Journal transmission remains paused.",
+      "category": "supplement"
+    },
+    {
+      "path": "submission/journal-fit.md",
+      "sha256": "a6e87effd30ba135f63a845834d2dcc38cb0f2831b582b33db8b4bb894d409a3",
+      "rights": "Original generated unsigned prospective document reviewed for this exact public edition. Journal transmission remains paused.",
+      "category": "supplement"
+    }
+  ],
+  "replay": [
+    {
+      "script": "paper/v1/replay.py",
+      "args": [],
+      "expect": [
+        "30 exact scalar certificates passed.",
+        "297 exact radii and 2 mutations reproduced.",
+        "56 exact radii and 2 mutations reproduced.",
+        "All 297 finite-domain identities reproduced."
+      ]
+    },
+    {
+      "script": "review-small/radii.py",
+      "args": [
+        "blind/small-packet.json"
+      ],
+      "expect_json": "review-small/radii.json"
+    },
+    {
+      "script": "review-small/domain.py",
+      "args": [
+        "blind/small-domain.json"
+      ],
+      "expect_json": "review-small/domain.json"
+    },
+    {
+      "script": "review-shapes/independent.py",
+      "args": [
+        "blind/shape-inputs.json"
+      ],
+      "expect_json": "review-shapes/stdout.json"
+    }
+  ],
+  "reproduction_sha256": "ad7d70bf8393078b26dc857f49e562db049ff6f3eb4b0ef67d65ff5d7290db49",
+  "journal_submission": "PAUSED_BY_USER",
+  "venue_preflight": "1ec83a11f0cdc2a7722f0c941b6136d876d85bcc8a21c7f686c14c320e863451"
+}

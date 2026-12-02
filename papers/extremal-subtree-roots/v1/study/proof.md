@@ -1,0 +1,3 @@
+# Mathematical evidence
+
+At fixed radius the local rooted polynomial bounds the ratio of a tree polynomial to the contribution of subtrees containing its chosen root. Across an internal edge, a crossing subtree is a product of one rooted subtree from each side. This yields a strict nonstar bound through an analytic tail and 30 sets of exact rational comparisons. The second-place proof changes the comparison circle by a multiple of log(m)/m². A four-vertex edge cut excludes large branches, the remaining endpoint-rooted and middle-rooted branches have different factors, and a complex fixed point supplies an actual root of the candidate double star. The manuscript gives both proofs; the exact program is in exploration/phase-certificate.py.

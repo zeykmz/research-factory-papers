@@ -1,0 +1,443 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1.04in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\title{Extremal trees for the modulus of a subtree root}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Among trees of a prescribed order, which ones have a zero of their subtree polynomial farthest from the origin? We prove that the star is the unique maximizer at every odd order, settling the odd case of a conjecture of Brown and Mol. Together with the even-order result of Jin, Ma and Wang, this identifies the maximizer at every order at least two. For all sufficiently large orders \(n\) of either parity, the unique second tree is the double star whose adjacent centers carry two and \(n-4\) leaves. Its gap from the star is asymptotic to \(2\log(n-1)/(n-1)^2\). Cutting an internal edge separates the contribution of subtrees meeting both sides. This gives strict bounds below the known outer disk. The proof for odd orders uses a short exact arithmetic certificate for the small cases.
+\end{abstract}
+
+\section{The first two trees}
+For a finite simple tree \(T\), its subtree polynomial is
+\[
+ \Phi_T(z)=\sum_{\substack{\varnothing\ne S\subseteq V(T)\\T[S]\ {\rm connected}}}z^{|S|}.
+\]
+Each vertex set occurs once. Write \(M(T)=\max\{|z|:\Phi_T(z)=0\}\).
+For \(n\ge2\) and \(m=n-1\), put \(a=m^{1/m}\). The star \(K_{1,m}\) has polynomial \(z((1+z)^m+m)\). Its radius \(R_m=M(K_{1,m})\) is \(1+a\) for odd \(m\) and \(\sqrt{1+a^2+2a\cos(\pi/m)}\) for even \(m\); this follows by locating the roots of \((1+z)^m=-m\) closest in argument to the negative real axis in the \(1+z\) plane \cite{BrownMol,JMW}.
+
+Brown and Mol conjectured that the star is the unique extremal tree at each fixed order and reported checking orders through 18 \cite[paragraph following Conjecture~4.1]{BrownMol}. Their numbered Conjecture~4.1 asks for the larger disk of radius \(1+a\). Jin, Ma and Wang proved that disk bound and characterized equality: precisely the even-order stars reach its boundary \cite[Theorem~1.3]{JMW}. At odd orders the star itself lies strictly inside the disk. A proof of the fixed-order extremal assertion must still distinguish the star from every other tree there.
+
+\begin{theorem}\label{thm:odd}
+For every odd \(n\ge3\), a tree of order \(n\) satisfies \(M(T)\le R_{n-1}\), with equality exactly when \(T\cong K_{1,n-1}\).
+\end{theorem}
+
+The first result raises a structural question. Which change to the star costs the least in maximum root modulus? On \(n\) vertices, one candidate is obtained by subdividing a pendant edge of \(K_{1,n-2}\). Another is obtained from \(K_{1,n-1}\) by reattaching two leaves to a third leaf. Write \(D(i,j)\) for the double star with \(i,j\) pendant leaves at its two adjacent centers. The two candidates are \(D(1,n-3)\) and \(D(2,n-4)\).
+
+\begin{theorem}\label{thm:second}
+For all sufficiently large \(n\) of either parity, \(D(2,n-4)\) is the unique maximizer of \(M(T)\) among nonstars of order \(n\), up to isomorphism. With \(m=n-1\),
+\[
+ R_m-M(D(2,n-4))\sim 2\log(m)/m^2 .
+\]
+\end{theorem}
+
+Total subtree count gives a different ordering. For \(n\ge8\), Yan and Yeh place \(D(1,n-3)\) second and \(D(2,n-4)\) third by \(\Phi_T(1)\) \cite[Corollary~3.9]{YanYeh}. Brown and Mol's density argument uses a central vertex with pendant leaves and two-edge arms \cite[Theorem~3.4]{BrownMol}. Zeng gives the exact polynomial of every double star and strict bounds on its nonzero roots in a shifted annulus \cite{Zeng}. We use that polynomial to locate an actual root of one family, and a comparison over arbitrary tree shapes to exclude competing families. For the first comparison we adapt the rooted estimates of Jin, Ma and Wang at a smaller radius; the cut through an internal edge quantifies the loss from having a nonstar.
+
+\section{Cutting the tree at a fixed radius}
+
+For a vertex \(v\) of a tree \(T\), let \(U_v\) be the generating
+polynomial of the subtrees containing \(v\), with weight \(z^{|S|}\)
+for a subtree on vertex set \(S\). Root each component \(T_i\) of
+\(T-v\) at its neighbor of \(v\), and denote its rooted polynomial by
+\(U_i\). A subtree through \(v\) chooses either the empty set or a
+rooted subtree in each component. A subtree missing \(v\) belongs to
+exactly one component. Thus
+\[
+ U_v=z\prod_i(1+U_i),\qquad \Phi_T-U_v=\sum_i\Phi_{T_i}.
+\]
+We use this decomposition at a fixed radius, adapting the rooted
+comparison of Jin, Ma and Wang~\cite{JMW}.
+
+\begin{lemma}\label{lem:branch}
+Let \(T\) have \(h\) vertices, let \(s>1\), and put \(r=1+s\).
+Suppose \(s^k\le k\) for \(2\le k\le h-1\). For every root \(v\)
+and every \(|z|\ge r\),
+\[
+ |U_v(z)|\ge r s^{h-1},\qquad
+ \left|\frac{\Phi_T(z)-U_v(z)}{U_v(z)}\right|
+ \le\frac{h-1}{s^{h-1}} .
+\]
+\end{lemma}
+
+\begin{proof}
+Induct on \(h\), starting with \(U_v=\Phi_T=z\) for \(h=1\).
+Put \(k_i=|T_i|\), \(t_i=|U_i|\), and
+\[
+ x_k=r s^{k-1},\qquad q_k=(x_k-1)/s^k
+     =1+(1-s^{1-k})/s .
+\]
+By induction \(t_i\ge x_{k_i}\), so \(t_i-1\ge s^{k_i}\).
+The product recurrence and \(\sum_i k_i=h-1\) give the first bound.
+For the second, set \(c_i=1+(k_i-1)/s^{k_i-1}\). Induction gives
+\begin{equation}\label{eq:branch-product}
+ \left|\frac{\Phi_T-U_v}{U_v}\right|
+ \le \frac{\sum_i c_i t_i}{r\prod_i(t_i-1)}
+ \le \frac{\sum_i (s^{k_i-1}+k_i-1)}
+          {s^{h-1}\prod_i q_{k_i}}.
+\end{equation}
+Indeed, in the first fraction the \(i\)th summand contains the factors
+\(t_i/(t_i-1)\) and \(1/(t_j-1)\) for \(j\ne i\), all decreasing.
+We may therefore substitute \(x_{k_i}\) for every \(t_i\).
+Finally,
+\[
+ s^k(kq_k-s^{k-1}-k+1)=(k-s^k)(s^{k-1}-1)\ge0 .
+\]
+The right side vanishes for \(k=1\). Since all \(q_k\ge1\), the
+\(i\)th numerator term divided by the whole product of \(q\)'s
+is at most \(k_i\). Summing proves the bound.
+\end{proof}
+
+\begin{lemma}\label{lem:edge}
+Let a tree on \(m+1\) vertices split at an edge into components \(A,B\)
+of orders \(i,j\ge k\), respectively. Let \(U,V\) be their polynomials
+rooted at the endpoints. Suppose \(s>1\), \(r=1+s\), and \(s^p\le p\)
+for \(2\le p\le m\). For \(|z|\ge r\),
+\[
+ \Phi_T=UV+\Phi_A+\Phi_B,\qquad
+ \frac{|\Phi_A+\Phi_B|}{|UV|}
+ \le \frac{m-1+s^{i-1}+s^{j-1}}{r s^{m-1}} .
+\]
+In particular all zeros lie in \(|z|<r\) if
+\begin{equation}\label{eq:edge-test}
+ r s^{m-1}>m-1+s^{k-1}+s^{m-k}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Subtrees meeting both sides are in bijection with pairs of rooted
+subtrees, one on each side. Apply Lemma~\ref{lem:branch} to bound
+\(|\Phi_A/U|/|V|+|\Phi_B/V|/|U|\), using \(i+j=m+1\).
+The function \(s^{i-1}+s^{m-i}\) is convex and symmetric on
+\([k,m+1-k]\), so its maximum is at either endpoint.
+\end{proof}
+
+\section{The maximum in odd order}
+
+Set \(m=n-1\), now even, and \(a=m^{1/m}\). The star has polynomial
+\(z((1+z)^m+m)\). Among the \(m\) solutions of \((1+z)^m=-m\),
+the two with \(1+z\) making angle \(\pi/m\) with the negative real axis
+give the largest modulus,
+\[
+ R=(1+a^2+2a\cos(\pi/m))^{1/2}.
+\]
+For \(m=2\) there is only the star. For every \(m\ge4\) and
+\(1<s\le R-1\) the power hypothesis of Lemma~\ref{lem:edge} holds.
+Indeed, \(s<a\), and the minimum of \(x^{1/x}\) on \([2,m]\) is
+at an endpoint, with \(m^{1/m}\le 4^{1/4}=\sqrt2\).
+Every nonstar has an internal edge, namely the middle edge of a path
+on four vertices. Its component orders are both at least two.
+
+\subsection[Large orders]{Orders \(m\ge64\)}
+
+Take \(s=R-1\). Subtracting the right side of~\eqref{eq:edge-test}
+at \(k=2\) from its left side gives
+\[
+ D_m(s)=s^m-m+(s-1)(s^{m-2}-1).
+\]
+For \(m\ge64\), \(a\le11/10\), since \(m^{1/m}\) decreases here and
+\((11/10)^{64}>64\). Rationalizing the difference between \(1+a\)
+and \(R\) gives
+\[
+ \frac{a-s}{a}=\frac{2(1-\cos(\pi/m))}{1+a+R}
+ \le \frac{10}{3m^2},
+\]
+using \(R\ge1\) and \(\pi^2<10\). Thus
+\(s\ge1+(\log m)/m-11/(3m^2)>1\). Now \(R>2\), so the denominator
+in the displayed identity exceeds four. It follows that
+\(s\ge a(1-5/(2m^2))\), whence \(s^m\ge m-5/2\) by Bernoulli's
+inequality. In particular,
+\[
+ s-1\ge\frac{\log m-11/(4m)}m>\frac{39}{10m},\qquad
+ s^{m-2}-1\ge\frac{m-5/2}{(11/10)^2}-1>\frac{3m}4 .
+\]
+Here \(\log 64>4\), and the last inequality reduces to \(37m>1484\).
+Consequently \(D_m(s)>-5/2+(39/10)(3/4)>0\).
+Lemma~\ref{lem:edge} excludes every nonstar even on the circle \(|z|=R\).
+
+\subsection[Finite range]{Orders \(4\le m\le62\)}
+
+We compare on a rational circle \(|z|=r<R\), with \(s=r-1>1\).
+The table specifies the tests at each even \(m\). In a circle comparison,
+the strict dominance of \(UV\) or \(U_v\) implies by Rouch\'e's theorem
+that \(\Phi_T\) has all its zeros inside. Each dominant polynomial is
+monic of degree \(n\) and is nonvanishing for \(|z|\ge r\) by
+Lemma~\ref{lem:branch}.
+
+\begin{center}
+\begin{tabular}{c l}
+\hline
+Even \(m\) & Comparisons covering the nonstars\\
+\hline
+\(26,\ldots,62\) & Equation~\eqref{eq:edge-test} at \(k=2\)\\
+\(12,\ldots,24\) & Two-vertex side, or \eqref{eq:edge-test} at \(k=3\)\\
+\(8,10\) & Two-vertex side, branching vertex, or double star\\
+\(6\) & Two-vertex side, two three-vertex branches, or double star\\
+\(4\) & Two-vertex side\\
+\hline
+\end{tabular}
+\end{center}
+
+\paragraph{A two-vertex side.}
+If \(|A|=2\), then \(U=z(1+z)\), \(\Phi_A=z(z+2)\) and
+\(|B|=m-1\). Put \(w=1+z\), \(x=|w|\ge s\), \(C=s^{m-2}+m-2\),
+and \(K=r^2-2>0\). Lemma~\ref{lem:branch} on \(B\) yields
+\[
+ \frac{|\Phi_A+\Phi_B|}{|UV|}
+ \le \frac{|z+2|+C}{r x s^{m-2}}.
+\]
+On this circle \(|z+2|^2=2x^2-K\). By Cauchy--Schwarz,
+\[
+ \frac{|z+2|+C}{x}
+ =\sqrt{2-K/x^2}+\frac{C}{\sqrt K}\frac{\sqrt K}{x}
+ \le\sqrt{2(1+C^2/K)}.
+\]
+The two-vertex test is therefore
+\begin{equation}\label{eq:two-side}
+ (r s^{m-2})^2>2(1+C^2/K).
+\end{equation}
+For \(12\le m\le24\) every remaining internal edge has both sides
+of order at least three. It remains to treat \(m\le10\) when no
+edge cuts off two vertices.
+
+\paragraph{At least three internal vertices.}
+The internal vertices induce a tree, so some \(v\) has two internal
+neighbors. Each heads a component of \(T-v\) of order at least three,
+since two-vertex sides have been excluded. Let \(k_i\) be the component
+orders. They sum to \(m\), so this case requires \(m\ge6\).
+In~\eqref{eq:branch-product} the denominator is at least \(s^m q_3^2\),
+since \(q_k\) increases. The numerator equals
+\(m+\sum_i f(k_i)\), where \(f(k)=s^{k-1}-1\). The function \(f\)
+is superadditive on positive integers. Indeed, writing
+\(A=s^{p-1}, B=s^{q-1}\) gives
+\(f(p+q)-f(p)-f(q)=(s-1)AB+(A-1)(B-1)\ge0\).
+Merge all extra parts into either of the two large ones. Convexity
+then maximizes the sum at \(3,m-3\). Thus \(U_v\) dominates if
+\begin{equation}\label{eq:branch-three}
+ s^m q_3^2>m-2+s^2+s^{m-4}.
+\end{equation}
+This suffices for \(m=8,10\). For \(m=6\) the two components are
+three-vertex paths. Each attaches at its middle vertex, since an
+attachment at an endpoint would give a two-vertex side. Hence
+\[
+ \Phi_T/z=(1+zw^2)^2+2(w^2+2)=z^2w^4+2w^3+5 .
+\]
+The degree-six term \(z^2w^4\) dominates the rest when
+\begin{equation}\label{eq:two-cherries}
+ r^2>2/s+5/s^4 .
+\end{equation}
+Its zeros are \(0,-1\), both inside the circle.
+
+\paragraph{Two internal vertices.}
+The tree is a double star, with \(i,j\) leaves at its two centers,
+\(2\le i\le j\) and \(d=i+j=m-1\). In particular \(m\ge6\).
+Counting subtrees by the centers they contain gives
+\(\Phi_T/z=zw^d+w^i+w^j+d\). Since \(d\) is odd, so is \(j-i>0\).
+The factorization of \(w^{j-i}+1\) by \(w+1=z+2\) has an alternating
+quotient. Thus
+\[
+ \frac{|w^i+w^j|}{x^d}
+ \le |z+2|\sum_{k=i+1}^{j} x^{-k}
+ \le |z+2|\sum_{k=3}^{m-3} x^{-k}.
+\]
+Split the range of \(x\) at \(b=4/3,9/7,5/4\) for \(m=6,8,10\),
+respectively. On \(s\le x\le b\), use \(|z+2|\le\sqrt{2b^2+2-r^2}\).
+On \(x\ge b\), use \(x^{-i}+x^{-j}\le b^{-2}+b^{-(d-2)}\),
+by convexity in \(i\). The two sufficient inequalities are
+\begin{equation}\label{eq:double-cutoff}
+ r>\frac d{s^d}+\sqrt{2b^2+2-r^2}\sum_{k=3}^{m-3}s^{-k},
+ \qquad
+ r>\frac d{b^d}+b^{-2}+b^{-(d-2)} .
+\end{equation}
+They make \(zw^d\) dominant in \(\Phi_T/z\). Its zeros \(0,-1\)
+account for the full degree, and restoring the factor \(z\) adds one
+interior zero. A tree with one internal vertex is the star, so these
+cases exhaust the table.
+
+\paragraph{Rational certificate.}
+For reproducibility, take \(H=10^5\), let \(u\) be the largest integer
+satisfying \(u^m\le mH^m\), and set
+\[
+ c=1-\tfrac12(22/(7m))^2,\quad
+ N=\left\lfloor H^2+u^2+2Hu c\right\rfloor,\quad
+ r=H^{-1}\lfloor\sqrt N\rfloor .
+\]
+The inequalities \(0<c<\cos(\pi/m)\) and \(u/H\le a\) give \(r<R\).
+For the thirty even \(m=4,6,\ldots,62\), rational substitution gives
+\(s>1\) and all the strict inequalities specified in the corresponding
+row of the table. The accompanying standard-library
+Python program \texttt{phase-certificate.py} checks precisely these
+comparisons with assertions enabled. It obtains \(u\) by binary search
+on \([H,2H]\), takes the integer square root of \(N\), and uses rational
+arithmetic thereafter. For the first test in~\eqref{eq:double-cutoff}
+it checks \(s<b\), \(r-d/s^d>0\), and \(2b^2+2-r^2>0\) before squaring.
+This completes the proof of Theorem~\ref{thm:odd}.
+
+\section{The second extremizer}
+
+\begin{proof}[Proof of Theorem~\ref{thm:second}]
+Let \(B_m\) be the double star whose adjacent centers carry \(2\) and
+\(m-3\) leaves. Put \(L=\log m\). We first find a circle that excludes
+every tree except the star and \(B_m\). We then locate a zero of \(B_m\)
+outside that circle and bound its distance in modulus from the star.
+
+\emph{A separating circle.}
+For a parameter \(D=O(L)\), set \(s=a-D/m^2\) and \(r=1+s\).
+We use \(D=5L/2\) and \(D=2L-1\), so \(1<s<a\) for all sufficiently
+large \(m\). In both cases \(s^k\le k\) for \(2\le k\le m\), since
+\((\log x)/x\) has its minimum on \([2,m]\) at \(m\) for large \(m\).
+The following estimates hold for every fixed nonnegative integer \(j\):
+\[
+ s=1+\frac{L}{m}+O\!\left(\frac{L^2}{m^2}\right),\qquad
+ s^m=m-D+O\!\left(\frac{L^2}{m}\right),\qquad s^{m-j}=m+O(L).
+\]
+Indeed, \(s^m=m(1-D/(am^2))^m\), and \(a=1+O(L/m)\).
+If deleting an edge gives two components of orders at least \(d\),
+Lemmas~\ref{lem:branch} and~\ref{lem:edge} give \(M(T)<r\) whenever
+\[
+ E_d(s)=s^m-m+(s^{d-1}-1)(s^{m-d}-1)>0.
+\]
+In fact, the maximum of \(s^{i-1}+s^{m-i}\) on
+\(d\le i\le m+1-d\) is attained at the endpoints by convexity.
+For fixed \(d\), the displayed estimates give
+\[
+ E_d(s)=(d-1)L-D+O(L^2/m).
+\]
+Take \(D=5L/2\) and write \(r_*=1+a-5L/(2m^2)\). Since
+\(E_4(s)=L/2+O(L^2/m)>0\) eventually, we may assume that no edge
+separates two components of orders at least four.
+
+Choose a centroid \(v\) of \(T\), so each component of \(T-v\) has
+order at most \(n/2\). If a component had order at least four, its
+edge to \(v\) would leave at least \(n/2\ge4\) vertices on the other
+side. Thus each component is a single vertex, an edge, or a three-vertex
+path. Among these components, let \(b\) count the edges and the paths
+attached at an endpoint, and let \(g\) count the paths attached at the
+middle. Write \(U\) for the polynomial of subtrees containing \(v\).
+On \(|z|=r_*=1+s\) the product for \(U/z\) has the following factors,
+where the final column bounds their moduli from below:
+\[
+\begin{array}{lcc}
+\text{component and attachment}&\text{factor}&\text{lower bound}\\
+\hline
+\text{single vertex}&1+z&s\\
+\text{edge}&1+z+z^2&\sqrt{3}\,(r_*^2-1)/2\\
+\text{path, endpoint}&(1+z)(1+z^2)&s(r_*^2-1)\\
+\text{path, middle}&1+z(1+z)^2&r_*s^2-1 .
+\end{array}
+\]
+For the quadratic factor, putting \(t=\cos(\arg z)\) gives
+\[
+ |1+z+z^2|^2
+ =4r_*^2\left(t+\frac{1+r_*^2}{4r_*}\right)^2
+       +\frac{3}{4}(r_*^2-1)^2 .
+\]
+The other bounds follow from the reverse triangle inequality.
+After division by \(s\) to the order of the component, the edge
+and endpoint-path bounds tend to \(3\sqrt{3}/2\) and \(3\),
+respectively. Each is therefore at least \(1+c\) eventually, with
+\(c=1/2\). The middle-path bound is exactly
+\(s^3(1+\delta)\), where
+\(\delta=(s^2-1)/s^3=2L/m+O(L^2/m^2)\).
+Since the component orders sum to \(m\),
+\[
+ |U/z|\ge s^m(1+c)^b(1+\delta)^g
+        \ge s^m(1+cb+\delta g).
+\]
+
+A subtree avoiding \(v\) belongs to one component. Its component
+polynomial divided by \(z\) is \(1\), \(2+z\), or \(3+2z+z^2\)
+according to the order. As \(r_*<3\), their sum has modulus at most
+\(m+15(b+g)\). Hence on the circle
+\[
+ |U/z|-|(\Phi_T-U)/z|\ge
+ (s^m-m)+(cs^m-15)b+(\delta s^m-15)g.
+\]
+The constant term is \(-5L/2+O(L^2/m)\). The two coefficients of the
+counts are asymptotic to \(m/2\) and \(2L\), respectively, and thus
+positive eventually. For \(b\ge1\) the expression is bounded below by
+its value at \((1,0)\), which is asymptotic to \(m/2\). For \(g\ge2\)
+the value at \((0,2)\) is asymptotic to \(3L/2\). This proves strict
+dominance for all such counts, including counts growing with \(m\).
+All roots of \(U\) have modulus less than two: the rooted product
+recurrence gives \(|U|\ge2\) on \(|z|\ge2\) by induction from a leaf.
+Since \(U\) is monic of degree \(n\), Rouch\'e's theorem now places
+all \(n\) roots of \(\Phi_T\) inside \(r_*\). The two remaining pairs of
+counts, \((0,0)\) and \((0,1)\), give the star and \(B_m\).
+
+\emph{A competing root.}
+With \(w=1+z\), the double-star formula of Zeng~\cite{Zeng} gives
+\[
+ \Phi_{B_m}(z)/z=w^{m-3}(w^3-w^2+1)+w^2+m-1 .
+\]
+Indeed, the terms for subtrees through both centers, through just one
+center, and through neither are \(z w^{m-1}\), \(w^2+w^{m-3}\), and
+\(m-1\), respectively, after division by \(z\).
+Put \(\theta=0\) for odd \(m\) and \(\theta=\pi\) for even \(m\), and
+let \(u_0=(L+i\theta)/m\). The star has normalized polynomial
+\(w^m+m\), so its largest root modulus is \(R_m=|1+e^{u_0}|\):
+the possible \(w\) have modulus \(a\), and \(-e^{u_0}\) is nearest
+in angle to the negative real axis. In particular
+\(1+a-R_m=O(m^{-2})\) for both parities.
+
+Substituting \(w=-e^u\) into the double-star equation gives
+\((-1)^m e^{mu}H(u)=-mJ(u)\), where
+\[
+ H(u)=1+e^{-u}-e^{-3u},\quad J(u)=1+(e^{2u}-1)/m .
+\]
+On a fixed disk about zero both functions have analytic logarithms
+vanishing at zero. There \(h=\log J-\log H\) satisfies, on shrinking
+the disk if necessary,
+\[
+ h(u)=-2u+O(|u|^2+|u|/m),\qquad h'(u)=O(1)
+\]
+uniformly in \(m\), by Taylor expansion. Since
+\((-1)^m e^{mu_0}=-m\), a fixed point of
+\(u\mapsto u_0+h(u)/m\) supplies a root. On
+\(|u-u_0|\le10L/m^2\) this map has Lipschitz constant \(O(1/m)\)
+and displaces the center by \((2+o(1))L/m^2\). It maps the closed
+disk into itself for large \(m\). Its fixed point satisfies
+\[
+ u=u_0-2u_0/m+O(L^2/m^3).
+\]
+For \(F(x,y)=|1+e^{x+iy}|=(1+e^{2x}+2e^x\cos y)^{1/2}\), the
+derivatives along the segment from \(u_0\) to \(u\) satisfy
+\(F_x=1+O(L/m)\) and \(F_y=O(1/m)\). The corresponding zero
+\(z=-1-e^u\) therefore satisfies
+\[
+ R_m-|z|=\frac{2L}{m^2}+O\!\left(\frac{L^2}{m^3}\right).
+\]
+Since \(1+a-R_m=O(m^{-2})\), this zero lies outside \(r_*\) eventually.
+Thus \(B_m\) strictly exceeds every other nonstar in maximum root modulus.
+
+Finally, the central edge of \(B_m\) separates components of orders
+\(3\) and \(m-2\). Returning to \(D=2L-1\) gives
+\(E_3(s)=1+O(L^2/m)>0\) and hence
+\(M(B_m)<1+a-(2L-1)/m^2\). Together with the constructed zero, this gives
+\[
+ \frac{2L-O(1)}{m^2}
+ \ \le\ R_m-M(B_m)\
+ \le\ \frac{2L}{m^2}+O\!\left(\frac{L^2}{m^3}\right).
+\]
+The lower bound is eventually positive and both bounds are asymptotic to
+\(2L/m^2\). This proves the strict ranking and the gap as \(m\) tends to
+infinity through either parity.
+\end{proof}
+
+\section*{Data and code availability}
+All input trees are synthetic mathematical objects. The accompanying archive contains the scalar certificate, exact reference results, sealed review questions, independent implementations and a one-command offline replay. The case sets and coverage counts are specified in the computational methods below.
+
+\section*{Acknowledgement of AI use}
+OpenAI Codex sessions generated the problem comparison, proofs, experimental code, adversarial reviews and manuscript prose. The work was completed on 2 December 2026. The precise model identifiers for each individual call were not recorded. The accompanying methods and blind problem specifications identify the inputs and the order in which reviewers received them.
+
+\input{appendix}
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}
