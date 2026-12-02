@@ -1,0 +1,7638 @@
+[
+  {
+    "agent_args_sha256": "a9636e1ad83fa94ab18777a9f8313c8d4c0638de56ded723343a0f922d867cc0",
+    "agent_implementation": "llm_agent",
+    "attempts": {
+      "0": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "1": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "10": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "11": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "12": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "13": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "14": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "15": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "16": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "17": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "18": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "19": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "2": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "20": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "21": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "22": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "23": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "24": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "25": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "26": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "27": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "28": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "29": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "3": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "30": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "31": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "32": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "33": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "34": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "35": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "36": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "37": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "38": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "39": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "4": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "40": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "41": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "42": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "43": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "44": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "45": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "46": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "47": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "48": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "49": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "5": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "6": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "7": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "8": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "9": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ]
+    },
+    "base_seed": 300,
+    "blob": "f4847076cbf6e509098d22fbf26ff26a7f2b4603",
+    "domain": "airline",
+    "environment_sha256": "c0bad8efac32d06bfb8a71d956f724051cbe5e4e06772ef9759a377c0d2712ef",
+    "file": "gpt-4.1-2025-04-14_airline_default_gpt-4.1-2025-04-14_4trials.json",
+    "max_errors": 10,
+    "max_steps": 200,
+    "model": "gpt-4.1-2025-04-14",
+    "recorded_commit": "c30d59aaa71c65f9b9eb6a8f8636b48945028fcf",
+    "retrieved_utc": "2026-12-02T12:36:23.495740+00:00",
+    "sha256": "31d19e79b8ddc5934a60701f913ff5fefb41dee5e68f7b813c26254ab2e2d5c8",
+    "size": 8790399,
+    "tasks": {
+      "0": "81e2d3af9effee57726c604376e9e322b126b0a497cdabca59db5f919073410c",
+      "1": "2437bbd8fb1d16f8c42d189583bd728ea22b8e4438e751ee3fd6c432fb16d6d7",
+      "10": "664109d0003ef46a999334af63edefd66100ac68843086b6008367d6b1836e4f",
+      "11": "aa26c2968de8045f60bbb953a585d59bf5168e777efd119803a5ebe0bd5b679e",
+      "12": "618baf7e18b2067fc25207306e7cef1ff9eb48c940c133fafd9ae1cf633c335a",
+      "13": "570449b0187d9205b6f446c2a22998ee45ff1f4c441f9d3752031eefe708c3da",
+      "14": "d9778f2f93f4848448b482a755a632a295bf8245e3f84a52eb24e6b6f82d0a62",
+      "15": "45e4747488c08899ba53d9819526df658818077e6afae793a8f5c110141c0640",
+      "16": "05b47b819787d13c7f0ffd06017e937747f892bbd184bd8101dcd60b046d8e93",
+      "17": "cef9ac7046fb1d20fcc33aef4ae28f78532c4aca3359b6d42743c795493b51ce",
+      "18": "69d4e9c4d8d85963aa90911f5a6e7b03c0c3d050ef30593db9eaef666d9ca8a7",
+      "19": "2ce82a5e3910b1406c2cf3a678da8e12198f6c9a2cf173e8789c50ebb9b62b9d",
+      "2": "13715476b951445c1e94f1f676f366479d1659025e1313d2c8527207c6470316",
+      "20": "e4288b0d94c96e185d08aec55af000ebc48e19151a7aaba9d264829c9bec8fd4",
+      "21": "e0d61be4e6de18df828c154012c2eb432c4e598c8116066a6a7871bbe7c53d6d",
+      "22": "f7669ebe2b17f2728700e6e994da1ed4407358bca9ba9b5068aedaf7193e1e83",
+      "23": "bc06c468120ecc3e727bf9e141ce236b80cd7bfe7061fd6f1f1d21f5b2228e78",
+      "24": "0c7ffb1110067641b876ac987f96894a5e5f492f1c61505841a11355b50c6784",
+      "25": "f90639999b291e0af627e6085f497d2b8aa739957e5ab73bb37971d21800c185",
+      "26": "d3db26d20f1ac934d799e9d36a715bbb677c15e419b0025e87f79c2819f7b606",
+      "27": "3f213252e0ca2d6897d197bd39d3e32524f493ea3c4f2964119ad862693ea674",
+      "28": "648910357335c329b09825367526882412a5834261cfa56d454cd23b21c9e6dd",
+      "29": "6cbd03badbd6f24d4ea8c8e5a296cb0d26b3a4095265417779d585238f50f960",
+      "3": "7eb43de82fe273999045a34302720b1d36c3fb44b1728f9a52e1cb7d1f658724",
+      "30": "b95db8ff53b01569723c6c6df8b193bfe652a52b814cbd979f4c6726a0e603b5",
+      "31": "3e9820449323fe0584238b2bad9ae1483ef355d0dca7913b98cdd36be0dcdb09",
+      "32": "f3e3e8793d059d5a7661fa10432efd08bf344a41749891c24b3a4faa715fe5b0",
+      "33": "6afa90007494c0f4867e74c6d11b4682fe01562520a41591130ca3ebea2957e9",
+      "34": "15ecb76e7fd55fad270a0772c923025d1a699110efa69d08e965179d82814f35",
+      "35": "3c9bc260ea023f894304529c7ed2eec92ca1bcc904a271eec89a8c1835bd6e8f",
+      "36": "60bb93b0da48ec392686ebefed3f49fcd9740f4b251a0228114c9adad9ed9af4",
+      "37": "b07d60336a8bafb6d50e2b3de9bd410063d1efbff7503535903532b16c9b01b8",
+      "38": "aff58b3dd26e19dc01ddcafb2a064d46237b917533e1461ec74d826183960ac6",
+      "39": "f4df35c65801c1760a97dc845c7c7c1c91491658fa1c15e50963da1ca25ede43",
+      "4": "e0882f8e85f36bc54950f1e0cc151ba85fd86d3db0f97e90bcaca681979c9a73",
+      "40": "c77ef1bb4fc93f315afd7f1d61c58f7ca30c1763f9e4e924d73b11a05c9615ff",
+      "41": "970cc754c61409add1135abfa0b8ff721377e73066689067a895ece969ffd249",
+      "42": "df0538ed50e788b24e9e2363faf632951f2a1642d79bdec6ded8c87a1f574b5e",
+      "43": "6cdbef8f9d6d8c524fb9b82ba6b99b90622d29fea0d912d59aab984a1863cfcf",
+      "44": "b4a3b39a7961505281c2fd83604b511d35976b15d1683e3febe2e94339035307",
+      "45": "285d06ce020c95e673a7cb7b1c5fcc11805c94e6dd8f73d1d6a9f13bf38dc669",
+      "46": "523a63fd377bd4a61f93e9c725e63b4797d990d7f1d3eace16845b4e76311031",
+      "47": "c0957af1483d75a3b43d490e362d9961a4d4176b2d21507d889a8734305739e4",
+      "48": "537971790cbe7a8f05b594315fcf9d6c8e8ecf0b80837fa0ec8a9d96b5295056",
+      "49": "6240e3cfaa87419033b5a3c8e9b918622a3ff15fda8109049640d510fa24d8bb",
+      "5": "4e40ead5b0965b5e5f13bfdfa496dec9354db5f022ba46c64578b98f68e907eb",
+      "6": "3206ea44b028d7e1fec3d0a3e7e9a82e577134cc2b05b890958eef2934a18d87",
+      "7": "d30e393e2d0b80f57bf6446ffe3783034aa63ad4a82a3179a2cd81861ab04019",
+      "8": "47c7fe0cd5fde2498435aaddc9cd9420f9e90883cf1f9e5c4e72c57f59213698",
+      "9": "f4908ec684eb2af14aecb7f38b11967e8f1cacd2fafee1242eae568652851e0f"
+    },
+    "url": "https://api.github.com/repos/sierra-research/tau2-bench/git/blobs/f4847076cbf6e509098d22fbf26ff26a7f2b4603",
+    "user_config_sha256": "01391431eeebc029b3472e4f17fb30e58f2444fc02775783b4b46a7ec412cb7f",
+    "user_model": "gpt-4.1-2025-04-14"
+  },
+  {
+    "agent_args_sha256": "a9636e1ad83fa94ab18777a9f8313c8d4c0638de56ded723343a0f922d867cc0",
+    "agent_implementation": "llm_agent",
+    "attempts": {
+      "0": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "1": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "10": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "11": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "12": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "13": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "14": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "15": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "16": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "17": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "18": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "19": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "2": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "20": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "21": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "22": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "23": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "24": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "25": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "26": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "27": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "28": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "29": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "3": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "30": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "31": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "32": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "33": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "34": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "35": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "36": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "37": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "38": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "39": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "4": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "40": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "41": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "42": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "43": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "44": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "45": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "46": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "47": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "48": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "49": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "5": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "6": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "7": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "8": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "9": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ]
+    },
+    "base_seed": 300,
+    "blob": "aa5ff43544e0fb3bd49ce682ba9c0d7bad10e74a",
+    "domain": "airline",
+    "environment_sha256": "c0bad8efac32d06bfb8a71d956f724051cbe5e4e06772ef9759a377c0d2712ef",
+    "file": "claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json",
+    "max_errors": 10,
+    "max_steps": 200,
+    "model": "claude-3-7-sonnet-20250219",
+    "recorded_commit": "c30d59aaa71c65f9b9eb6a8f8636b48945028fcf",
+    "retrieved_utc": "2026-12-02T12:36:23.222791+00:00",
+    "sha256": "40a2c6a246eab27db5cdefda895fbe7f44be78a23d300817248534aa606d66de",
+    "size": 10551448,
+    "tasks": {
+      "0": "81e2d3af9effee57726c604376e9e322b126b0a497cdabca59db5f919073410c",
+      "1": "2437bbd8fb1d16f8c42d189583bd728ea22b8e4438e751ee3fd6c432fb16d6d7",
+      "10": "664109d0003ef46a999334af63edefd66100ac68843086b6008367d6b1836e4f",
+      "11": "aa26c2968de8045f60bbb953a585d59bf5168e777efd119803a5ebe0bd5b679e",
+      "12": "618baf7e18b2067fc25207306e7cef1ff9eb48c940c133fafd9ae1cf633c335a",
+      "13": "570449b0187d9205b6f446c2a22998ee45ff1f4c441f9d3752031eefe708c3da",
+      "14": "d9778f2f93f4848448b482a755a632a295bf8245e3f84a52eb24e6b6f82d0a62",
+      "15": "45e4747488c08899ba53d9819526df658818077e6afae793a8f5c110141c0640",
+      "16": "05b47b819787d13c7f0ffd06017e937747f892bbd184bd8101dcd60b046d8e93",
+      "17": "cef9ac7046fb1d20fcc33aef4ae28f78532c4aca3359b6d42743c795493b51ce",
+      "18": "69d4e9c4d8d85963aa90911f5a6e7b03c0c3d050ef30593db9eaef666d9ca8a7",
+      "19": "2ce82a5e3910b1406c2cf3a678da8e12198f6c9a2cf173e8789c50ebb9b62b9d",
+      "2": "13715476b951445c1e94f1f676f366479d1659025e1313d2c8527207c6470316",
+      "20": "e4288b0d94c96e185d08aec55af000ebc48e19151a7aaba9d264829c9bec8fd4",
+      "21": "e0d61be4e6de18df828c154012c2eb432c4e598c8116066a6a7871bbe7c53d6d",
+      "22": "f7669ebe2b17f2728700e6e994da1ed4407358bca9ba9b5068aedaf7193e1e83",
+      "23": "bc06c468120ecc3e727bf9e141ce236b80cd7bfe7061fd6f1f1d21f5b2228e78",
+      "24": "0c7ffb1110067641b876ac987f96894a5e5f492f1c61505841a11355b50c6784",
+      "25": "f90639999b291e0af627e6085f497d2b8aa739957e5ab73bb37971d21800c185",
+      "26": "d3db26d20f1ac934d799e9d36a715bbb677c15e419b0025e87f79c2819f7b606",
+      "27": "3f213252e0ca2d6897d197bd39d3e32524f493ea3c4f2964119ad862693ea674",
+      "28": "648910357335c329b09825367526882412a5834261cfa56d454cd23b21c9e6dd",
+      "29": "6cbd03badbd6f24d4ea8c8e5a296cb0d26b3a4095265417779d585238f50f960",
+      "3": "7eb43de82fe273999045a34302720b1d36c3fb44b1728f9a52e1cb7d1f658724",
+      "30": "b95db8ff53b01569723c6c6df8b193bfe652a52b814cbd979f4c6726a0e603b5",
+      "31": "3e9820449323fe0584238b2bad9ae1483ef355d0dca7913b98cdd36be0dcdb09",
+      "32": "f3e3e8793d059d5a7661fa10432efd08bf344a41749891c24b3a4faa715fe5b0",
+      "33": "6afa90007494c0f4867e74c6d11b4682fe01562520a41591130ca3ebea2957e9",
+      "34": "15ecb76e7fd55fad270a0772c923025d1a699110efa69d08e965179d82814f35",
+      "35": "3c9bc260ea023f894304529c7ed2eec92ca1bcc904a271eec89a8c1835bd6e8f",
+      "36": "60bb93b0da48ec392686ebefed3f49fcd9740f4b251a0228114c9adad9ed9af4",
+      "37": "b07d60336a8bafb6d50e2b3de9bd410063d1efbff7503535903532b16c9b01b8",
+      "38": "aff58b3dd26e19dc01ddcafb2a064d46237b917533e1461ec74d826183960ac6",
+      "39": "f4df35c65801c1760a97dc845c7c7c1c91491658fa1c15e50963da1ca25ede43",
+      "4": "e0882f8e85f36bc54950f1e0cc151ba85fd86d3db0f97e90bcaca681979c9a73",
+      "40": "c77ef1bb4fc93f315afd7f1d61c58f7ca30c1763f9e4e924d73b11a05c9615ff",
+      "41": "970cc754c61409add1135abfa0b8ff721377e73066689067a895ece969ffd249",
+      "42": "df0538ed50e788b24e9e2363faf632951f2a1642d79bdec6ded8c87a1f574b5e",
+      "43": "6cdbef8f9d6d8c524fb9b82ba6b99b90622d29fea0d912d59aab984a1863cfcf",
+      "44": "b4a3b39a7961505281c2fd83604b511d35976b15d1683e3febe2e94339035307",
+      "45": "285d06ce020c95e673a7cb7b1c5fcc11805c94e6dd8f73d1d6a9f13bf38dc669",
+      "46": "523a63fd377bd4a61f93e9c725e63b4797d990d7f1d3eace16845b4e76311031",
+      "47": "c0957af1483d75a3b43d490e362d9961a4d4176b2d21507d889a8734305739e4",
+      "48": "537971790cbe7a8f05b594315fcf9d6c8e8ecf0b80837fa0ec8a9d96b5295056",
+      "49": "6240e3cfaa87419033b5a3c8e9b918622a3ff15fda8109049640d510fa24d8bb",
+      "5": "4e40ead5b0965b5e5f13bfdfa496dec9354db5f022ba46c64578b98f68e907eb",
+      "6": "3206ea44b028d7e1fec3d0a3e7e9a82e577134cc2b05b890958eef2934a18d87",
+      "7": "d30e393e2d0b80f57bf6446ffe3783034aa63ad4a82a3179a2cd81861ab04019",
+      "8": "47c7fe0cd5fde2498435aaddc9cd9420f9e90883cf1f9e5c4e72c57f59213698",
+      "9": "f4908ec684eb2af14aecb7f38b11967e8f1cacd2fafee1242eae568652851e0f"
+    },
+    "url": "https://api.github.com/repos/sierra-research/tau2-bench/git/blobs/aa5ff43544e0fb3bd49ce682ba9c0d7bad10e74a",
+    "user_config_sha256": "01391431eeebc029b3472e4f17fb30e58f2444fc02775783b4b46a7ec412cb7f",
+    "user_model": "gpt-4.1-2025-04-14"
+  },
+  {
+    "agent_args_sha256": "a9636e1ad83fa94ab18777a9f8313c8d4c0638de56ded723343a0f922d867cc0",
+    "agent_implementation": "llm_agent",
+    "attempts": {
+      "0": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "1": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "10": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "100": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "101": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "102": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "103": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "104": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "105": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "106": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "107": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "108": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "109": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "11": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "110": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "111": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "112": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "113": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "12": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "13": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "14": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "15": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "16": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "17": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "18": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "19": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "2": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "20": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "21": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "22": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "23": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "24": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "25": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "26": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "27": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "28": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "29": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "3": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "30": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "31": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "32": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "33": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "34": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "35": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "36": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "37": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "38": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "39": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "4": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "40": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "41": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "42": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "43": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "44": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "45": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "46": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "47": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "48": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "49": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "5": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "50": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "51": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "52": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "53": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "54": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "55": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "56": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "57": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "58": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "59": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "6": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "60": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "61": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "62": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "63": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "64": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "65": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "66": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "67": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "68": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "69": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "7": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "70": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "71": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "72": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "73": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "74": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "75": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "76": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "77": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "78": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "79": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "8": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "80": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "81": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "82": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "83": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "84": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "85": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "86": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "87": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "88": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "89": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "9": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "90": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "91": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "92": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "93": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "94": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "95": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "96": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "97": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "98": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "99": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ]
+    },
+    "base_seed": 300,
+    "blob": "b30d695834f16ddbb114e254e9fc35376d819f6b",
+    "domain": "retail",
+    "environment_sha256": "5f0f8120d19b0f3a3eea4b00d3bd4106f118249392d5eb3f5ee9b7046934d2f0",
+    "file": "gpt-4.1-2025-04-14_retail_default_gpt-4.1-2025-04-14_4trials.json",
+    "max_errors": 10,
+    "max_steps": 200,
+    "model": "gpt-4.1-2025-04-14",
+    "recorded_commit": "c30d59aaa71c65f9b9eb6a8f8636b48945028fcf",
+    "retrieved_utc": "2026-12-02T12:36:27.734579+00:00",
+    "sha256": "5fc5b96ada0fe46a463eaed98d1bfed9947fe073bac052290162dae18d71394e",
+    "size": 22044059,
+    "tasks": {
+      "0": "8a8f779a817c52965cb17268792decec40de057431f2de47d933ba1fc4e4cbe2",
+      "1": "815aea0d49f569f0402432261f5dd86ab8627d6a7eaa020866bf5d237679e06a",
+      "10": "3221b6bc36e3e3aa9b7e4e9b6dfae308b6e5d18ac8207d0179684bcf7646ff9e",
+      "100": "c7ff23fe54c87e3a9c16be89c1ec5a546d459bdabe31369b6a71fa72f25897ec",
+      "101": "edb8eda6a3c51d4c9fa63168ac4ff41e9e95c44d3d4d0fb19a983ea3ac989889",
+      "102": "8e9907c271b4eaffca4810ab0a853f1feacc3c8f810338bd05eff0e33e1da58f",
+      "103": "535b7f95a9c0f5d5e77bd95e2adb375cbd32f1cd30297216aa18f2adbc7fa94a",
+      "104": "76821aa5d26a55d1ec8f6b2aa25f9c6b1ac92c682a5fe6986e186d2d4641456d",
+      "105": "d57db22ebbdac196ab2707f5e78cdafb4f663637e2c66d9edd4e8d67c43afff0",
+      "106": "34a87630591b8d185a7b36393c279c37ef45065cc06116c959c4bb696ef3fb9a",
+      "107": "fa220e0f48d4ff51e82fa1c51d0804522f6f3085caa31cf3faf0a59be7ee48fc",
+      "108": "3efee32247f8c728cdedfb6e6c10a838f3c4e71ab9ea49fc3cd65b52c6f883c1",
+      "109": "4a1e1f52572540d8738b03f1c1bd13489c8c2bf4ee0b6373720e6fa13274a7ae",
+      "11": "ee2736ea72c95168673a0bc3afc1062a1ae3721f4471cbce9129122c3ea0de85",
+      "110": "a63ca5c2c7ec113f1c5bd48103508ef82bf0cc0135fc565b2252f9db4b820505",
+      "111": "c7e7f705e99423b846661b3839c6c911bf13400a479d28417f32e4228eb21227",
+      "112": "04cdb2a9ee2a676e394ea96c84b8cc24c4f049c2558ec4e830362e6c7b826e08",
+      "113": "cb4a26b62571bd8de1cd27dfaac7fcc2695d72abca1c67c566bef467519bbd60",
+      "12": "6a36b0fb968d365abe8028301573d0c60970d284e567f31a64e054d639b2b891",
+      "13": "8a4dca0b1250c2c2d1eb92be0fa052c57efbb158f010e757a7219e61445b54bd",
+      "14": "b7fd07e9eec815ef30b085844c11a28a985e5a681374ee758aa22b488a67da68",
+      "15": "4a16f9572369f8008d85ef12bf6e06ab0d788d764238892824fd62a5b71bf987",
+      "16": "1a688a4ba1e8f3eb982ad83ce9040bd43020f01648fa2a876addf1ebe11f28e6",
+      "17": "95a16990efad1c898305cc48a4d5186ef2ff02004d0361f95855e1605a797074",
+      "18": "262fa1c6a08b1a7d16968da2dc0a33cf45ad1eb2cfc6f41b38e9dd3fca49c4c4",
+      "19": "a91b3397c9b47f191c92fb659e90e2acaacf712ce3ac176d4e248c9a408c1342",
+      "2": "38822bfd99cb23707773c8c9c7c78185023f817cbd47d7fdaacc087ca0d72b09",
+      "20": "7b757849e2f244f03145db5f7fb1bdf7c96325ef4f15a9a9107128f49111ddfa",
+      "21": "6efa0b77b0d756c88ee1d788fb08a7abc3cbc7c92d562570bd48af6756cbb65d",
+      "22": "4975f6f49935ede96de1882b2da000a93565f477dffbf3d0cfb5dfdb6801d393",
+      "23": "3caffe77f51efa2ccbae785c1c39f679bd5c90421b8e08a8ceb495dbbc9252a6",
+      "24": "4b2deab990e47d25a3e39fa9d2893a690e123a78eb841cdcd2178194d5e0a639",
+      "25": "3faf166bf2e9d4097adb1dcd807cf262a5c4d444ea4ec00dcb6423cf4e26856d",
+      "26": "fed560a1b3528185e8029da35b687c956874bfa5d5bf4a510382b545289481ca",
+      "27": "f17e6e8f3839101088410f096aabfd5e0be1526d5ef29a25cdbd9259c5232601",
+      "28": "879ba936f16cf600408ad38b6b669d525d746c4932dbf3edfa6ec9f87b97ec29",
+      "29": "1c9b53bdcfcb20e90de3ec91457fb81083bab6f5b278b90122072d31df9016fd",
+      "3": "25312a16a92fd39fc5be797ce03e1c9b43dd5d5b0f4bc782bbe497b07f642af3",
+      "30": "db1681b96ccf3ea7b4db98ac9a1a758f7be1160cb7f5c9639d2012f1dbef8afe",
+      "31": "be2645a9ca73a713862d9c724ff22f02325c956668ceca1a318da895bfa66e33",
+      "32": "03561069eb1822135ab9d00cff090b78c6449d8d7fda3c8f28387862514257c1",
+      "33": "27b09008c8ed65090d37f1b47485fc159422d4f9cb8fd8a4e7510abb57b78462",
+      "34": "f6ec7b9034c673b164068c6f87f3a407ae9ed46ac2dcb4f5cef592ff90f8ad5b",
+      "35": "455ea01b4a7fae2b1548c80c36ba931ee7152aade41f845e7e74271b94ed2103",
+      "36": "69c65ca764dc953bce425a23448ea8097fb249e0e13c035c5ffbeeb23da6d257",
+      "37": "c1c3d4e59677f436e4a14125b642d447f3c8f8b845d7d85ad069340d0e419f3d",
+      "38": "68b7bf9d1c9f1dc10d68823a6ee9af654282d570aa975a278e51261b18086aa7",
+      "39": "c1fa72bae13ca2bac3f513376e97aedbfb1b98c2447cfcfbf2516862a5864f90",
+      "4": "3c691c76c40030e6fe5e10e9bace6665598d6ac21ee7d2a0bfba44286b8a29a6",
+      "40": "2e016144f0a7f2ca5c2902844786f8f53fe0367f0f98a2a4ea16fbea6b36bec4",
+      "41": "404b36745f0d43e7010caa7e6fb5dbd6feb2fe684e14dbdd288ac20b790f5323",
+      "42": "f61ff3da41aa6691be1c029bf4a782717585b206fb0b387865071db1dcb76cc8",
+      "43": "62c36915ab0d2be12a94fe05d4175e4c706a2e3d756a25e4d1a06e9a883e762d",
+      "44": "513b43e77735a6f86f0fa8387753e67534f0646a885cef81be4c82bb4f6f850a",
+      "45": "5139e7cc36603dc0985a674c4e7ec5d90e61dce1cdf04afe449ce12bd2cd234a",
+      "46": "3781a078d350dfcfa06e946d754b46110cb52cb26216c9e1dcb61c79a43c792d",
+      "47": "b77530a94e3192726d41578480791479370b76c9efc4c41129812e520b9b8edb",
+      "48": "9e68cf90a2766d7dec00369890311cd0f8f1509607f4afdc6ab940d2cb4ad796",
+      "49": "65ab17037a5bc2c112e6ae3d7f4b8627dbc6e8b82d494f98e18f85bfc5d54664",
+      "5": "90b3fb4cd2ef958f7db76090f166d8d7e339c4adaff24d77ac90bb35f139308c",
+      "50": "fd7c65400569b2add98ed44326de403e138a0e03ccad775127ae05f81ad5ba64",
+      "51": "bbf6e1b0a70d11f9a0c4d7b697640afb87182be853126e7d811d0460a8d0b7f1",
+      "52": "c1e9263b41a1eab3e7961b17036a6baec54f9c9fd67f41ebba51b0d1a925cfe6",
+      "53": "96b7b45df1f20619f93eba8707b4807d7546a3b42fdc1e21e9ec967f02f7526b",
+      "54": "6e9f98f1ae811c73c8f2c269fac16bad359355ac16518dec79990298230abcc1",
+      "55": "2d9a8b2d4ae4af3da47579bde4fff103be61fb220067cef5c58d3d22c7f5da7b",
+      "56": "3c90d0228e84be18ff9a9b24239e1bba534ce71c3d0a33c03cf6a8f5e1b95ad8",
+      "57": "498c7bf699e78c713e5ba34200fd59e6fdb79336a0214506b98ca937c5dfce4b",
+      "58": "d74e09857e4ba9ff168bbd5ae31b1ad06739d4a9082c9ed2e2d18fa67cfffdca",
+      "59": "068b5f1194b83dbcebd135acf39385584c0dff9e006f93721a19d0536814bb1e",
+      "6": "fbcb1c0325478680609b0c14d6039fa614e3016305de97db9c147e9e8262a2dc",
+      "60": "042538f84eb43d9bdcdc2aece99ba13b39b38e7126d7065a332307449db7f963",
+      "61": "537ae29eddd210e09e1591be36caf9f1d94911720ecae696888762fafe6632d5",
+      "62": "b61b1da55b5c844a89db6caf8bd493be0d3d28cc6d18685cc630f7a3ac2576a4",
+      "63": "c8f9839a8663818dd950b67df115dfad28ef41fc181aa4c3c3743ea9dddfeef1",
+      "64": "95216bd29500e11aea68bfc9a83ef9a292cedd29fc2918df9044fc4a498f6c72",
+      "65": "e047fd9e78c55e35a1c94dc9fb51a95bb3fcc989764e725c5df52e2cb3af8f58",
+      "66": "34ca6a592e3752c91077f151d3835ca77682a92c39e928476ed7bd19bc34968f",
+      "67": "9444c7855e2e83f0edfebf90888255ebead56b187e041c1bbb0a1e2c085e07e6",
+      "68": "5190b9246193659be1c38fb6ca2ba4d4d15b1e1dc1420cde2fe8cb941ee81de8",
+      "69": "2f2cf7a80ceb40c7b325d6fe84f421b7a57c618a494b37756d33326fbfcb5613",
+      "7": "9dce58ed0ebc93cb29b51d19c99c9eba6f6c963b4a7720bf8d8251687c458706",
+      "70": "b0c6f6a8c6124cef54c7f6fb73a24cd8bfdd659c6131a1d2123b660528d45417",
+      "71": "a6c1546d46fc5f72e33a6f9cf65d1b21755642efd75c4bab9dcf4adf5a58cfef",
+      "72": "9fc8a6e5c16eb7cf5f3ab2ddbfabe74469fe72bcc5f814ade2904f3178c6c3ce",
+      "73": "1966b6a3feefb0e3b3965bb28e18a196e69480cc592569531448cf4b402a534c",
+      "74": "b2ee106471549b7d2af4c9ec928264dd19a00caa91eb7b1f1a218ff8ef2429d9",
+      "75": "793e34d8afca41fbb85b57698ead85e9648a148a6e91634f42ded9b79ec623b6",
+      "76": "56d109c2f0f1b282be20c7c3f76476066210be4395b4dfa7268343f73a72101d",
+      "77": "b2bca567ffb9e015f8b61ee327c5280751ffff21997fd8a68b1833d332194ed8",
+      "78": "48e2a90fde4478782698e12c12aeb7348fdd72877ccf0cd5e8f88dd41900d5aa",
+      "79": "15db37ae06612e41db5734774a8e37bd7bb01cc59264b4827ac89446ff480121",
+      "8": "cea3622cb3bc5a7946052f1030fd80649ab88b69bf842bb357efa40d6d297177",
+      "80": "dcd0df2818d3c54052fa0d3ea4a106f746e0031f14572e082a809b3a83d8e033",
+      "81": "370f42b01b24f19440bc39cfa6ffb2f1fb166e0182dcb9c046b765fa31aaff3a",
+      "82": "0467192a2772dc045b230da5fa9147c9290292118d4673376217d6cc899b98e6",
+      "83": "9668e7cf89a90a3f3dad01614f607f0492bba39d9a954fd4bc4d2e639cb68556",
+      "84": "a17b8461cd6b46f8c11bd587bb6b92ac609b4ebe5e9db1037141b268f9d39360",
+      "85": "2a43a451d3595401110a31b2663523a9b60cbec959eaba67f1c2ca07727fcc49",
+      "86": "9ebd466cc880779944941acae3321bfaf2ed1aedc72793b5efde34026aeeab1c",
+      "87": "f3786739eb196136bba3055772cf8ac47e1db24e0d24b02b165fed4921c01170",
+      "88": "d2211a9e39f84d4197dfe13e7ef75a3dd357a7308697f12db9b52c1a813ece79",
+      "89": "45f1ce08b7de83062d8621a3509cbf007b24c587531268dddb953ce1e3c5d6b2",
+      "9": "6efc791124547828e872121f079b718f3849cfb47ae1f57c678ce31a05355275",
+      "90": "0e23eb836dbf401fd824bd6438b5cbe1570739d07d936e11256fe0b1c287e12a",
+      "91": "5df815132a30c5cf8ca25fae893e4e493969286aa8b97543c7b91981fda05f5d",
+      "92": "2b1986ba38553a099c9b0a8fc46180c014ea37c34d16c279fbe3f3b5703be599",
+      "93": "e1fcdb2224d3d79229a063598bfbf1a2b01a29602e6072115879c8a056a18593",
+      "94": "35154b05fb8e53e0bef91bae22fc739149d970ae99e9a8ec1c54df40cb2522e6",
+      "95": "db31c0b39b89a35f63eaf8fbe06ee0bb35d28fb79dde699cbfc426b4d211128c",
+      "96": "694ea559a8232b007b103a2deac901895438cacabbc506cfa28df1661860f303",
+      "97": "349886ba81a783d8a7f8aee942441859a0d1160bfc907e3ca5d3e3768892a92f",
+      "98": "fa185c550babce71e1d1570728f41d2466f8efc585210148a46d1d7d2bfe76a7",
+      "99": "9a5945ea9fd70ea6e787a25c2a86eab91045a7489d5c3c63d1c98dab18b7b9ee"
+    },
+    "url": "https://api.github.com/repos/sierra-research/tau2-bench/git/blobs/b30d695834f16ddbb114e254e9fc35376d819f6b",
+    "user_config_sha256": "01391431eeebc029b3472e4f17fb30e58f2444fc02775783b4b46a7ec412cb7f",
+    "user_model": "gpt-4.1-2025-04-14"
+  },
+  {
+    "agent_args_sha256": "a9636e1ad83fa94ab18777a9f8313c8d4c0638de56ded723343a0f922d867cc0",
+    "agent_implementation": "llm_agent",
+    "attempts": {
+      "0": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "1": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "10": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "100": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "101": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "102": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "103": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "104": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "105": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "106": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "107": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "108": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "109": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "11": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "110": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "111": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "112": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "113": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "12": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "13": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "14": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "15": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "16": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "17": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "18": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "19": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "2": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "20": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "21": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "22": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "23": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "24": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "25": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "26": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "27": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "28": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "29": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "3": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "30": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "31": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "32": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "33": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "34": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "35": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "36": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "37": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "38": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "39": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "4": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "40": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "41": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "42": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "43": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "44": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "45": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "46": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "47": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "48": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "49": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "5": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "50": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "51": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "52": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "53": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "54": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "55": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "56": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "57": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "58": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "59": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "6": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "60": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "61": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "62": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "63": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "64": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "65": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "66": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "67": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "68": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "69": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "7": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "70": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "71": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "72": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "73": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "74": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "75": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "76": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "77": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "78": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "79": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "8": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "80": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "81": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "82": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "83": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "84": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "85": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "86": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "87": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "88": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "89": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "9": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "90": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "91": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "92": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "93": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "94": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "95": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "96": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "97": [
+        {
+          "reward": 1,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "98": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ],
+      "99": [
+        {
+          "reward": 0,
+          "seed": 626729,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 373753,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 0,
+          "seed": 361454,
+          "termination": "user_stop"
+        },
+        {
+          "reward": 1,
+          "seed": 1567,
+          "termination": "user_stop"
+        }
+      ]
+    },
+    "base_seed": 300,
+    "blob": "1b0e345db5bd9ae5cecfc70ff399f590be70c4f8",
+    "domain": "retail",
+    "environment_sha256": "5f0f8120d19b0f3a3eea4b00d3bd4106f118249392d5eb3f5ee9b7046934d2f0",
+    "file": "claude-3-7-sonnet-20250219_retail_default_gpt-4.1-2025-04-14_4trials.json",
+    "max_errors": 10,
+    "max_steps": 200,
+    "model": "claude-3-7-sonnet-20250219",
+    "recorded_commit": "c30d59aaa71c65f9b9eb6a8f8636b48945028fcf",
+    "retrieved_utc": "2026-12-02T12:36:28.014265+00:00",
+    "sha256": "ed41dbd18c080154156484e3a0122c095e324a11367a640d88e15956daed7b9d",
+    "size": 24908843,
+    "tasks": {
+      "0": "8a8f779a817c52965cb17268792decec40de057431f2de47d933ba1fc4e4cbe2",
+      "1": "815aea0d49f569f0402432261f5dd86ab8627d6a7eaa020866bf5d237679e06a",
+      "10": "3221b6bc36e3e3aa9b7e4e9b6dfae308b6e5d18ac8207d0179684bcf7646ff9e",
+      "100": "c7ff23fe54c87e3a9c16be89c1ec5a546d459bdabe31369b6a71fa72f25897ec",
+      "101": "edb8eda6a3c51d4c9fa63168ac4ff41e9e95c44d3d4d0fb19a983ea3ac989889",
+      "102": "8e9907c271b4eaffca4810ab0a853f1feacc3c8f810338bd05eff0e33e1da58f",
+      "103": "535b7f95a9c0f5d5e77bd95e2adb375cbd32f1cd30297216aa18f2adbc7fa94a",
+      "104": "76821aa5d26a55d1ec8f6b2aa25f9c6b1ac92c682a5fe6986e186d2d4641456d",
+      "105": "d57db22ebbdac196ab2707f5e78cdafb4f663637e2c66d9edd4e8d67c43afff0",
+      "106": "34a87630591b8d185a7b36393c279c37ef45065cc06116c959c4bb696ef3fb9a",
+      "107": "fa220e0f48d4ff51e82fa1c51d0804522f6f3085caa31cf3faf0a59be7ee48fc",
+      "108": "3efee32247f8c728cdedfb6e6c10a838f3c4e71ab9ea49fc3cd65b52c6f883c1",
+      "109": "4a1e1f52572540d8738b03f1c1bd13489c8c2bf4ee0b6373720e6fa13274a7ae",
+      "11": "ee2736ea72c95168673a0bc3afc1062a1ae3721f4471cbce9129122c3ea0de85",
+      "110": "a63ca5c2c7ec113f1c5bd48103508ef82bf0cc0135fc565b2252f9db4b820505",
+      "111": "c7e7f705e99423b846661b3839c6c911bf13400a479d28417f32e4228eb21227",
+      "112": "04cdb2a9ee2a676e394ea96c84b8cc24c4f049c2558ec4e830362e6c7b826e08",
+      "113": "cb4a26b62571bd8de1cd27dfaac7fcc2695d72abca1c67c566bef467519bbd60",
+      "12": "6a36b0fb968d365abe8028301573d0c60970d284e567f31a64e054d639b2b891",
+      "13": "8a4dca0b1250c2c2d1eb92be0fa052c57efbb158f010e757a7219e61445b54bd",
+      "14": "b7fd07e9eec815ef30b085844c11a28a985e5a681374ee758aa22b488a67da68",
+      "15": "4a16f9572369f8008d85ef12bf6e06ab0d788d764238892824fd62a5b71bf987",
+      "16": "1a688a4ba1e8f3eb982ad83ce9040bd43020f01648fa2a876addf1ebe11f28e6",
+      "17": "95a16990efad1c898305cc48a4d5186ef2ff02004d0361f95855e1605a797074",
+      "18": "262fa1c6a08b1a7d16968da2dc0a33cf45ad1eb2cfc6f41b38e9dd3fca49c4c4",
+      "19": "a91b3397c9b47f191c92fb659e90e2acaacf712ce3ac176d4e248c9a408c1342",
+      "2": "38822bfd99cb23707773c8c9c7c78185023f817cbd47d7fdaacc087ca0d72b09",
+      "20": "7b757849e2f244f03145db5f7fb1bdf7c96325ef4f15a9a9107128f49111ddfa",
+      "21": "6efa0b77b0d756c88ee1d788fb08a7abc3cbc7c92d562570bd48af6756cbb65d",
+      "22": "4975f6f49935ede96de1882b2da000a93565f477dffbf3d0cfb5dfdb6801d393",
+      "23": "3caffe77f51efa2ccbae785c1c39f679bd5c90421b8e08a8ceb495dbbc9252a6",
+      "24": "4b2deab990e47d25a3e39fa9d2893a690e123a78eb841cdcd2178194d5e0a639",
+      "25": "3faf166bf2e9d4097adb1dcd807cf262a5c4d444ea4ec00dcb6423cf4e26856d",
+      "26": "fed560a1b3528185e8029da35b687c956874bfa5d5bf4a510382b545289481ca",
+      "27": "f17e6e8f3839101088410f096aabfd5e0be1526d5ef29a25cdbd9259c5232601",
+      "28": "879ba936f16cf600408ad38b6b669d525d746c4932dbf3edfa6ec9f87b97ec29",
+      "29": "1c9b53bdcfcb20e90de3ec91457fb81083bab6f5b278b90122072d31df9016fd",
+      "3": "25312a16a92fd39fc5be797ce03e1c9b43dd5d5b0f4bc782bbe497b07f642af3",
+      "30": "db1681b96ccf3ea7b4db98ac9a1a758f7be1160cb7f5c9639d2012f1dbef8afe",
+      "31": "be2645a9ca73a713862d9c724ff22f02325c956668ceca1a318da895bfa66e33",
+      "32": "03561069eb1822135ab9d00cff090b78c6449d8d7fda3c8f28387862514257c1",
+      "33": "27b09008c8ed65090d37f1b47485fc159422d4f9cb8fd8a4e7510abb57b78462",
+      "34": "f6ec7b9034c673b164068c6f87f3a407ae9ed46ac2dcb4f5cef592ff90f8ad5b",
+      "35": "455ea01b4a7fae2b1548c80c36ba931ee7152aade41f845e7e74271b94ed2103",
+      "36": "69c65ca764dc953bce425a23448ea8097fb249e0e13c035c5ffbeeb23da6d257",
+      "37": "c1c3d4e59677f436e4a14125b642d447f3c8f8b845d7d85ad069340d0e419f3d",
+      "38": "68b7bf9d1c9f1dc10d68823a6ee9af654282d570aa975a278e51261b18086aa7",
+      "39": "c1fa72bae13ca2bac3f513376e97aedbfb1b98c2447cfcfbf2516862a5864f90",
+      "4": "3c691c76c40030e6fe5e10e9bace6665598d6ac21ee7d2a0bfba44286b8a29a6",
+      "40": "2e016144f0a7f2ca5c2902844786f8f53fe0367f0f98a2a4ea16fbea6b36bec4",
+      "41": "404b36745f0d43e7010caa7e6fb5dbd6feb2fe684e14dbdd288ac20b790f5323",
+      "42": "f61ff3da41aa6691be1c029bf4a782717585b206fb0b387865071db1dcb76cc8",
+      "43": "62c36915ab0d2be12a94fe05d4175e4c706a2e3d756a25e4d1a06e9a883e762d",
+      "44": "513b43e77735a6f86f0fa8387753e67534f0646a885cef81be4c82bb4f6f850a",
+      "45": "5139e7cc36603dc0985a674c4e7ec5d90e61dce1cdf04afe449ce12bd2cd234a",
+      "46": "3781a078d350dfcfa06e946d754b46110cb52cb26216c9e1dcb61c79a43c792d",
+      "47": "b77530a94e3192726d41578480791479370b76c9efc4c41129812e520b9b8edb",
+      "48": "9e68cf90a2766d7dec00369890311cd0f8f1509607f4afdc6ab940d2cb4ad796",
+      "49": "65ab17037a5bc2c112e6ae3d7f4b8627dbc6e8b82d494f98e18f85bfc5d54664",
+      "5": "90b3fb4cd2ef958f7db76090f166d8d7e339c4adaff24d77ac90bb35f139308c",
+      "50": "fd7c65400569b2add98ed44326de403e138a0e03ccad775127ae05f81ad5ba64",
+      "51": "bbf6e1b0a70d11f9a0c4d7b697640afb87182be853126e7d811d0460a8d0b7f1",
+      "52": "c1e9263b41a1eab3e7961b17036a6baec54f9c9fd67f41ebba51b0d1a925cfe6",
+      "53": "96b7b45df1f20619f93eba8707b4807d7546a3b42fdc1e21e9ec967f02f7526b",
+      "54": "6e9f98f1ae811c73c8f2c269fac16bad359355ac16518dec79990298230abcc1",
+      "55": "2d9a8b2d4ae4af3da47579bde4fff103be61fb220067cef5c58d3d22c7f5da7b",
+      "56": "3c90d0228e84be18ff9a9b24239e1bba534ce71c3d0a33c03cf6a8f5e1b95ad8",
+      "57": "498c7bf699e78c713e5ba34200fd59e6fdb79336a0214506b98ca937c5dfce4b",
+      "58": "d74e09857e4ba9ff168bbd5ae31b1ad06739d4a9082c9ed2e2d18fa67cfffdca",
+      "59": "068b5f1194b83dbcebd135acf39385584c0dff9e006f93721a19d0536814bb1e",
+      "6": "fbcb1c0325478680609b0c14d6039fa614e3016305de97db9c147e9e8262a2dc",
+      "60": "042538f84eb43d9bdcdc2aece99ba13b39b38e7126d7065a332307449db7f963",
+      "61": "537ae29eddd210e09e1591be36caf9f1d94911720ecae696888762fafe6632d5",
+      "62": "b61b1da55b5c844a89db6caf8bd493be0d3d28cc6d18685cc630f7a3ac2576a4",
+      "63": "c8f9839a8663818dd950b67df115dfad28ef41fc181aa4c3c3743ea9dddfeef1",
+      "64": "95216bd29500e11aea68bfc9a83ef9a292cedd29fc2918df9044fc4a498f6c72",
+      "65": "e047fd9e78c55e35a1c94dc9fb51a95bb3fcc989764e725c5df52e2cb3af8f58",
+      "66": "34ca6a592e3752c91077f151d3835ca77682a92c39e928476ed7bd19bc34968f",
+      "67": "9444c7855e2e83f0edfebf90888255ebead56b187e041c1bbb0a1e2c085e07e6",
+      "68": "5190b9246193659be1c38fb6ca2ba4d4d15b1e1dc1420cde2fe8cb941ee81de8",
+      "69": "2f2cf7a80ceb40c7b325d6fe84f421b7a57c618a494b37756d33326fbfcb5613",
+      "7": "9dce58ed0ebc93cb29b51d19c99c9eba6f6c963b4a7720bf8d8251687c458706",
+      "70": "b0c6f6a8c6124cef54c7f6fb73a24cd8bfdd659c6131a1d2123b660528d45417",
+      "71": "a6c1546d46fc5f72e33a6f9cf65d1b21755642efd75c4bab9dcf4adf5a58cfef",
+      "72": "9fc8a6e5c16eb7cf5f3ab2ddbfabe74469fe72bcc5f814ade2904f3178c6c3ce",
+      "73": "1966b6a3feefb0e3b3965bb28e18a196e69480cc592569531448cf4b402a534c",
+      "74": "b2ee106471549b7d2af4c9ec928264dd19a00caa91eb7b1f1a218ff8ef2429d9",
+      "75": "793e34d8afca41fbb85b57698ead85e9648a148a6e91634f42ded9b79ec623b6",
+      "76": "56d109c2f0f1b282be20c7c3f76476066210be4395b4dfa7268343f73a72101d",
+      "77": "b2bca567ffb9e015f8b61ee327c5280751ffff21997fd8a68b1833d332194ed8",
+      "78": "48e2a90fde4478782698e12c12aeb7348fdd72877ccf0cd5e8f88dd41900d5aa",
+      "79": "15db37ae06612e41db5734774a8e37bd7bb01cc59264b4827ac89446ff480121",
+      "8": "cea3622cb3bc5a7946052f1030fd80649ab88b69bf842bb357efa40d6d297177",
+      "80": "dcd0df2818d3c54052fa0d3ea4a106f746e0031f14572e082a809b3a83d8e033",
+      "81": "370f42b01b24f19440bc39cfa6ffb2f1fb166e0182dcb9c046b765fa31aaff3a",
+      "82": "0467192a2772dc045b230da5fa9147c9290292118d4673376217d6cc899b98e6",
+      "83": "9668e7cf89a90a3f3dad01614f607f0492bba39d9a954fd4bc4d2e639cb68556",
+      "84": "a17b8461cd6b46f8c11bd587bb6b92ac609b4ebe5e9db1037141b268f9d39360",
+      "85": "2a43a451d3595401110a31b2663523a9b60cbec959eaba67f1c2ca07727fcc49",
+      "86": "9ebd466cc880779944941acae3321bfaf2ed1aedc72793b5efde34026aeeab1c",
+      "87": "f3786739eb196136bba3055772cf8ac47e1db24e0d24b02b165fed4921c01170",
+      "88": "d2211a9e39f84d4197dfe13e7ef75a3dd357a7308697f12db9b52c1a813ece79",
+      "89": "45f1ce08b7de83062d8621a3509cbf007b24c587531268dddb953ce1e3c5d6b2",
+      "9": "6efc791124547828e872121f079b718f3849cfb47ae1f57c678ce31a05355275",
+      "90": "0e23eb836dbf401fd824bd6438b5cbe1570739d07d936e11256fe0b1c287e12a",
+      "91": "5df815132a30c5cf8ca25fae893e4e493969286aa8b97543c7b91981fda05f5d",
+      "92": "2b1986ba38553a099c9b0a8fc46180c014ea37c34d16c279fbe3f3b5703be599",
+      "93": "e1fcdb2224d3d79229a063598bfbf1a2b01a29602e6072115879c8a056a18593",
+      "94": "35154b05fb8e53e0bef91bae22fc739149d970ae99e9a8ec1c54df40cb2522e6",
+      "95": "db31c0b39b89a35f63eaf8fbe06ee0bb35d28fb79dde699cbfc426b4d211128c",
+      "96": "694ea559a8232b007b103a2deac901895438cacabbc506cfa28df1661860f303",
+      "97": "349886ba81a783d8a7f8aee942441859a0d1160bfc907e3ca5d3e3768892a92f",
+      "98": "fa185c550babce71e1d1570728f41d2466f8efc585210148a46d1d7d2bfe76a7",
+      "99": "9a5945ea9fd70ea6e787a25c2a86eab91045a7489d5c3c63d1c98dab18b7b9ee"
+    },
+    "url": "https://api.github.com/repos/sierra-research/tau2-bench/git/blobs/1b0e345db5bd9ae5cecfc70ff399f590be70c4f8",
+    "user_config_sha256": "01391431eeebc029b3472e4f17fb30e58f2444fc02775783b4b46a7ec412cb7f",
+    "user_model": "gpt-4.1-2025-04-14"
+  }
+]

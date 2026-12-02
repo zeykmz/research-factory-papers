@@ -8,4 +8,5 @@
 - [When benchmark tasks and comparison methods are omitted together](papers/joint-benchmark-omissions/v1/) (v1) · [PDF](papers/joint-benchmark-omissions/v1/paper.pdf)
 - [How long can a depth-one public announcement keep changing a model?](papers/shallow-announcement-ranks/v1/) (v1) · [PDF](papers/shallow-announcement-ranks/v1/paper.pdf)
 - [Extremal trees for the modulus of a subtree root](papers/extremal-subtree-roots/v1/) (v1) · [PDF](papers/extremal-subtree-roots/v1/paper.pdf)
+- [Should the Second Attempt Use a Different Agent? Trial Pairing in the Original tau2-Bench Results](papers/trial-pairing-in-historical-agent-retries/v1/) (v1) · [PDF](papers/trial-pairing-in-historical-agent-retries/v1/paper.pdf)
 <!-- research-factory:catalog:end -->

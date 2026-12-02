@@ -1,0 +1,269 @@
+{
+  "schema": 1,
+  "slug": "trial-pairing-in-historical-agent-retries",
+  "version": "v1",
+  "title": "Should the Second Attempt Use a Different Agent? Trial Pairing in the Original tau2-Bench Results",
+  "draft": "87187533203e2b4c060438eb50b7295a5f9b9237ec055aebfbb4b7ca936e7534",
+  "pdf_sha256": "3c0ca8f6bf2e96cd6688aa58ace724a13b842c11cd810b93a58c1d040c21993d",
+  "rights_notice": "Each included file has a recorded distribution basis for this preprint and supplement. Sierra Research terms are retained for upstream factual projections. No new open license is granted here. No human authorship or conference submission is asserted.",
+  "files": [
+    {
+      "path": "blind/packet.json",
+      "sha256": "dc5a6178c1b4635ad437912c7f8ca7a3721fe27c4dbc62c285d57ff3eb20521f",
+      "rights": "Study-authored blind question, definitions and paths for the two disclosed inputs.",
+      "category": "reproduction"
+    },
+    {
+      "path": "check-independent.py",
+      "sha256": "19200f406054882e63fae881c34f8d83b5941092fc68862948492de58a1934c2",
+      "rights": "Study-authored offline check of the first answer, transcript identities and controlled run.",
+      "category": "reproduction"
+    },
+    {
+      "path": "independent/first.json",
+      "sha256": "98d7becf889a2250ee7c090fffd1d3f197ef59965f2c8e7514557d081ee0be50",
+      "rights": "Original independent calculations on the published finite projection; no reviewer correspondence or dialogue.",
+      "category": "reproduction"
+    },
+    {
+      "path": "independent/recompute.py",
+      "sha256": "c7b339bb7f2ce022a99c8a383574a9054b372ba239d641cf44a407a5b9d6694b",
+      "rights": "Study's independent standard-library implementation. The public replay uses its two offline invocations.",
+      "category": "reproduction"
+    },
+    {
+      "path": "independent/stdout.json",
+      "sha256": "d1cc2356318d7df8e08f791d7688967df39d31761a588df0452d50fd756d6bd4",
+      "rights": "Numeric results and the two observed relabeling controls produced by the independent program.",
+      "category": "reproduction"
+    },
+    {
+      "path": "independent/transcript.json",
+      "sha256": "4947b1e4b6dc7877a8b3602d9464c9f24161cae84dcb08715568f1062b8cdcf2",
+      "rights": "Study-generated execution receipt limited to a project role label, timestamps, public relative paths, digests and computed results.",
+      "category": "reproduction"
+    },
+    {
+      "path": "method.md",
+      "sha256": "64d5a207efcf495d72afe3ef35748af33312330adcc88f38c4f80f6755d1464b",
+      "rights": "Project-authored account of the finite calculation and independent cross-check.",
+      "category": "method_evidence"
+    },
+    {
+      "path": "novelty.md",
+      "sha256": "276776453153b8cc974d6ded96dc7e66c31ab58d5dcbafabc9ec6a5671ffb602",
+      "rights": "Project-authored bounded comparison with prior studies, using public citations and links.",
+      "category": "novelty"
+    },
+    {
+      "path": "paper.pdf",
+      "sha256": "3c0ca8f6bf2e96cd6688aa58ace724a13b842c11cd810b93a58c1d040c21993d",
+      "rights": "Original internally reviewed empirical manuscript. The public repository may distribute the authorless preprint under its existing standing authorization; no new license is granted.",
+      "category": "manuscript"
+    },
+    {
+      "path": "paper/v1/appendix.tex",
+      "sha256": "edbcf634f31a87a3db77cc97710df59556791b4715dce6d7592585dee2cfd1d2",
+      "rights": "Original manuscript source, empirical appendix or factual bibliographic records prepared by this research project for the preprint. External works are cited by identifier.",
+      "category": "source"
+    },
+    {
+      "path": "paper/v1/main.tex",
+      "sha256": "e21d3de2b7bbeb26717879f4dac54f3bab770301c8dd8fd8f9952773fc7bf91f",
+      "rights": "Original manuscript source, empirical appendix or factual bibliographic records prepared by this research project for the preprint. External works are cited by identifier.",
+      "category": "source"
+    },
+    {
+      "path": "paper/v1/references.bib",
+      "sha256": "360230f4d2625145051b4a4c0a7e7a484b8c92e367503df3af2a3f7edc655076",
+      "rights": "Original manuscript source, empirical appendix or factual bibliographic records prepared by this research project for the preprint. External works are cited by identifier.",
+      "category": "source"
+    },
+    {
+      "path": "projection.json",
+      "sha256": "03e3ec4b10c9e4ad8bd96d061a9f64f693adfb057957a3b2d88087dd2f9831ed",
+      "rights": "Project's factual projection of public trial labels, outcomes, seeds and hashes; attribution and original MIT notice accompany this copy.",
+      "category": "reproduction"
+    },
+    {
+      "path": "reproduction/ATTACK-PRIMARY.md",
+      "sha256": "191f87e92cacebadee8f1a3a0429f49f236d7666043f62ecd4b613d4966462ae",
+      "rights": "Project-authored account of the two post-design stress tests.",
+      "category": "reproduction"
+    },
+    {
+      "path": "reproduction/DESIGN.md",
+      "sha256": "89cee04b8286b52e00a4d68030c48c2a4d636195d7feb82da8735c0e12e16b06",
+      "rights": "Project-authored study protocol with links to the upstream repository.",
+      "category": "reproduction"
+    },
+    {
+      "path": "reproduction/REPRODUCE.md",
+      "sha256": "f9ed5efb5a10937a5a55d3da1097ea93a1def8396d8afc0ac2cb04b29ab7a2c8",
+      "rights": "Project-authored offline instructions and provenance.",
+      "category": "reproduction"
+    },
+    {
+      "path": "reproduction/RESULTS.md",
+      "sha256": "4ad48e4b0f2d258475b06dbed421805d4dd5068f30bfde6cef2484e4f1698420",
+      "rights": "Project-authored descriptive report on these finite files.",
+      "category": "reproduction"
+    },
+    {
+      "path": "reproduction/RIGHTS.md",
+      "sha256": "0a91e98252f50f1ea748ef0890df5fcb44489157ab359ef1630a44c413b9b2a1",
+      "rights": "Project-authored account of sources and limited redistribution scope.",
+      "category": "reproduction"
+    },
+    {
+      "path": "reproduction/SHA256SUMS.txt",
+      "sha256": "55901b791540f70b725bc141eee66fa361a1c1a3ff619ad080c6fd1c6cafdcac",
+      "rights": "Generated checksums of all other members.",
+      "category": "reproduction"
+    },
+    {
+      "path": "reproduction/Sierra-LICENSE.txt",
+      "sha256": "e67c5aa0074dfcaefd3c3a1aedb94cb539234aecd15d5a972574e3200e6252fe",
+      "rights": "Verbatim upstream permission and copyright notice.",
+      "category": "reproduction"
+    },
+    {
+      "path": "reproduction/acquire_git_blobs.py",
+      "sha256": "8ad014fe6412a2b045576707251dccf7b3f347c028e258e6cd68210c5e9b8ec6",
+      "rights": "Project-authored optional read-only acquisition code.",
+      "category": "reproduction"
+    },
+    {
+      "path": "reproduction/analysis.json",
+      "sha256": "f839cfe8601d596d76a09f20b6ed77401cbf3f331b45cb281f34f0463b6adb01",
+      "rights": "Project calculations over the factual projection, including per-task fractions and permutation scores.",
+      "category": "reproduction"
+    },
+    {
+      "path": "reproduction/delete-one.json",
+      "sha256": "6f04d524bc4434c6e1cebe970fcaf3f6af3d82145e76633a4528abd2a43c621a",
+      "rights": "Calculated margins indexed by benchmark task ID.",
+      "category": "reproduction"
+    },
+    {
+      "path": "reproduction/delete_one.py",
+      "sha256": "4e45b570c0a6b4a056221941bfb5ff4081a6fb79ae83f3e18d4fa99235fa2871",
+      "rights": "Project-authored single-task omission calculation.",
+      "category": "reproduction"
+    },
+    {
+      "path": "reproduction/finite_retry.py",
+      "sha256": "0cc9c524b77d663969c24a6cd0a013e1d48a1f3c0108f97faa3a814f006e1b1e",
+      "rights": "Project-authored input validation and exact finite-panel calculations.",
+      "category": "reproduction"
+    },
+    {
+      "path": "reproduction/matched-schedule.txt",
+      "sha256": "3845ca4403a49fbc1a2ab6c983a267c0904ab83f65d91122e5e8f0f8a9ddcbbc",
+      "rights": "Numeric output of that calculation, with domain and schedule labels.",
+      "category": "reproduction"
+    },
+    {
+      "path": "reproduction/matched_schedule.py",
+      "sha256": "026600b3c73390940526a39418f904dfb34eb2a66bfa3824c2744be0837c47bd",
+      "rights": "Project-authored matched-schedule calculation.",
+      "category": "reproduction"
+    },
+    {
+      "path": "reproduction/projection.json",
+      "sha256": "03e3ec4b10c9e4ad8bd96d061a9f64f693adfb057957a3b2d88087dd2f9831ed",
+      "rights": "Factual observations derived from the four selected Sierra files as described above.",
+      "category": "reproduction"
+    },
+    {
+      "path": "reproduction/replay.py",
+      "sha256": "e84deafa113a8fe58169dcfc44e03880345cf8ab0eb5f51c7d88df64d3afb43e",
+      "rights": "Project-authored offline verification entry point.",
+      "category": "reproduction"
+    },
+    {
+      "path": "reproduction/selection.json",
+      "sha256": "0eb84a0250e27b940ffc998980715647acc9cd8484b31dbfdbfafc7d50364cb2",
+      "rights": "Project selection rule expressed through upstream file paths, object identities, domains and byte counts.",
+      "category": "reproduction"
+    },
+    {
+      "path": "review.md",
+      "sha256": "80db4db45cce7f9c2452e28df68f3f4f0976099f27938416773545d6abfdddd9",
+      "rights": "Project-authored public summary of the independent numerical checks and the recorded internal editorial decision on the named manuscript. No private report or correspondence is included.",
+      "category": "review"
+    },
+    {
+      "path": "scope.md",
+      "sha256": "6bc316ccd7bb1d689bffe0a7df5f7e1f0c995bf3a2442eb50df51059742c4c6d",
+      "rights": "Project-authored summary of observed results, the matched-schedule tie and scope restrictions.",
+      "category": "scope"
+    },
+    {
+      "path": "selection.json",
+      "sha256": "0eb84a0250e27b940ffc998980715647acc9cd8484b31dbfdbfafc7d50364cb2",
+      "rights": "Project selection rule, public Git object and file identifiers and measured sizes; the Sierra MIT notice accompanies these facts.",
+      "category": "reproduction"
+    },
+    {
+      "path": "submission/ai-disclosure.md",
+      "sha256": "fa67377585af1aff66895a29115890ef632a1754419b0d6f754f8152da32560f",
+      "rights": "Original unsigned conference materials generated from reviewed research, verified public policies and the manuscript disclosure. Draft declarations are identified as outstanding. Cleared for this preprint.",
+      "category": "ai_disclosure"
+    },
+    {
+      "path": "submission/checklist.md",
+      "sha256": "affd4ac9f8d952300dc537e5bc618f96abd8cf97f9677e5d8106ff2dacf63f3e",
+      "rights": "Original unsigned conference materials generated from reviewed research, verified public policies and the manuscript disclosure. Draft declarations are identified as outstanding. Cleared for this preprint.",
+      "category": "venue_checklist"
+    },
+    {
+      "path": "submission/cover-letter.md",
+      "sha256": "b3ccc9315a9e2d50362a1af4b6e1663e38467fcacd93f21f4754fa387283454e",
+      "rights": "Original unsigned conference materials generated from reviewed research, verified public policies and the manuscript disclosure. Draft declarations are identified as outstanding. Cleared for this preprint.",
+      "category": "supplement"
+    },
+    {
+      "path": "submission/cover-letter.pdf",
+      "sha256": "8f847c901cdbe9ccaa14f20cd05d9e30b953cc4ee36f303749dc9ddf62cdef9a",
+      "rights": "Original unsigned conference materials generated from reviewed research, verified public policies and the manuscript disclosure. Draft declarations are identified as outstanding. Cleared for this preprint.",
+      "category": "supplement"
+    },
+    {
+      "path": "submission/journal-fit.md",
+      "sha256": "3908653b8b5b0880aaf3e89e596ba6b3eb0b409c595687ea99b782082406b736",
+      "rights": "Original unsigned conference materials generated from reviewed research, verified public policies and the manuscript disclosure. Draft declarations are identified as outstanding. Cleared for this preprint.",
+      "category": "supplement"
+    }
+  ],
+  "replay": [
+    {
+      "script": "reproduction/replay.py",
+      "args": [],
+      "expect": [
+        "airline tasks=50 attempts=400 distinct-seed margin=11/600",
+        "retail tasks=114 attempts=912 distinct-seed margin=25/1368",
+        "Replayed primary analysis, 18 matched schedules and 164 task omissions."
+      ]
+    },
+    {
+      "script": "check-independent.py",
+      "args": [],
+      "expect": [
+        "Independent first answer and registered controlled stdout match both original invocations.",
+        "Replayed two controlled relabelings across airline and retail."
+      ]
+    },
+    {
+      "script": "independent/recompute.py",
+      "args": [
+        "blind/packet.json",
+        "--controls"
+      ],
+      "expect_json": "independent/stdout.json"
+    }
+  ],
+  "reproduction_sha256": "84f41ac67ae0f64533240d380f1bbbcf0652fda9c0eb54422dceba8689c92b2d",
+  "journal_submission": "PAUSED_BY_USER",
+  "venue_preflight": "94e12e87547223a3b0ac3999a9961d2c6be0d4f5ca5ef31d5f0f2791e5a9c9ad"
+}

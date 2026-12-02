@@ -1,0 +1,5 @@
+# Checking the two-attempt comparison
+
+The unit is a task with four released, ordered binary rewards from each agent. For each domain, a mixed policy succeeds in a pair of trials if either recorded reward is one. A four-by-four matrix records this union for each task. Summing four cells indexed by a permutation specifies a common trial-label schedule. Summing across tasks before taking extrema preserves a shared schedule. Taking the extrema per task first permits a different schedule for each task.
+
+The independent program constructs the binary union matrices and enumerates all 24 common permutations. It separately enumerates the nine derangements and compares homogeneous and mixed pairs under each identical schedule. An alternative derivation computes task-specific extrema from the two marginal success counts. The frozen first answer and the two controlled relabeling outcomes are provided as exact rational values. The relabelings change identified cells without changing marginal counts.

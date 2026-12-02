@@ -1,0 +1,5 @@
+# What the public records identify
+
+The two panels contain 50 airline tasks and 114 retail tasks in four released τ²-bench trajectory files. Each task contributes four observations per agent. Both panels use equal task weights. Choosing two different label positions uniformly, the mixed pair's success fractions are 409/600 and 1231/1368. Its respective margins over the better uniform homogeneous retry are 11/600 and 25/1368.
+
+Under the same fixed derangement for all three policies, the mixed pair wins under eight of nine airline schedules and ties once. In retail it wins under all nine. Allowing the correspondence between trial labels to vary by task yields lower endpoints below the uniform homogeneous baseline in both domains. These comparisons are conditional on the released attempts, the specified sampling law, the same success definition, and the matching of task IDs across files. Four configured seed blocks do not establish the outcomes of fresh provider calls, independent random draws, costs, latency, or access to a success signal in deployment.

@@ -1,0 +1,12 @@
+{
+  "question": "Can this release distinguish fresh two-attempt policies under different trial-linkage assumptions? Independently reconstruct both fixed domain panels and their exact two-attempt task coverage. Count all tasks equally within each domain. Validate projected IDs, rewards, task definitions, trial-label conventions and seed provenance against the pinned release. Try at least one observation-changing or rejection-triggering input perturbation. State limits on interpretation independently.",
+  "definitions": "Output a JSON object keyed by domain. For each, return task_count (integer), gpt_retry and claude_retry (different-label self retry averaged over 12 ordered pairs), independent_16 (mixed four-by-four cells averaged), different_label_12 and same_label_4 for mixed agents, common_lower and common_upper over all common one-to-one label maps shared across tasks, derangement_lower and derangement_upper over the nine globally shared derangements, taskwise_lower and taskwise_upper allowing a separate permutation for each task. All values except task_count use reduced rational strings as produced by str(Fraction). Include common_scores mapping each four-digit permutation of 0123 (GPT labels 0..3 map to the listed Claude labels) to its exact empirical mixed coverage. Include fair_derangements mapping the nine derangements to mixed coverage minus the larger of the two self-policy coverages evaluated at that same globally fixed derangement. A policy succeeds iff either recorded attempt had binary reward 1. Report independent source and negative checks separately.",
+  "domain": [
+    "airline",
+    "retail"
+  ],
+  "inputs": [
+    "selection.json",
+    "projection.json"
+  ]
+}

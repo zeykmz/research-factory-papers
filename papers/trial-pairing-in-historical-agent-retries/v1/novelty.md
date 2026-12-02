@@ -1,0 +1,5 @@
+# Relation to earlier work
+
+The contribution is an exact, release-specific comparison of the two agents' joint trial alignments. Earlier work already uses finite-population replay and repeated-self baselines on τ²-bench. Related ensemble work analyzes heterogeneous versus single-model failures. A shared-versus-distinct-seed pilot has also measured how seed assignment changes model agreement. These precedents exclude priority claims for retry coverage, portfolio diversity, seed sensitivity, or their general estimators. [Huang](https://arxiv.org/html/2611.29133v1) · [Chen](https://arxiv.org/html/2606.27288v1) · [Chincholikar and Chawla](https://doi.org/10.1109/ACCESS.2026.3749218)
+
+The question examined here is whether the finite mixed-versus-homogeneous comparison in the four specified files persists across label alignments, including matched schedules for all three policies. The exact range, the airline tie and the task-specific reversals delimit that empirical finding. They provide no causal estimate of seed choice or future performance.

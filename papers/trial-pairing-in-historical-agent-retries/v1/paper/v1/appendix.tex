@@ -1,0 +1,14 @@
+\appendix
+\section{Reproduction details}
+The supplement contains the fixed four-file selection, a factual projection, both kinds of schedule analysis and the deletion outputs. It retains no dialogue, task instructions or tool traces. Extract it and run \texttt{python -I -B replay.py}. A clean replay compares all primary results, all 18 domain-by-derangement rows, and the three margins for each omitted task with the frozen outputs. In a separate source check, the independent implementation read all four original files, verified their Git object identities and SHA-256 digests, and agreed on the reward, trial index, configured seed and termination of every observation.
+
+\paragraph{Pairing arithmetic.} For a domain of $n$ tasks indexed by $t$, write $x^A_{ti}$ and $x^B_{tj}$ for the final binary rewards at labels $i$ and $j$. For any set $S$ of ordered index pairs, the mixed score is
+\[
+ \frac{1}{n|S|}\sum_{t=1}^n\sum_{(i,j)\in S}\max(x^A_{ti},x^B_{tj}).
+\]
+The same-agent calculation substitutes that agent's scores for both arrays and uses all 12 unequal pairs. For the matched-schedule stress test, all three policies instead use $S_p=\{(i,p(i)):i=0,\ldots,3\}$ for the same permutation $p$ without a fixed point. Swapping the agents transforms $p$ to its inverse, so the set of nine scores is unchanged. This symmetry concerns unconditional union success. Conditional success given failure of the first agent has a different denominator for each order.
+
+For airline, the uniform distinct-label mixed score is $409/600$ and the better repeat score is $199/300$. For retail they are $1231/1368$ and $67/76$. In the deletion check, the advantage for this uniform design ranges from $5/588$ to $5/196$ for airline and from $13/1356$ to $29/1356$ for retail. For the worst identical derangement the respective ranges are $-1/98$ to $1/98$ and $-3/452$ to $3/452$. Each range is over which one task was omitted, with each remaining task retaining equal weight.
+
+\paragraph{Provenance and controls.}
+All four headers report the same historical build identifier, beginning \texttt{c30d59a}. The public release tag v0.1.0 resolves to the commit beginning \texttt{37199f3} and includes the four selected files. The original public runner draws a single seed vector before traversing trials and tasks. Seeds stored under trial indices 0, 1, 2 and 3 are 626729, 373753, 361454 and 1567 in each file. These values identify recorded configurations. They cannot certify that two providers consumed common random numbers. The initial test of the enumerator included every ordered pair of binary four-vectors, giving 256 synthetic cases distinct from the empirical tasks. The independent source audit and the per-file selection in the supplement preserve the distinction between the historical observations and any later re-evaluation.

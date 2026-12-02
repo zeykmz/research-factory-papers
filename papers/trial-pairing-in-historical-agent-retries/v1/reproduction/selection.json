@@ -1,0 +1,14 @@
+{
+  "repository": "sierra-research/tau2-bench",
+  "revision": "eb922f20204e3ed2e639699c87c6844f294d48e2",
+  "release_revision": "37199f36924c8896f5e048360691f8476cd89ba1",
+  "release_tag": "v0.1.0",
+  "directory": "data/tau2/results/final",
+  "user_model": "gpt-4.1-2025-04-14",
+  "files": [
+    {"domain":"airline","model":"gpt-4.1-2025-04-14","file":"gpt-4.1-2025-04-14_airline_default_gpt-4.1-2025-04-14_4trials.json","size":8790399,"blob":"f4847076cbf6e509098d22fbf26ff26a7f2b4603"},
+    {"domain":"airline","model":"claude-3-7-sonnet-20250219","file":"claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json","size":10551448,"blob":"aa5ff43544e0fb3bd49ce682ba9c0d7bad10e74a"},
+    {"domain":"retail","model":"gpt-4.1-2025-04-14","file":"gpt-4.1-2025-04-14_retail_default_gpt-4.1-2025-04-14_4trials.json","size":22044059,"blob":"b30d695834f16ddbb114e254e9fc35376d819f6b"},
+    {"domain":"retail","model":"claude-3-7-sonnet-20250219","file":"claude-3-7-sonnet-20250219_retail_default_gpt-4.1-2025-04-14_4trials.json","size":24908843,"blob":"1b0e345db5bd9ae5cecfc70ff399f590be70c4f8"}
+  ]
+}
