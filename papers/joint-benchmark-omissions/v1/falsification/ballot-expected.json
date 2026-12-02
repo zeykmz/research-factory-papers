@@ -1,0 +1,37 @@
+{
+  "strict": [
+    1,
+    2,
+    -1
+  ],
+  "signed": [
+    -4,
+    -1,
+    -4
+  ],
+  "fullRowCap": [
+    1,
+    2,
+    1
+  ],
+  "frequencyOne": [
+    2,
+    3,
+    1
+  ],
+  "joint": [
+    1,
+    2,
+    0
+  ],
+  "emptyAxis": [
+    1,
+    1,
+    1
+  ],
+  "onlyFinalists": [
+    0,
+    1,
+    0
+  ]
+}

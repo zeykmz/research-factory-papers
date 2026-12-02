@@ -1,0 +1,109 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs}
+\usepackage[margin=1.03in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\nolinkurl{#1}}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\title{When benchmark tasks and comparison methods are omitted together}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Benchmarks often average within-task ranks. Removing a competing method can change the ranks of surviving methods on a task. A task-omission audit performed on the original method panel can therefore miss a change of winner. On the seven interval classifiers and 112 datasets in Bake Off Redux, QUANT retains sole first place after any four task omissions or any single competitor omission. With both changes allowed, DrCIF takes sole first place in 983 of the 37,264,920 configurations with exactly four tasks and one competitor omitted. Another 1,854 configurations tie. We recover the integer correct counts behind all 23,520 published test accuracies. Exact equality of ordinary floating-point averages can give an earlier, spurious reversal. For arbitrary explicit strict rankings, deciding whether a protected challenger can overtake the incumbent is W[1]-complete in the total deletion budget. We show how known two-budget graph-cover hardness transfers even to an incumbent that beats every third method on every task and survives every single-axis check. Small fixed panels still admit exact, inexpensive auditing. The empirical counts characterize one archived comparison.
+\end{abstract}
+
+\section{A winner that survives each audit separately}
+
+Suppose a benchmark curator can defend four contested tasks by showing that removing any four tasks leaves the leader unchanged. A second audit shows that dropping any one competing method also leaves the leader unchanged. What do these two certificates imply if the next benchmark release changes both the task list and the roster of methods?
+
+Table~\ref{tab:witness} gives a case in which the two certificates hold for the entire individual budgets. The observed outcome uses published predictions only through their reported accuracies. Retaining a different subset of models changes the interval between the ranks of two surviving models. Omitting tasks removes some of those intervals from their aggregate comparison. The order of the two models' accuracies \emph{on each retained task} never changes.
+
+\begin{table}[ht]
+\centering
+\caption{One witness from the interval-method panel of Bake Off Redux. Entries are doubled rank-sum margins for QUANT against DrCIF. A positive entry favors QUANT. The four omitted datasets are HouseTwenty, Meat, MoteStrain and PigAirwayPressure.}\label{tab:witness}
+\begin{tabular}{lrr}
+\toprule
+Retained methods & All 112 datasets & Remaining 108 datasets\\
+\midrule
+All seven & 29 & 2\\
+All except STSF & 21 & $-4$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The dependence of mean-rank comparisons on the model pool is established \cite{benavoli,zhang}. The Bake Off Redux authors themselves discuss this concern \cite{bakeoff}. Our estimand is the exact number of joint omissions under which a specific original winner loses or ties for first. We give all admissible outcomes on one archived comparison, an arithmetic check that changes their interpretation, and a reduction explaining why an unrestricted search can be hard. The hardness comes from the known two-budget partial vertex cover problem \cite{cover}; the step examined here is its realization by ordinary rankings under strict one-axis guarantees.
+
+\section{What is counted}
+
+There are $n\geq1$ labelled tasks and a finite set of methods. On each task a larger accuracy is better; ties receive the average of their occupied rank positions, with rank one best. We first remove up to $r$ tasks, leaving at least one, and up to $c$ other methods. We recompute ranks within each surviving task and sum them, weighting tasks equally. Averaging instead of summing has the same winners. A configuration consists of both the unordered set of omitted task labels and the omitted method set. The incumbent remains eligible. A strict defeat occurs when some rival has a smaller total rank. A top tie occurs when none has a smaller rank and at least one has the same rank. When comparing against a named challenger, both focal methods must survive.
+
+For one surviving pair $A,B$, let $g_i$ be twice the rank of $B$ minus twice the rank of $A$ on task $i$. A positive sum favors $A$. With a fixed surviving method set, a sharp lower bound on the sum after exactly $k$ task omissions is obtained by subtracting the $k$ largest $g_i$. This bound screens out rivals that cannot even tie. For those that remain, associate to each task its vector $v_i$ of doubled gaps against the incumbent. Start with one empty subset of gap zero. Upon processing task $i$, the number of size-$k$ subsets with omitted gap vector $z$ obeys
+\[
+  H_i(k,z)=H_{i-1}(k,z)+H_{i-1}(k-1,z-v_i).
+\]
+Out-of-range entries vanish. The summands partition labelled subsets by whether they contain the current task, so the final counts sum to $\binom nk$ at each $k$. Subtract each attained vector from the original margin vector and inspect the smallest coordinate. This counts a configuration once even when more than one rival ties or beats the incumbent. With one allowed method omission, repeat the calculation on the intact panel and on each legal smaller panel. Recomputing the ranks at each step is essential.
+
+\section{An exact audit of the interval classifiers}
+
+We use the authors' seven interval classifiers: CIF, DrCIF, QUANT, R-STSF, RISE, STSF and TSF. Section 4.3.6 and Figure 14 of Middlehurst, Sch\"afer and Bagnall \cite{bakeoff} compare this family on 112 UCR datasets. All seven score files at the pinned archive revision contain the same 112 labels and the same 30 resample indices \cite{archive}. For each classifier and dataset we average the 30 published test accuracies. This fixes the scoring estimand even if a practitioner would prefer faster training or a different trade-off.
+
+\paragraph{Resolving ties.} The archive records decimal accuracies. The UCR table supplies the official test size for each dataset \cite{ucr}. The replication documentation identifies the Java-generated resamples for these 112 tasks \cite{resamplingnotes}. For each class the Java routine pools the original splits, shuffles within class, and assigns the original training count to training \cite{resamplingcode}. The complement is the test split, so both the class counts and total test size are constant. Multiplying each published score by its test size identifies a unique nearest integer correct count. The largest absolute residual across all 23,520 cells is $1.6\cdot10^{-12}$ in units of correct predictions. Within a dataset its test size is constant, so the sum of thirty integer counts orders the seven methods exactly. Across the $112\binom72=2352$ within-dataset method pairs, 69 have equal exact means. Treating differences of at most $10^{-12}$ in the means as ties gives precisely the same weak orders. The smallest positive reconstructed difference is $1/82360$. The audit checks score arithmetic and resampling counts. A published correction concerns four datasets in the extension of the source study, none of which occurs among these 112 labels \cite{correction}.
+
+\paragraph{Perturbations.} On the intact panel the doubled rank sums are 551 for QUANT, 580 for DrCIF, 630 for R-STSF, 874 for CIF, 1011 for STSF, 1251 for RISE and 1375 for TSF. Removing up to four datasets alone, any single competitor alone, or up to three datasets with one competitor preserves QUANT's unique first place. Table~\ref{tab:all} covers the next budget. All strict changes and top ties involve DrCIF alone. For four datasets omitted, there are $\binom{112}{4}=6{,}210{,}820$ choices. The four method removals grouped in the table each contribute this many configurations.
+
+\begin{table}[ht]
+\centering
+\caption{All configurations omitting exactly four tasks and one competitor. A tie leaves QUANT jointly first.}\label{tab:all}
+\begin{tabular}{lrrr}
+\toprule
+Removed comparator & QUANT alone & DrCIF alone & Top tie\\
+\midrule
+STSF & 6,209,141 & 540 & 1,139\\
+TSF & 6,209,662 & 443 & 715\\
+CIF, DrCIF, R-STSF or RISE (total) & 24,843,280 & 0 & 0\\
+\midrule
+Total & 37,262,083 & 983 & 1,854\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Of the four-task subsets, 141 produce a strict change under both removal scenarios, with STSF and TSF removed separately. Thus 842 distinct subsets allow a strict change for at least one method omission. This quantity answers a different question from the 983 configurations. On the particular 108 tasks of Table~\ref{tab:witness}, the raw mean accuracy advantage remains with QUANT by 0.131 percentage points. Recomputing the same ranks separately on the 30 resamples gives DrCIF the advantage on 22. The resamples overlap.
+
+\paragraph{Numerical and selection sensitivity.} Exact equality on the literal averages of the decimal strings yields 4,288 strict changes and 3,396 top ties at four tasks plus one comparator. Ordinary left-to-right binary64 addition, division by 30 and exact equality yields 13,209 and 14,905; it yields 50 apparent strict changes even with four task omissions alone. The means in these calculations estimate the same underlying correct rates. Recovering the test denominators resolves which ties belong to the estimand. The interval panel was identified during exploration of multiple panels, so its instability is not an independently sampled assessment of all benchmarks. The eight-model, 142-task main panel in the same archive kept its original winner under every one-task plus one-method omission we checked. The small strict-change fraction in Table~\ref{tab:all} measures the size of an explicit finite set under equal counting, with no assumption that real omissions are uniform.
+
+\section{The cost of deciding joint robustness}
+
+Consider explicit, unweighted, complete strict rankings. Within a fixed panel, minimizing the rank sum is equivalent to maximizing the Borda score. Protect the incumbent $A$ and challenger $B$. Joint reversal asks whether some admissible omissions give $B$ a strict lead over $A$. The decision concerns the order of that pair. On the promise below it also certifies a change in the unique global winner.
+
+\begin{theorem}\label{thm:control}
+Joint reversal is W[1]-complete parameterized by $r+c$. Hardness still holds if every ranking places $A$ above every third candidate and $A$ uniquely wins after every single-axis change within the corresponding budget. Under this unanimity condition define the frequency of a third candidate to be the number of ballots on which it lies between $A$ and $B$. Maximum frequency one admits a polynomial-time exact formula. Even when every third candidate has frequency exactly two, the decision is NP-complete under the same single-axis promise.
+\end{theorem}
+
+Appendix~\ref{app:proofs} proves the statements. The two hardness restrictions are separate: the frequency-two reduction does not bound both deletion budgets by a function of the input clique size. The W[1] result rules out an algorithm of the form $f(r+c)$ times a fixed polynomial in the explicit input size under the standard assumption FPT $\ne$ W[1]. It permits polynomial time for each fixed budget, including the one-competitor audit above.
+
+The graph representation explains what a deletion buys. Under unanimity a ballot favoring $B$ starts $B,A$ and contributes a margin of $-1$ for $A$. On each $A$-first ballot, join its row to the candidates between the finalists. If $P$ ballots favor $A$, $N$ favor $B$, and the incidence graph has $e$ edges, the initial margin in ordinary rank units is $P-N+e$. Dropping positive rows $X$ and columns $Y$ reduces it by
+\[
+ |X|+\bigl|\{\text{edges with at least one endpoint in }X\cup Y\}\bigr|.
+\]
+A row and a method can therefore claim the same gap. Covering an incidence twice yields no additional gain. The underlying two-budget optimization is known \cite{cover}; its full-coverage degree-two incidence mechanism already appears in the spare-allocation reduction of Kuo and Fuchs \cite{kuo}. For unrestricted strict rankings the coefficients become signed, and the upper bound must also handle that case. The empirical rankings contain ties and need not satisfy the unanimity promise. The counting algorithm uses their actual ranks rather than any hardness gadget.
+
+\section{Related work and limits}
+
+Multimode electoral control already permits separate voter and candidate budgets \cite{fhh}. Its OriginalLlull example concerns constructive additions; its fixed-parameter guarantee for destructive Borda control uses the number of candidates in the entire election. Standard single-axis destructive Borda controls are polynomial \cite{neveling}. Our transfer concerns ordinary deletions, both limits simultaneously and strict single-axis protection. We use established graph hardness results and make no claim of discovering their underlying incidence problems.
+
+In benchmark evaluation, Benavoli, Corani and Mangili \cite{benavoli} show why the pool of algorithms matters for mean-rank post-hoc comparisons. Zhang and Hardt \cite{zhang} study aggregate benchmark stability as model diversity changes. Gusev and Zaytsev \cite{gusev} use a 112-dataset time-series panel and vary dataset and method pools when evaluating subset selection for average rank preservation. Gordienko et al.\ \cite{gordienko} change a target model's scores on selected tasks with a fixed roster. Their Theorem 4.4 sorts gains against a fixed rival. Here retained accuracies stay fixed and the roster and task list may change together. The audit counts all bounded omissions that change the outcome for the original leader. It measures the size of an explicitly defined finite set of perturbations.
+
+\section*{Reproducibility and AI use}
+The reproduction notes identify the score-source revision, input hashes, independent calculators, finite domain generator and negative controls. The test sizes and published scores suffice to reconstruct the ordinal input. A source audit reconstructed the correct-count sums. The first blinded empirical check used the labelled ordinal matrix. The accompanying anonymous statistics retain each marginal rank-gap distribution and the paired margins needed to recover the 141-set intersection. The largest-gap bounds verify that at most one rival can threaten QUANT in any method panel at these budgets. Under that condition, the marginal distributions suffice for the per-panel counts. The paired statistic is needed for counting distinct successful task sets across method omissions. A separate public-input verification addresses both counts. The mathematical verifier recomputed the finite ranks before auditing the hardness constructions and W[1] upper bound. An early frequency-one formula omitted the nonempty-panel cap. The extension to ties requires separate endpoint coefficients. We used no proof assistant.
+
+Research Factory used OpenAI Codex AI sessions to formulate the questions, search and read prior work, write code and proofs, run checks, draft text and conduct internal adverse reviews. These were AI technical reviews. Human authorship, author consent and responsibility for a possible journal submission have not been established.
+
+\appendix
+\input{appendix}
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

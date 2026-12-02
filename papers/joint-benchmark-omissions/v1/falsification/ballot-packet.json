@@ -1,0 +1,16 @@
+{
+  "question": "Compute the ordered triple of minimum surviving rank margins under row-only, name-only, and both omission budgets for each raw profile; derive the complexity and any tractable incidence bounds you can justify.",
+  "definitions": "A,B survive. A margin is the sum of position(B) minus position(A); smaller positions are better. Use at most r ballots and c other names, discard at most all but one ballot, and rerank survivors. Outputs are three integers in the order requested. Also analyze the case in which every ballot ranks A above every third candidate and every permitted single-axis change leaves A the unique winner. Distinguish a tie and a strict loss.",
+  "inputs": [
+    "falsification/ballot-inputs.json"
+  ],
+  "domain": [
+    "strict",
+    "signed",
+    "fullRowCap",
+    "frequencyOne",
+    "joint",
+    "emptyAxis",
+    "onlyFinalists"
+  ]
+}

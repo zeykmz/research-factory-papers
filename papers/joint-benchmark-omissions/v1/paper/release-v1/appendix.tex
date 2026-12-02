@@ -1,0 +1,163 @@
+\section{Proof of Theorem~\ref{thm:control}}\label{app:proofs}
+
+\subsection{Membership for general strict profiles}
+
+On ballot $i$ let $h_i=\operatorname{rank}_i(B)-\operatorname{rank}_i(A)$.
+This is the Borda score of $A$ minus that of $B$ on the ballot, in ordinary
+score units. For each third candidate $j$, let $b_{ij}$ equal
+$\operatorname{sgn}(h_i)$ if $j$ lies strictly between the finalists and
+zero otherwise. Write $M=\sum_i h_i$ and $q_j=\sum_i b_{ij}$. Deleting a
+set $Y$ of candidates changes the gap on row $i$ to
+$h_i-\sum_{j\in Y}b_{ij}$. Summing over the rows outside a deleted set $X$
+therefore gives the final margin
+\begin{equation}
+ M(X,Y)=M-\sum_{i\in X}h_i-\sum_{j\in Y}q_j
+                 +\sum_{i\in X,\,j\in Y}b_{ij}. \label{eq:signed-omission}
+\end{equation}
+
+We reduce the test $M(X,Y)<0$ to \textsc{Clique}. With $n\ge1$ ballots and
+$m$ third candidates, clamp $r$ to $n-1$ and $c$ to $m$ whenever the
+corresponding budget exceeds that bound. Introduce $r$ row slots and $c$
+candidate slots. Each slot takes an identity of the appropriate kind or a
+null value. Pairwise constraints forbid equal real choices within a kind.
+Nulls may repeat and contribute zero to every term. In particular, identical
+rankings on two ballots have distinct row identities.
+
+Starting at $M$, subtract one row term per row slot, subtract one column
+term per candidate slot, then add one entry per pair of opposite slots as in
+\eqref{eq:signed-omission}. Introduce an integer variable for each
+successive total. A transition constraint uses the previous and next totals
+and at most two slot variables. Unary constraints fix the initial value and
+require a negative final value. Every intermediate absolute value is at
+most $|M|+r(m+1)+cn+rc$, since $|h_i|\le m+1$, $|q_j|\le n$ and
+$|b_{ij}|\le1$. This bound is polynomial in the explicit profile size.
+
+For each constraint, list its satisfying tuples as vertices of one color.
+Join vertices of different colors precisely when their tuples agree on all
+shared variables. A clique as large as the number of colors selects a
+consistent tuple for every constraint. These tuples give an admissible
+deletion with negative margin, and every such deletion supplies a clique.
+The arity bound of four makes tuple listing polynomial. The number of
+colors is $O((r+c+1)^2)$, proving W[1] membership. Requiring a nonpositive
+final total instead tests whether $B$ can at least tie $A$.
+
+\subsection{Realizing two-quota coverage by strict Borda rankings}
+
+Suppose $A$ precedes every third candidate on every ballot. There are
+$P$ positive ballots starting with $A$ and $N$ negative ballots starting
+with $B,A$, where $P+N=n$. Construct a bipartite graph on positive ballots
+and third candidates, with one edge per between-finalist occurrence. Let
+$e$ be its edge count and $C(X,Y)$ the number of edges incident with the
+chosen rows $X$ or columns $Y$, counting each edge once. Restoring a
+deleted negative ballot decreases the margin by one whatever columns remain.
+We may thus restrict to positive-row deletions, for which
+\begin{equation}
+ M(X,Y)=P-N+e-|X|-C(X,Y). \label{eq:cover-omission}
+\end{equation}
+Every surviving ballot ranks $A$ ahead of every surviving third candidate.
+Since at least one ballot remains, this gives $A$ a strictly larger score
+than each of them. Thus a strict lead for $B$ makes it the unique winner.
+
+For hardness, use the unweighted bipartite partial vertex cover problem
+with a separate quota on each side. Given a bipartite graph with $p$ rows,
+$q$ columns and $e$ edges, ask whether at most $r$ rows and $c$ columns
+cover at least $t$ edges. Its W[1]-hardness in the two quotas is due to
+Mkrtchyan, Petrosyan, Subramani and Wojciechowski
+\cite[Theorem~6]{cover}. In their reduction the quotas are $k$ and
+$\binom{k}{2}$ for source parameter $k$, so their sum is bounded in $k$.
+
+We give fixed promised outputs for cases decided during the reduction.
+For a negative output take three copies of $A>B>C$ with $r=c=1$.
+For a positive output with the same budgets take one $A>C>B>D$, two
+$A>D>B>C$ and three $B>A>C>D$. Its initial margin is $3$. Each axis
+alone reduces it by at most $2$. Omitting the first ballot and $D$ gives
+margin $-1$. Both outputs work for either convention about a tied margin.
+We can now dispatch $t\le0$ or $t>e$ by comparison, zero budgets by
+sorting the degrees on the available side, and a full-side quota by
+covering every edge. Assume henceforth
+$1\le t\le e$, $1\le r<p$ and $1\le c<q$.
+
+Give each graph row one ballot with $A$ first, then its neighboring
+columns, then $B$, then all remaining columns. Use any fixed order within
+each group. Set $T=r+t-1$ and add $N=p+e-T$ copies of a ballot starting
+with $B,A$. This realizes precisely the input graph with initial margin
+$T$. The explicit profile has polynomial size and $N\ge1$. Padding a row
+choice up to $r$ preserves its coverage and strictly decreases the margin.
+The best possible margin is therefore $t-1-\max C(X,Y)$, with the maximum
+taken under the two quotas. A strict reversal exists exactly when the
+coverage target is attainable.
+
+To ensure the promised strict wins on each axis, compute the row-only and
+column-only minima by taking the largest degrees on the corresponding
+side in \eqref{eq:cover-omission}. If both minima are positive, keep the
+profile. Otherwise the graph is a positive instance. Indeed, a nonpositive
+column-only margin covers at least $T\ge t$ edges. A nonpositive margin on
+$r$ rows covers at least $t-1$. In the equality case at least one edge is
+uncovered, and its column fits the unused column budget. Return the fixed
+positive output in either case. This proves hardness on the promised
+profiles while preserving $r+c$ up to a constant.
+
+For the convention that a tie also defeats the unique incumbent, use
+$T=r+t$. The preceding full-side checks ensure $N=p+e-r-t\ge1$.
+After choosing $r$ rows the margin is now $t-C(X,Y)$, so the test is
+$M(X,Y)\le0$. Failure of a strict single-axis check already covers at
+least $t$ edges. The same fixed outputs therefore preserve the promise.
+
+\subsection{Frequency at most one}
+
+Define $s=\min\{r,P,n-1\}$ and order the positive-row degrees as
+$d_1\ge\cdots\ge d_P$. At fixed columns each extra eligible positive row
+decreases the margin by at least one. Hence an optimum deletes exactly
+$s$ positive rows. If every column has degree at most one, every remaining
+incidence can be removed by a distinct column. For a row choice of total
+degree $D$, the smallest achievable margin is consequently
+$P-N-s+\max\{0,e-D-c\}$. The $s$ largest degrees maximize $D$, giving
+\[
+  \min_{X,Y}M(X,Y)=P-N-s+
+            \max\left\{0,\sum_{i=s+1}^{P}d_i-c\right\}.
+\]
+Empty sums are zero. The largest-degree rule for the full-coverage graph
+problem is also given by Rudoy \cite{rudoy}.
+
+\subsection{Exactly two occurrences per third candidate}
+
+We adapt the edge-incidence reduction from \textsc{Clique} used by Kuo
+and Fuchs for full two-quota coverage \cite[Theorem~1]{kuo}.
+Take a simple graph with $m_0$ edges and clique target $k$, where
+$3\le k\le |V|$. Smaller or out-of-range targets are decidable directly.
+Put $h=\binom{k}{2}$ and add $L=\max\{k,h-m_0\}$ disjoint copies of $K_2$.
+The resulting graph has $P>k$ vertices and $m\ge h$ edges. No added
+component can contain a $k$-clique.
+
+Create two distinct third candidates for each edge. Each vertex gives one
+positive ballot with $A$ first, both copies of all incident edges next,
+then $B$, then all remaining candidates. Add $N=P-k+1$ ballots starting
+with $B,A$. Each third candidate lies between the finalists on exactly its
+two endpoints' ballots. Set $r=k$ and $c=2m-2h$. The size of the entire
+profile, including the padding, is polynomial.
+
+Let a deletion remove $x$ vertex ballots with vertex set $S$ and $y$
+negative ballots, so $x+y\le k$. If $U$ is the number of surviving
+between-finalist incidences, then the ordinary margin for $A$ is
+\[
+ M(X,Y)=(P-x)-(N-y)+U=k-x-1+y+U .
+\]
+At least $2h$ edge copies survive. Only copies of edges internal to $S$
+can contribute no incidence. If the source has no $k$-clique, $S$ spans
+at most $h-1$ edges, so $U\ge2$ and $M(X,Y)\ge1$ for every allowed action.
+If a $k$-clique exists, delete its $k$ vertex ballots and all candidates
+except the $2h$ copies of its edges. Then $U=y=0$ and $M(X,Y)=-1$.
+
+On the candidate axis alone $x=y=0$ gives a margin at least $k-1$.
+With only voter deletions, at least $2L-k\ge k$ padding vertices
+survive, each with both incidences present, so $U\ge2k$ and the margin
+is positive. At least one vertex ballot survives every joint action
+because $P>k$. Dominance over the third candidates now gives unique
+global wins for $A$ under each separate budget, for $A$ throughout the
+joint budgets on negative instances, and for $B$ under the displayed
+joint action on positive instances. This strict gap also settles the
+tie-as-defeat convention on these instances. Deletion sets are polynomial
+certificates by direct rescoring, and the frequency, dominance and
+single-axis promises have polynomial checks. This proves NP-completeness.
+Here $c=2m-2h$ depends on the source edge count, so this reduction
+establishes a separate classical lower bound.

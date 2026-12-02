@@ -1,0 +1,9 @@
+{
+  "strict": {"orders":["AXYBZ","AZBXY","AZBXY","BAXYZ","BAXYZ","BAXYZ"],"r":1,"c":1},
+  "signed": {"orders":["AXBY","XYBA","BYXA","ABXY"],"r":2,"c":1},
+  "fullRowCap": {"orders":["ABX","AXB"],"r":5,"c":1},
+  "frequencyOne": {"orders":["AXBYZ","AYZBX","ABZYX","BAXYZ"],"r":1,"c":2},
+  "joint": {"orders":["AXBY","AYBX","BAXY","BAXY","ABXY"],"r":1,"c":1},
+  "emptyAxis": {"orders":["XAB","AXB","BXA"],"r":0,"c":0},
+  "onlyFinalists": {"orders":["AB","AB","BA"],"r":1,"c":7}
+}

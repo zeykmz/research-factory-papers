@@ -1,0 +1,284 @@
+{
+  "schema": 1,
+  "slug": "joint-benchmark-omissions",
+  "version": "v1",
+  "title": "When benchmark tasks and comparison methods are omitted together",
+  "draft": "669e45ac76b9870beedd739b33303fb7bf7c76699af2de674f3fb0a957fcc4f0",
+  "pdf_sha256": "a7617ebac89ba21b5bd4ec31466ef3845ce2c2e1f86e791c6d091a68e28ef2b4",
+  "rights_notice": "The individually listed original materials are cleared for this preprint. No additional open license is granted. Archived third-party scores and the complete labelled rank matrix are excluded. Source links and hashes support a separate original-input reconstruction.",
+  "files": [
+    {
+      "path": "exploration/interval-input.json",
+      "sha256": "ec0dc6502fb6bbbeced1efa0fe904c5758fefd8ab547af90b692559ef33190b2",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    },
+    {
+      "path": "falsification/ballot-expected.json",
+      "sha256": "acfba33e5a9c46fe4a3b31abb17be18fbe0f315c666ea1e464a0ef84358a0669",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    },
+    {
+      "path": "falsification/ballot-inputs.json",
+      "sha256": "275762c5a442a8cb44cca78a433714777822b7337c8bdb0cc8b74599d3937941",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    },
+    {
+      "path": "falsification/ballot-packet.json",
+      "sha256": "56d0d36d5a75664eebc390252c4f6d56d7d048cd0e5deb15998f3d5b149b1459",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    },
+    {
+      "path": "falsification/interval-domain.json",
+      "sha256": "d08ac0b17079e4c251f19336d223db07f1797c6fbd7acb78f8e499f519397449",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    },
+    {
+      "path": "falsification/panel-expected.json",
+      "sha256": "1fe67a0fa871fec94ee4d9ac8fa9817ad042000195a2cb606b5305c676e3f693",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    },
+    {
+      "path": "falsification/panel_reference.py",
+      "sha256": "5c166317798fb5b9fc19fdeca3e2efc67533497007610b65058bc4f82df0c4c5",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    },
+    {
+      "path": "paper.pdf",
+      "sha256": "a7617ebac89ba21b5bd4ec31466ef3845ce2c2e1f86e791c6d091a68e28ef2b4",
+      "rights": "Original English manuscript cleared for this public preprint.",
+      "category": "manuscript"
+    },
+    {
+      "path": "paper/release-v1/REPRODUCE.md",
+      "sha256": "b04826e2fd4999bec887abbdb8cf0becec3a85142f4b31ce76f22c24006f7165",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    },
+    {
+      "path": "paper/release-v1/appendix.tex",
+      "sha256": "1bf6076ccdef45efc45f7e170e4260a5898a146b731616a960b714950b22a0fb",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "source"
+    },
+    {
+      "path": "paper/release-v1/main.tex",
+      "sha256": "13acced943a48b183edc4f7df6595360f8610e19dbd633fd20d73ad56e3b958a",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "source"
+    },
+    {
+      "path": "paper/release-v1/references.bib",
+      "sha256": "f64f9008b4987d5a7c1f2d92870862e8547f330575bfbcfd9fe398107513a172",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "source"
+    },
+    {
+      "path": "paper/v1/REPRODUCE.md",
+      "sha256": "7f28e109c29094264b97a6663948c73bb5b6dd55d3848f90b6f09daef18be2ec",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    },
+    {
+      "path": "public-release/METHOD-EVIDENCE.md",
+      "sha256": "f009544b0a9c9f620c135a00ed221fb07d5b077060edff62307555dd19c491ad",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "method_evidence"
+    },
+    {
+      "path": "public-release/PRIOR-WORK.md",
+      "sha256": "1b14e49e26224caac15f38ca67f317fe18ee8e615fa671be127ea1d0e22b95a9",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "novelty"
+    },
+    {
+      "path": "public-release/REVIEW-SUMMARY.md",
+      "sha256": "8a90305da9ccae423ecb0ba8d277e99aad46bf2722550e675d7c3d40216712dc",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "review"
+    },
+    {
+      "path": "public-release/SCOPE.md",
+      "sha256": "f89a8da1cbc33f65a66bd15193a1616fd81e0f48596b8049dfcf4d7680d92ad4",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "scope"
+    },
+    {
+      "path": "reproduction/margins.json",
+      "sha256": "7f6d524059e9645d3f5ce1fccb5e7cf73af6241b70dd483c5331c7d4da587033",
+      "rights": "Original anonymous statistical summaries generated for this research. No individual dataset-level ranks or source score tables are included.",
+      "category": "reproduction"
+    },
+    {
+      "path": "reproduction/public.py",
+      "sha256": "1b5f2d8e0376ffe50323d3ce47db925742f32832b1f6565fbcbf0aea73b52346",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    },
+    {
+      "path": "reproduction/run.py",
+      "sha256": "a667f591175c3f02ebbe2f9da3f4cf5ed1c33c60c31b5d3163aae1ebefe088cd",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    },
+    {
+      "path": "submission/ai-disclosure.md",
+      "sha256": "61ac278b56114d580349aeecd94a793b66db5e1e238380ff276e7ed9f7077385",
+      "rights": "Original prospective editorial material for this exact preprint. No signature, mailing address or contact details supplied.",
+      "category": "ai_disclosure"
+    },
+    {
+      "path": "submission/checklist.md",
+      "sha256": "2cb8184ec11ddd8f1aa868676074a68ee36db17f064d90b8e46ca3e87efc9766",
+      "rights": "Original prospective editorial material for this exact preprint. No signature, mailing address or contact details supplied.",
+      "category": "venue_checklist"
+    },
+    {
+      "path": "submission/cover-letter.md",
+      "sha256": "828a2e1ca0682b5f34e4036b429b7bf3b2f59d20d3dbff3765ddfaf84f03e88e",
+      "rights": "Original prospective editorial material for this exact preprint. No signature, mailing address or contact details supplied.",
+      "category": "supplement"
+    },
+    {
+      "path": "submission/cover-letter.pdf",
+      "sha256": "29594e41606a3f009fd88e4e7a24eab4913d4052dd8621197c4b9f9170808f72",
+      "rights": "Original prospective editorial material for this exact preprint. No signature, mailing address or contact details supplied.",
+      "category": "supplement"
+    },
+    {
+      "path": "submission/journal-fit.md",
+      "sha256": "05a3249f961b8971393eebce1df04d53a492d4f3c8477e16286f82ef088ce018",
+      "rights": "Original prospective editorial material for this exact preprint. No signature, mailing address or contact details supplied.",
+      "category": "supplement"
+    },
+    {
+      "path": "verification/anonymous-domain.json",
+      "sha256": "a35b55df60ec828b4c6037e2705b50eb7f751d0847ca0f977ddfb5dfef18bd66",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verification/anonymous-packet.json",
+      "sha256": "b461ca7ec5b68651d056dba6a40391389979783a490886eefd3277e96d1a348f",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verification/anonymous-reference.json",
+      "sha256": "c26351a9bf5166a1b5851c1700b039684b929d43e6f0fe55537cc711c51d1fcd",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-interval/domain-run/stdout.json",
+      "sha256": "fcb0571dbb57c148b68d068bd27b63537ed01f853fbc0d648c403ae1d85207de",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-interval/domain.py",
+      "sha256": "40556da148471bad01ec53b5a08ae4f221580d7383b9feb5a4327f56b6eeca02",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-public-interval/check.py",
+      "sha256": "2dfe4fd0b626a07045fcb971b32f6504c6737e006aa79996b0fc9cd2081a67b5",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-public-interval/domain.py",
+      "sha256": "d53d50e23afef4af672c74c97fb911b7bb15f76488e48c93744533ce08dee27f",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-public-interval/owner-domain/stdout.json",
+      "sha256": "4537367d9542bd413f259bf833403657b6aef8e967ba5816ad2b7fd7dce69ec0",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-public-interval/owner-replay/stdout.json",
+      "sha256": "0b9e06d67c67d5d8c667d58d15ea985efcab183fc7d6cb64535aea0282ecd4f8",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-public-strict/check.py",
+      "sha256": "d2d71efba09ace406cb219609331f3db4b629f3ff4c6bc2fb6bca93f4cf641ec",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-public-strict/owner-replay/stdout.json",
+      "sha256": "cc9c47eb58000960e856dc59718b8ff5736807670dff11b6a0a8fb7eda78c708",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-strict/check.py",
+      "sha256": "2be68e57a6196229d796db2db477583a25e5a191a194fcab08609a6430ad8a7a",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-strict/gadgets.py",
+      "sha256": "e145b3669a1017a5f139167728d6a5caf4abb00d4e3ed49cd2916bec16c1195b",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-strict/probe.py",
+      "sha256": "42bf5ae5fe30bb4fd94aa270e645208c75b2ac8939c3ee2211b6fd06cda6b34c",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify-strict/run/stdout.json",
+      "sha256": "c6dd4ada89c3677b1046b20f11582dd78ed20bc7a1e2af12f79f99a2423a7afd",
+      "rights": "Original research material, code or computed result cleared for this preprint. Third-party works are identified by attribution and links.",
+      "category": "reproduction"
+    }
+  ],
+  "replay": [
+    {
+      "script": "reproduction/public.py",
+      "args": [],
+      "expect": [
+        "PASS: aggregate benchmark and strict-ranking controls.",
+        "Paired four-task subsets: 141 strict for both omissions; 842 strict for at least one."
+      ]
+    },
+    {
+      "script": "verify-public-strict/check.py",
+      "args": [
+        "falsification/ballot-packet.json"
+      ],
+      "expect_json": "verify-public-strict/owner-replay/stdout.json"
+    },
+    {
+      "script": "verify-public-interval/check.py",
+      "args": [
+        "verification/anonymous-packet.json"
+      ],
+      "expect_json": "verify-public-interval/owner-replay/stdout.json"
+    },
+    {
+      "script": "verify-public-interval/domain.py",
+      "args": [
+        "verification/anonymous-domain.json"
+      ],
+      "expect_json": "verify-public-interval/owner-domain/stdout.json"
+    }
+  ],
+  "reproduction_sha256": "0a5bc910b1026de2f677c91fb677fe0871cda08be0107be454c068bd8d26a6f7",
+  "journal_submission": "PAUSED_BY_USER"
+}

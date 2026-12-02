@@ -1,0 +1,10 @@
+{
+  "incumbent": "QUANT",
+  "methods": ["CIF", "DrCIF", "QUANT", "R-STSF", "RISE", "STSF", "TSF"],
+  "task_count": 112,
+  "maximum_omitted_tasks": 4,
+  "no_method_removed_label": "ALL",
+  "paired_method_omissions": ["STSF", "TSF"],
+  "paired_rival": "DrCIF",
+  "case_rule": "For each no-method or one-nonincumbent-method removal and every integer k from zero through maximum_omitted_tasks create <method>_<k>. Also create a case paired_<maximum_omitted_tasks>."
+}
