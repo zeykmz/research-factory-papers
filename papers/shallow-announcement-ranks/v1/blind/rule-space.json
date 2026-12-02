@@ -1,0 +1,8 @@
+{
+  "colors": [0, 1],
+  "opposite_bits_a": [0, 1],
+  "opposite_bits_b": [0, 1],
+  "truth_values": [0, 1],
+  "index": "4*color + 2*sees_a + sees_b",
+  "table_id": "rule-NNN, decimal zero-padded bit mask with output of input i stored at bit i"
+}

@@ -1,0 +1,54 @@
+{
+  "branching-several-lifetimes": [
+    2,
+    2
+  ],
+  "constant-retention": [
+    null,
+    1
+  ],
+  "distinct-parallel-same-color": [
+    3,
+    3
+  ],
+  "empty-update": [
+    1,
+    1
+  ],
+  "long-directed-chain": [
+    8,
+    8
+  ],
+  "one-color-class": [
+    1,
+    1
+  ],
+  "opposite-side-permutation": [
+    null,
+    2
+  ],
+  "parallel-opposite-retention": [
+    null,
+    8
+  ],
+  "sharp-both-agents": [
+    null,
+    9
+  ],
+  "three-step-extinction": [
+    3,
+    3
+  ],
+  "tied-last-witness-lifetimes": [
+    2,
+    2
+  ],
+  "zero-horizon": [
+    null,
+    1
+  ],
+  "zero-worlds": [
+    null,
+    null
+  ]
+}

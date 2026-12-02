@@ -1,0 +1,367 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs}
+\usepackage[margin=1.04in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\title{How long can a depth-one public announcement keep changing a model?}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Repeatedly announcing a formula may change whether that formula is true at the worlds that remain. We determine the least uniform stabilization time of each one-atom, two-agent, depth-one rule under synchronous public announcement on S5 models. Of the 256 semantic rules, 228 stabilize within three rounds on every model. Their least uniform bounds are zero, one, two and three for 1, 84, 115 and 28 rules, respectively. The other 28 admit arbitrarily long finite runs. The dividing condition involves just the two fully uncertain input types and two pairs of one-agent types. We also show that the first \(H\) updates at any specified world can be simulated on a simple alternating path of at most \(2H+1\) worlds that maps into the original model. The simulation preserves the root's membership history, its valuation and the labels of the edges under the map. The size bound is attained for every \(H\).
+\end{abstract}
+
+\section{What repeated disclosure can reveal}
+Suppose the same sentence is announced repeatedly to two agents. They agree on what was said and how to remove worlds incompatible with it. Its truth may nevertheless depend on their present uncertainty. Consider the sentence that, when \(p\) is true, agent \(a\) is uncertain about \(p\), and when \(p\) is false, agent \(b\) is uncertain about \(p\). On a chain whose valuations and agent labels alternate, the uncertainty required at each world can come from its predecessor. Removing the first world then removes the reason for retaining the second. A sentence of modal depth one can thus change a model an arbitrarily large number of times. The child-existence operator in Yamada's construction already gives this propagation mechanism \cite{yamada}.
+
+The example leaves two questions. Which other shallow sentences can sustain such a sequence, and how much of a given model is needed to explain the fate of a particular world? Both ask about unlimited initial uncertainty: an agent's equivalence class may contain arbitrarily many, even infinitely many, alternatives. The first question admits a finite classification because a late deletion forces a succession of witnesses that alternate in both agent and truth value. The second admits a small witness because one suitably chosen alternative can supply every occurrence of a specified uncertainty bit throughout a finite prefix of the run.
+
+Theorem~\ref{thm:census} gives the classification over all initial S5 models. Theorem~\ref{thm:projection} fixes the source model and the designated world before constructing the path. This order of quantification matters. A table admitting some path with a deletion at the right time need not, by that fact alone, admit a path that follows actual agent relations from a prescribed world.
+
+\section{The rule census}
+\label{sec:census}
+
+Let \(M=(W,\sim_a,\sim_b,V)\) be an unpointed S5 model with one
+propositional atom \(p\). Write \(c(w)\in\{0,1\}\) for the truth value of
+\(p\) at \(w\). At a live world \(w\) in domain \(U\subseteq W\), define
+\[
+  A_U(w)=\{i\in\{a,b\}:\text{some }v\in U
+               \text{ satisfies }w\sim_i v\text{ and }c(v)\ne c(w)\}.
+\]
+Reflexivity guarantees that the live \(i\)-class of \(w\) always
+contains \(c(w)\). Thus \(c(w)\) and the membership of \(i\) in \(A_U(w)\)
+determine the truth of every \(K_i\varphi\) with \(\varphi\) propositional.
+Under simultaneous induced restriction, a fixed static announcement of modal depth at most one therefore
+specifies a rule \(f(c,A)\in\{0,1\}\). Conversely, the formula
+\(\neg K_i p\land\neg K_i\neg p\) expresses \(i\in A_U(w)\), so a Boolean
+combination of these two formulas and \(p\) expresses any such table.
+Every input \((c,A)\) occurs at a world of color \(c\) with one
+opposite-colored neighbor in a separate two-world class for each
+\(i\in A\) and singleton classes for the remaining incidences. These
+eight realizable inputs give \(2^8=256\) distinct rules.
+
+We set \(W_0=W\) and
+\[
+  W_{t+1}=\{w\in W_t:f(c(w),A_{W_t}(w))=1\}.
+\]
+Round \(j\ge 1\) is the transition from \(W_{j-1}\) to \(W_j\). The rank is
+the first \(t\) with \(W_t=W_{t+1}\), if such a finite \(t\) exists.
+Equality is permanent because the next domain depends only on the
+current domain. The empty domain is fixed, so a last deletion in round
+\(j\) gives rank \(j\) if it empties the domain. We call the least
+uniform finite bound on the ranks of finite models the uniform rank,
+and write \(\mathrm{unbounded}\) when no such bound exists.
+
+\begin{theorem}[Uniform ranks of the 256 rules]
+\label{thm:census}
+The uniform ranks \(0,1,2,3,\mathrm{unbounded}\) occur for
+\(1,84,115,28,28\) rules, respectively. The following tests determine the
+rank of an individual table, in the order listed.
+\begin{enumerate}
+\item The rank is unbounded if both entries \(f(c,\{a,b\})\) equal
+  \(1\) and there are distinct agents \(i,j\) such that
+  \(f(0,\{i\})=f(1,\{j\})=0\).
+\item The rank is \(3\) if for some color \(c\), with \(d=1-c\), and
+  some agent \(i\),
+  \[
+    f(c,\{a,b\})=0,\qquad f(d,\{a,b\})=1,\qquad
+    f(c,\{i\})=1,\qquad f(d,\{i\})=f(c,\varnothing)=0.
+  \]
+\item The rank is \(2\) if for some color \(c\) there are sets
+  \(B\subsetneq A\subseteq\{a,b\}\) with \(f(c,A)=1\) and \(f(c,B)=0\)
+  such that for every \(i\in A\) there is a set \(C_i\subseteq\{a,b\}\)
+  containing \(i\) with
+  \[
+    f(1-c,C_i)=\mathbf{1}_{\{i\in B\}}.
+  \]
+\item The all-one table has rank \(0\). Each remaining table has rank \(1\).
+\end{enumerate}
+Every finite bound remains sharp over arbitrary S5 models. Each
+unbounded rule has a finite model of rank at least \(n\) for every
+positive integer \(n\), as well as a countably infinite model with no
+finite fixed stage.
+\end{theorem}
+
+\begin{lemma}[Consecutive deletions]
+\label{lem:census-chain}
+If a world is deleted in round \(k\ge2\), there are worlds
+\(u_1,\ldots,u_k\) with \(u_r\) deleted in round \(r\) and adjacent
+worlds of opposite colors. For \(2\le r\le k\), the pair
+\(u_{r-1},u_r\) shares a class for an agent \(i_r\).
+At each interior position \(2\le r<k\), the agents \(i_r,i_{r+1}\)
+are distinct, and the input at \(u_r\) changes from both agents
+at \(W_{r-2}\) to only \(i_{r+1}\) at \(W_{r-1}\).
+\end{lemma}
+
+\begin{proof}
+The rule passes at \(u_r\) when evaluated on \(W_{r-2}\) and fails
+on \(W_{r-1}\). Its color is unchanged and its visibility set can
+only shrink. Some opposite color therefore disappears from its
+\(i_r\)-class between these stages. Choose an opposite-colored
+member of that class in \(W_{r-2}\) as \(u_{r-1}\). All members of
+that color then present in the class die in round \(r-1\), so the
+choice is available regardless of the original size of the class.
+Iterating constructs the chain.
+
+At an interior \(u_r\), the later world \(u_{r+1}\) remains alive
+at both decision stages. Its opposite color is present in the
+class for \(i_{r+1}\) at both stages. Since the other class loses
+that color, \(i_r\ne i_{r+1}\). There are exactly two agents,
+so the input changes as claimed. This reasoning allows more than
+one opposite witness and allows worlds to share both classes.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:census}]
+\textbf{Unbounded rules.}
+A round-four deletion gives two consecutive interior positions in
+Lemma~\ref{lem:census-chain}. Both colors accept their two-agent
+inputs. The two interior worlds reject singleton inputs with opposite
+colors and distinct agents, since the linking agents alternate.
+This proves the necessity of the first test. If the test fails,
+round four has no deletion in any model, so \(W_3=W_4\).
+
+For sufficiency, take a path of \(2n+1\) worlds whose colors and
+linking agents alternate. For each agent its links give disjoint
+two-world classes, and all unassigned classes are singletons.
+The initial left endpoint has a rejected singleton input from
+the first test. Both-agent inputs pass, so while the live path has
+at least two worlds only endpoints can be deleted. At each left
+deletion the newly exposed endpoint switches color and visible agent.
+Its input belongs to the same rejected pair as long as a neighbor
+remains. At most two worlds disappear per round, so the left
+deletion proceeds through round \(n\). On a one-way infinite
+alternating path, it removes exactly one world in every finite round.
+
+\smallskip
+\noindent\textbf{Rank three.}
+For a bounded rule with a round-three deletion, \(u_2\) in the chain
+passes its two-agent input. If both colors passed their two-agent
+inputs, \(u_1\) could fail in round one only with the singleton input
+for \(i_2\), since \(u_2\) supplies that visibility. Together with
+the rejected singleton for \(u_2\) and \(i_3\), this would satisfy
+the first test. Thus exactly one color, say \(d=c(u_2)\), accepts
+its two-agent input.
+
+The last world \(u_3\) has color \(c=1-d\). It sees \(i_3\) at \(W_0\)
+and passes round one, so its input must be exactly \(\{i_3\}\).
+At \(W_1\), \(u_2\) is still alive and supplies the same bit.
+At \(W_2\) that bit has dropped, and \(u_3\) fails with no visible
+agent. The middle world fails in round two with singleton
+\(\{i_3\}\). These are the entries in the second test.
+
+Conversely, given the second test, use four worlds with colors
+\(c,d,c,d\) and links \(i,j,i\), where \(j\ne i\).
+In round one the first two worlds pass and the last two fail,
+the third with both agents and the fourth with \(i\) alone.
+In round two the second world fails with \(i\) alone and the first
+still passes. The first fails with the empty visibility set in
+round three. This model attains the bound.
+
+\smallskip
+\noindent\textbf{Rank two.}
+For a round-two deletion of color \(c\), write \(A\) and \(B\) for
+the visibility sets at \(W_0\) and \(W_1\). They satisfy
+\(B\subsetneq A\), and the rule passes on \(A\) and fails on \(B\).
+For \(i\in B\) choose an opposite witness that survived round one.
+For \(i\in A\setminus B\) choose any opposite witness at \(W_0\).
+It necessarily failed in round one. Their initial visibility sets
+give the required \(C_i\).
+
+Conversely, give a new color-\(c\) world one opposite-colored
+neighbor for every \(i\in A\), using \(i\) as the link agent.
+If \(C_i\) contains the other agent, attach one fresh helper of color
+\(c\) to that neighbor along the other agent. All unassigned classes
+are singletons. Each neighbor has exactly its prescribed visibility
+set and survives round one exactly when \(i\in B\). The central
+world's input is \(A\) at \(W_0\) and \(B\) at \(W_1\), and so it dies
+in round two. This gives a path on at most five worlds. For tables
+failing the first and second tests it attains rank two, since
+there is no third-round deletion.
+
+\smallskip
+\noindent\textbf{Ranks zero and one.}
+Each input is realized as in the section's opening construction,
+so any table with a zero entry has some first-round deletion.
+The all-one table preserves every model, and a table failing the
+first three tests permits no second-round deletion. The stated
+ranks and all sharp witnesses follow. The necessary conditions
+used throughout compare actual finite snapshots and apply also
+to infinite equivalence classes.
+
+\smallskip
+\noindent\textbf{Counting.}
+Write \(m_c=f(c,\{a,b\})\), \(z_c=f(c,\varnothing)\), and
+\(S_c=\{i:f(c,\{i\})=1\}\). Each fixed pair \((m_0,m_1)\)
+leaves \(64\) assignments for the other entries.
+
+When \((m_0,m_1)=(1,1)\), the four singleton entries are
+partitioned into the two crossed color-agent pairs of the first test.
+Of the \(4^2\) assignments to the pairs, \(3^2\) avoid a pair of zeros.
+The two empty-set entries are free, which gives \(4(4^2-3^2)=28\)
+unbounded tables. When the \(m_c\) differ, call the rejecting color
+\(c\) and the accepting color \(d\). Rank three requires \(z_c=0\)
+and at least one of the two same-agent pairs
+\((f(c,\{i\}),f(d,\{i\}))\) to be \((1,0)\).
+With \(z_d\) free this gives \(2(4^2-3^2)=14\) tables for
+each of the two mixed assignments of the \(m_c\).
+
+The third test counts all tables admitting a round-two deletion.
+Equivalently, count those that fail this test, which have rank
+at most one.
+\begin{itemize}
+\item If \(m_0=m_1=0\), a passed singleton can lose its sole
+  opposite witness by giving that witness a two-agent input.
+  The third test fails precisely when, for each color, either
+  \(z_c=1\) or \(S_c=\varnothing\). This gives \(5^2=25\) assignments.
+\item If \(m_c=0\) and \(m_d=1\), a color-\(d\) world can go from
+  both agents to neither by giving both neighbors two-agent inputs.
+  Avoiding its deletion requires \(z_d=1\). It can go from both
+  agents to only \(i\) by retaining a color-\(c\) neighbor with
+  input \(\{i\}\), and removing the opposite witness for the other
+  agent. Thus \(i\in S_c\setminus S_d\) gives a second-round deletion.
+  Conversely \(z_d=1\) and \(S_c\subseteq S_d\) rule out every
+  possible second-round deletion for either color. The only
+  remaining possibility would remove the sole witness of a
+  color-\(c\) singleton input, but the opposite color accepts both
+  types containing that agent. This gives \(2\cdot 3^2=18\)
+  assignments for each mixed case.
+\item If \(m_0=m_1=1\), a change from both agents to a rejected
+  singleton is possible exactly when a crossed pair rejects.
+  The nine bounded assignments of \((S_0,S_1)\) comprise three
+  equal pairs and six strictly nested pairs. For any of these nine
+  assignments a color \(c\) can fail in round two precisely when
+  \(z_c=0\) and \(S_c\setminus S_{1-c}\) is nonempty. Indeed a
+  singleton in this difference can lose its witness, and loss of
+  both bits from a two-agent input requires
+  \(S_{1-c}=\varnothing\), in which case boundedness forces
+  \(S_c=\{a,b\}\). The equal pairs leave both \(z_c\) free, and the
+  nested pairs require the larger side's empty-set entry to pass.
+  The number with rank at most one is \(3\cdot4+6\cdot2=24\).
+\end{itemize}
+Any table attaining a later deletion also attains a second-round
+deletion, because equality is permanent. Subtracting the rank-at-most-one
+counts and the higher-rank counts from each block of \(64\) gives
+the rank-two column. The all-one table accounts for the unique rank zero.
+\[
+\begin{array}{c|rrrrr}
+(m_0,m_1) & 0 & 1 & 2 & 3 & \mathrm{unbounded}\\ \hline
+(0,0) & 0 & 25 & 39 & 0 & 0\\
+(0,1) & 0 & 18 & 32 & 14 & 0\\
+(1,0) & 0 & 18 & 32 & 14 & 0\\
+(1,1) & 1 & 23 & 12 & 0 & 28\\ \hline
+\mathrm{Total} & 1 & 84 & 115 & 28 & 28
+\end{array}
+\]
+\end{proof}
+\section{Source-projected horizon witnesses}
+
+In the notation of Section~\ref{sec:census}, write \(R_i\) for the source agent equivalences and use the two indicators of membership in \(A_U(w)\) as the input bits. The rule remains fixed throughout the simulation.
+
+An alternating path is a finite simple path with alternating vertex colors
+and alternating edge labels from \(\{a,b\}\). For each agent, the edges with
+its label are disjoint and form two-element classes, with the remaining
+vertices in singleton classes. Given a path root \(r\) and a source root
+\(w\), a source projection is a map \(\pi\) from the path vertices into
+\(W\) that sends \(r\) to \(w\), preserves colors, and sends the endpoints
+of each \(i\)-labeled edge into the same \(R_i\)-class.
+
+\begin{theorem}\label{thm:projection}
+For every two-agent S5 source, every fixed rule \(f\), every source root
+\(w\), and every nonnegative integer horizon \(H\), there is an alternating
+path with at most \(2H+1\) vertices and a source projection. Under the same
+rule, its root is live at snapshot \(t\) exactly when \(w\in W_t\), for
+every \(0\le t\le H\). The bound is sharp for every \(H\), and for every
+positive \(H\) a source projection may have to identify distinct vertices.
+\end{theorem}
+
+\begin{proof}
+For each \(u\in W\), let \(d(u)\) be its first absent snapshot through
+\(H\), and set \(d(u)=H+1\) if \(u\) is still live at snapshot \(H\).
+Then \(u\in W_s\) if and only if \(s<d(u)\) for \(0\le s\le H\).
+In any class with opposite-color members, a maximum of \(d\) among them
+is attained, since the possible values lie in \(\{1,\ldots,H+1\}\).
+Any such maximizer is live at snapshot \(s\) exactly when some member of
+the specified opposite color is live there.
+
+Start a path at a copy \(r\) of \(w\). Grow one arm starting with label
+\(a\) and the other with label \(b\). To extend an arm from a copy of
+\(u\) along label \(i\), attach a fresh copy of an opposite-color source
+world in the \(R_i\)-class of \(u\) with maximum \(d\), then switch
+labels. Stop an arm when there is no opposite-color candidate or when it
+has \(H\) edges. Sending each vertex to its source gives the required
+projection, and the path has at most \(2H+1\) vertices.
+
+For a path vertex \(x\), write \(\ell(x)\) for its distance from \(r\).
+Its strict ancestors are the other vertices of the subpath from \(r\)
+to \(x\). We prove by induction on \(t\) that \(x\) and \(\pi(x)\) agree
+on membership at snapshot \(t\) whenever
+\[
+t+\ell(x)\le H,
+\qquad
+t\le d(\pi(y))\quad\hbox{for every strict ancestor }y\hbox{ of }x.
+\]
+Every vertex is live at snapshot zero. For \(t>0\), put \(s=t-1\).
+The induction hypothesis compares \(x\) and \(\pi(x)\) at \(s\).
+If both are absent, they stay absent. Otherwise compare their two
+witness bits at \(s\).
+
+For a label leading toward the root, the parent of \(x\) is live at
+\(s\) in the source by the ancestor inequality and in the path by
+induction at the parent. Thus both inward bits are one. For a label
+leading outward, the distance allowance leaves room for another edge.
+If there is no child, there is no opposite-color source member in that
+class and both bits are zero. If there is a child, the induction
+hypothesis applies to it at \(s\), since its distance increases by one
+and its one additional strict ancestor, \(x\), has a live source image
+at \(s\). Its image maximizes the truncated lifetime in the required
+class, so its presence agrees with the source witness bit. At the root
+both labels are outward. The colors and both bits therefore agree, and
+the common rule gives the same membership at snapshot \(t\).
+
+The ancestor condition is vacuous at \(r\), so the root histories agree
+through snapshot \(H\). In particular, \(H=0\) needs only the root copy.
+
+For sharpness, take two source worlds of opposite colors sharing both
+agent classes, and let the rule require both witness bits. Both worlds
+survive forever. In an alternating path this rule deletes the ends of
+the remaining interval at each round, including its single vertex if
+the interval is a singleton. Inductively, the vertices live at snapshot
+\(t\) are exactly those whose distances from both original endpoints
+are at least \(t\). Thus a root live at snapshot \(H\) needs at least
+\(H\) edges on each side. A centered path with exactly those arm lengths
+projects to the source by alternating the two source images. For
+\(H>0\) every matching path has at least three vertices, so no such
+projection into this two-world source can be injective.
+\end{proof}
+
+\section{Comparison with earlier results}
+Yamada's Theorems 24 and 25 give the general stabilization-rank framework, the finite model size bound, and a characterization of uniform finite stabilization by equality of successive powers \cite{yamada}. Theorem 24 uses an alternating epistemic construction, with a depth-one subformula testing for a surviving child. Our first theorem supplies an effective structural criterion and the smallest universal bound for every rule in one fixed fragment. Alternating epistemic structures also appear in work on repeated announcements \cite{truelies} and on convergence under action models \cite{kleinrendsvig}. A different formula's truth at a surviving point, a limit in the space of pointed models, and equality of successive restricted domains are different observables. Li and Wang address axiomatization and decidability for single-agent S5 with iterated updates \cite{liwang}. Their publisher abstract identifies this scope.
+
+There is an exact cellular-automaton precedent. On a path with alternating colours and labels, encode survival by a binary site. A deleted centre always stays zero. At a live centre, neighbouring survival determines the two uncertainty bits, with left and right permuted according to the edge labels. Each parity has one physical two-input table. The 16 ways to use the same table at both parities are homogeneous elementary cellular automata with an absorbing dead centre. Every finite power discrepancy on a lattice is witnessed on a finite light cone. Initial zero sites remain zero, so one originally live interval in that cone already witnesses the discrepancy after extension by zeros. Conversely each finite interval with zero boundary embeds in the full lattice. Thus finite identity-emulation results transport exactly to this homogeneous path subdomain.
+
+Rogers and Want studied these emulators \cite{rogerswant}. Fuk\'s gives the criterion \(F^{k+1}=F^k\) and attributes the homogeneous emulator classification to them in \S3, equation (9) \cite{fuks2003}. Boccara and Fuk\'s describe the homogeneous finite-block dynamics that include the moving fronts \cite{boccara}. Fuk\'s and G\'omez Soto distinguish finite identity emulation from asymptotic emulation \cite{fuksgomez}. We credit the homogeneous path classification to these predecessors. Distinct tables at the two parities give another 240 cases, and arbitrary epistemic classes still require an argument reducing the possible deletion histories. We accessed Fuk\'s's account and the primary publisher abstract for Rogers and Want. We did not obtain the complete Rogers--Want or Li--Wang articles.
+
+Two other comparisons delimit the path result. Viewing an original world as a coloured edge between its \(a\)- and \(b\)-classes gives a bipartite multigraph, with repeated edges allowed. Orient edges one way for colour zero and the other way for colour one. For the both-witnesses rule a retained arc needs a predecessor at its tail and a successor at its head. On finite graphs its terminal nonisolated subgraph is the usual directed \((1,1)\)-core \cite{dcores}. This familiar trimming process explains the example attaining the size bound. For each prescribed finite \(N\), the \(N\)-acyclic bisimilar coverings of Ciardelli and Otto (Definition~3.16 and Lemma~3.17) are isomorphic on each local agent class \cite{ciardelliotto}. A class with three worlds in the source also has three in the cover. Longer cycles than the prescribed bound may remain. Our path map need only preserve the root's membership during a chosen time interval. This weaker target permits two rays and an exact linear size bound.
+
+\section{Methods, evidence and scope}
+Research Factory used OpenAI Codex AI sessions for question selection, literature comparison, proof construction, programming, drafting and independent technical checks. The originating sessions chose the fragment, developed the deletion-chain and projected-path arguments, generated synthetic inputs, and wrote the author programs for both calculations. They committed the input definitions and expected outputs before opening either independent challenge. The expected outputs, author proofs and programs were withheld from both checkers until their own derivations and results were sealed.
+
+The first isolated session independently wrote a generator for the 256 truth tables and a class-profile algorithm for sharp ranks. It simulated deletions on its constructed witnesses, sealed the 256 values and an independent identity list, and ran four truth-table bit-flip controls. The second isolated session wrote an exact minimum-path search constrained by source relations and a different proof using an ancestor survival invariant. It sealed outputs for twelve rooted fixtures and one empty-domain boundary case. It ran ten controls on relations, valuations, root identity, horizon, path validity and the order of updates. It also tested the construction at horizon four on all 55,808 combinations of a one- to three-world labelled source, two equivalence partitions, a valuation and a rule. The author and independent results agreed on their common inputs.
+
+After unblinding, the sessions challenged the general arguments, then helped write the corresponding proof sections. Another AI session reviewed the resulting manuscript, independently tested the four counting blocks and identified a correction to the covering-theorem comparison. The computations use Python's standard library. Appendix~\ref{sec:replay} gives the algorithms and a worked negative control. From the extracted project directory, run \texttt{python paper/v1/replay.py} to compare the author results, the independent results, the mutation outputs and the rule domain against the saved files.
+
+The source map may identify path vertices and need not preserve formulas beyond the single root history. The size bound is a worst-case statement for histories that include survival through the horizon. More agents allow more witness directions. Additional propositional atoms can require more than one alternative type in a single class. Nested knowledge operators inspect information inside those alternatives. Extending the classification or the linear witness to such settings requires further arguments. The priority comparison is confined to the works and results described above.
+
+The evidence comprises mathematical arguments and Python executions. The study has no Lean certificate or external human peer review. No individual has confirmed authorship or accepted responsibility for journal submission.
+
+\appendix
+\input{appendix}
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

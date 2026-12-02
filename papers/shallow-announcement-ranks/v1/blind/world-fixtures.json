@@ -1,0 +1,304 @@
+{
+  "cases": [
+    {
+      "id": "zero-worlds",
+      "mask": 255,
+      "colors": [],
+      "a": [],
+      "b": [],
+      "target": null,
+      "horizon": 0
+    },
+    {
+      "id": "empty-update",
+      "mask": 0,
+      "colors": [
+        1
+      ],
+      "a": [
+        3
+      ],
+      "b": [
+        8
+      ],
+      "target": 0,
+      "horizon": 4
+    },
+    {
+      "id": "constant-retention",
+      "mask": 255,
+      "colors": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "a": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "b": [
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      "target": 4,
+      "horizon": 3
+    },
+    {
+      "id": "one-color-class",
+      "mask": 128,
+      "colors": [
+        1,
+        1,
+        1
+      ],
+      "a": [
+        0,
+        0,
+        0
+      ],
+      "b": [
+        0,
+        1,
+        1
+      ],
+      "target": 1,
+      "horizon": 2
+    },
+    {
+      "id": "parallel-opposite-retention",
+      "mask": 202,
+      "colors": [
+        0,
+        1
+      ],
+      "a": [
+        9,
+        9
+      ],
+      "b": [
+        5,
+        5
+      ],
+      "target": 0,
+      "horizon": 7
+    },
+    {
+      "id": "distinct-parallel-same-color",
+      "mask": 132,
+      "colors": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "a": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "b": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        2
+      ],
+      "target": 0,
+      "horizon": 6
+    },
+    {
+      "id": "three-step-extinction",
+      "mask": 132,
+      "colors": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "a": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "b": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "target": 0,
+      "horizon": 5
+    },
+    {
+      "id": "tied-last-witness-lifetimes",
+      "mask": 202,
+      "colors": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "a": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "b": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "target": 0,
+      "horizon": 5
+    },
+    {
+      "id": "branching-several-lifetimes",
+      "mask": 202,
+      "colors": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "a": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "b": [
+        0,
+        1,
+        2,
+        2,
+        3
+      ],
+      "target": 3,
+      "horizon": 6
+    },
+    {
+      "id": "opposite-side-permutation",
+      "mask": 204,
+      "colors": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "a": [
+        3,
+        4,
+        4,
+        5,
+        5,
+        6
+      ],
+      "b": [
+        8,
+        8,
+        9,
+        9,
+        7,
+        7
+      ],
+      "target": 3,
+      "horizon": 4
+    },
+    {
+      "id": "long-directed-chain",
+      "mask": 202,
+      "colors": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "a": [
+        0,
+        1,
+        1,
+        3,
+        3,
+        5,
+        5,
+        7
+      ],
+      "b": [
+        0,
+        0,
+        2,
+        2,
+        4,
+        4,
+        6,
+        6
+      ],
+      "target": 7,
+      "horizon": 9
+    },
+    {
+      "id": "zero-horizon",
+      "mask": 202,
+      "colors": [
+        1,
+        0,
+        1
+      ],
+      "a": [
+        0,
+        0,
+        2
+      ],
+      "b": [
+        0,
+        1,
+        1
+      ],
+      "target": 1,
+      "horizon": 0
+    },
+    {
+      "id": "sharp-both-agents",
+      "mask": 136,
+      "colors": [
+        0,
+        1
+      ],
+      "a": [
+        0,
+        0
+      ],
+      "b": [
+        0,
+        0
+      ],
+      "target": 0,
+      "horizon": 4
+    }
+  ]
+}

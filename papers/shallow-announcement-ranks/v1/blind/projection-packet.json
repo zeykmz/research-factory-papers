@@ -1,0 +1,22 @@
+{
+  "question": "For each original finite model, return [target deletion round by the prescribed horizon, minimum size of a source-projected alternating simple path whose root has the same surviving history through the horizon]. Verify or challenge the asserted uniform path size upper bound 2H+1 for any original two-agent S5 model and any root.",
+  "definitions": "Arrays give each original world color and its class labels for a and b. Root target is an array index. The table uses row index 4*color+2*sees_a+sees_b, with truth at that index as a bit of mask. Each see bit requires a live opposite-valued world in the related class. Update synchronously from full domain at stage 0. Report null as the first value if the target survives all snapshots to H. A case with no target returns [null,null]. A candidate alternating simple path alternates colors and agent labels. Its root may be at any vertex. A projection to the source preserves color, the designated root, and each labelled adjacency. Separate path copies may project to the same original world. The path root must have the same presence or absence at all snapshots 0 through H.",
+  "inputs": [
+    "blind/world-fixtures.json"
+  ],
+  "domain": [
+    "zero-worlds",
+    "empty-update",
+    "constant-retention",
+    "one-color-class",
+    "parallel-opposite-retention",
+    "distinct-parallel-same-color",
+    "three-step-extinction",
+    "tied-last-witness-lifetimes",
+    "branching-several-lifetimes",
+    "opposite-side-permutation",
+    "long-directed-chain",
+    "zero-horizon",
+    "sharp-both-agents"
+  ]
+}

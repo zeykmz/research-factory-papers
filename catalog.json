@@ -30,6 +30,16 @@
       "submission_status": "READY_FOR_SUBMISSION",
       "journal_submission": "PAUSED_BY_USER",
       "human_author_authorization": "CHECK_REQUIRED"
+    },
+    {
+      "slug": "shallow-announcement-ranks",
+      "version": "v1",
+      "title": "How long can a depth-one public announcement keep changing a model?",
+      "path": "papers/shallow-announcement-ranks/v1",
+      "status": "PUBLIC_PREPRINT",
+      "submission_status": "READY_FOR_SUBMISSION",
+      "journal_submission": "PAUSED_BY_USER",
+      "human_author_authorization": "CHECK_REQUIRED"
     }
   ]
 }
