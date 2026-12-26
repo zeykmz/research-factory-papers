@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "slug": "goldbach-overlapping-windows",
+  "version": "v2",
+  "title": "Overlapping windows and zero correlations for Goldbach numbers under RH",
+  "draft": "6077cba632fe8660b98ebd01af65052f378402307050cc6e7a5dc6c8a8af13e2",
+  "pdf_sha256": "699312cb70561d8205a246a7f01ca72a34fa9d791a3041adf71743e064305fc3",
+  "rights_notice": "Original mathematical research draft and computational materials. No additional open license is granted. Cited third-party works remain with their rights holders.",
+  "files": [
+    {
+      "path": "Goldbach.tex",
+      "sha256": "6077cba632fe8660b98ebd01af65052f378402307050cc6e7a5dc6c8a8af13e2",
+      "rights": "Original material for this research draft.",
+      "category": "supplement"
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "82afa0842776e43014d56819b3321072c7a224ad8d928404dae20a7f96a4993a",
+      "rights": "Original material for this research draft.",
+      "category": "supplement"
+    },
+    {
+      "path": "checked.txt",
+      "sha256": "4ba57dc4be5bc53473e258f14ad6fcb4850848a872c9e368c8f3d614cbe10b8a",
+      "rights": "Reproduction materials and calculated bounds for the conditional research draft.",
+      "category": "reproduction"
+    },
+    {
+      "path": "crosscheck.py",
+      "sha256": "44ac519d341c935d8fb202f447c58dd818fa9a2e32687e5845ce8a05a594baa5",
+      "rights": "Reproduction materials and calculated bounds for the conditional research draft.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "d20efe9fda48f54a0e64535656d22b9204722cc73bfae0668f1238b1b6b6a9a6",
+      "rights": "Reproduction materials and calculated bounds for the conditional research draft.",
+      "category": "reproduction"
+    },
+    {
+      "path": "weights.json",
+      "sha256": "3d9217f4b193fdd40a88708a45f88cc5fc52378a1ded4e874362eb8d9b00fdec",
+      "rights": "Reproduction materials and calculated bounds for the conditional research draft.",
+      "category": "reproduction"
+    }
+  ],
+  "replay": [
+    {
+      "script": "verify.py",
+      "args": [
+        "--controls"
+      ],
+      "expect": [
+        "PASS: 32768 masks checked, including 1045 positive definite minimal blocks",
+        "PASS: positive gap >= 0.000010050697  and pair ratio >= 0.000000003525",
+        "PASS: rho = 1/500000000  eta = 1/1000000000  nu = 1/1000000000000",
+        "PASS: positive gap >= 0.000168626719  and pair ratio >= 0.000000059146",
+        "PASS: rho = 1/20000000  eta = 1/25000000  nu = 1/25000000000",
+        "PASS: positive gap >= 0.000043776040  and pair ratio >= 0.000000015354",
+        "PASS: rho = 1/100000000  eta = 7/1000000000  nu = 3/500000000000",
+        "PASS: two corrupt matrices rejected, stricter comparison not certified, original restored"
+      ]
+    }
+  ],
+  "reproduction_sha256": "59dfd7bd46668e24e594771352561114164126a5a7c3c5fc72cae90733ec9ff4",
+  "journal_submission": "NOT_SUBMITTED"
+}

@@ -1,0 +1,472 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec,amsmath,amsthm,unicode-math,booktabs,xcolor,fancyhdr}
+\usepackage[top=25mm,bottom=24mm,left=24mm,right=24mm,headheight=15pt,headsep=9mm]{geometry}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal]{hyperref}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\setmathfont{Latin Modern Math}
+\newfontfamily\zh{Noto Serif CJK SC}[Language=Chinese Simplified]
+\definecolor{sea}{HTML}{00675C}
+\definecolor{navy}{HTML}{152C46}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{sea} ADDITIVE NUMBER THEORY \quad / \quad RESEARCH NOTE}
+\fancyhead[R]{\small\sffamily\color{navy}V2\enspace /\enspace 27 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{navy}Conditional on RH \enspace · \enspace AI research draft \enspace · \enspace Unrefereed}
+\fancyfoot[R]{\sffamily\thepage}
+\linespread{1.13}\selectfont
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\headrulewidth}{0.4pt}
+\newcommand{\sect}[2]{\par\noindent{\color{sea}\sffamily\bfseries\large #1}\quad{\color{navy}\sffamily\bfseries\Large #2}\par\smallskip}
+\newcommand{\hd}[1]{\par\textbf{\color{navy}#1}\quad}
+\newcommand{\bb}{\mathbb}
+\newcommand{\E}{\mathcal E}
+\newcommand{\T}{\mathbb T}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Sg}{\mathfrak S}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\e}{\mathrm e}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\pos}[1]{\left(#1\right)_+}
+\newcommand{\V}{\mathcal V}
+\newcommand{\D}{\mathcal D}
+\hypersetup{pdftitle={Overlapping windows and zero correlations for Goldbach numbers under RH},pdfauthor={AI research draft}}
+\begin{document}
+{\sffamily\bfseries\color{navy}\fontsize{22}{26}\selectfont
+Overlapping windows and zero correlations\\[2pt] for Goldbach numbers under RH\par}
+\vspace{2mm}
+{\zh\XeTeXlinebreaklocale "zh"\color{sea}\large
+哥德巴赫数的短区间分布与黎曼零点相关性\quad 第二版\par}
+\medskip
+\begingroup\zh\XeTeXlinebreaklocale "zh"\linespread{1.2}\selectfont\raggedright
+假设黎曼猜想成立，本稿推导出一个候选结论。对充分大的实数 $x$，在 $x$ 右侧长度为 $0.559\log^2 x$ 的区间中，至少有 $10^{-12}\log^2 x$ 个偶数各自拥有至少 $10^{-9}x/\log^2 x$ 种有序双素数表示。关键是用二点与三点相关定理削减零点和的均方上界。暂时去掉这一步，区间系数仍可取 $0.671$。起始阈值未知，个别偶数仍可能例外。解析推导有待独立同行审查。\par
+\endgroup
+\medskip
+\sect{01}{Statement and scope}
+Let $L=\log x$ (natural logarithm), $a=10^{-5}$ and $r_a(n;x)$ be the number of ordered pairs of primes $p+q=n$ with $p,q>ax$. Write $H=cL^2$.
+\hd{Proposed theorem.} Assume RH for the Riemann zeta function. Put $c=0.559$. For every sufficiently large real $x$,
+\[
+ \sum_{x<n\le x+H} r_a(n;x)\ge 2\cdot10^{-9}x,\qquad
+ \#\{n\in(x,x+H]\cap 2\bb Z:r_a(n;x)\ge 10^{-9} x/L^2\}
+ \ge 10^{-12} L^2. \tag{1}
+\]
+The constants in (1) are conservative. The argument gives no starting value of $x$ and allows isolated exceptions. The binary Goldbach conjecture remains open.
+
+\hd{What changed.} The two windows of v1 gave $c=0.738$. Here we combine fifteen translates and replace an occupation threshold with a pointwise inequality that counts pairs quantitatively. This yields (1) with $c=0.671$ even if Section 4 is omitted. Section 4 applies the restricted-support correlation theorem of Rudnick and Sarnak to a cancelling term in the zero sum. It lowers a spectral density bound by a factor of $5/6$. We do not assume a pair-correlation conjecture. Appendix A gives two simpler coefficients without a finite computation.
+
+\hd{Why windows help.} If two short intervals starting at $y$ and $x-y$ each contain a prime, their sum may land in the target interval. We choose their lengths to make that automatic. Counting many such coincidences requires information about how nearby intervals share primes. We use one matrix inequality for all ways the windows can overlap.
+
+\hd{Comparison.} Goldston [1] proved a positive-proportion result on this scale under RH for a sufficiently large coefficient. Vynohradov [2] reports existence at coefficient $1$ with an explicit range. Hubbard [3, p.~2] discusses a lower-order saving with the same leading coefficient and additional explicit inputs. This draft concerns asymptotic coefficients only. It uses no numerical input from [2] or [3]. Priority has not been established.
+\newpage
+\sect{02}{Relative windows and their spectrum}
+Put $I=[ax,(1-a)x]$, $M=1-2a$, and $\E F=x^{-1}\int_I F(y)\dd y$, so $\E 1=M$. Throughout, $m$ is a fixed positive integer. Define
+\[
+ H=cL^2,\quad h=m^{-1}\log(1+H/x),\quad b=\e^h-1,\quad
+ A_j(y)=\frac{\vartheta(\e^{(j+1)h}y)-\vartheta(\e^{jh}y)}{b\e^{jh}y},
+ \quad X_j=A_j-1,
+\]
+where $j\in\bb Z$ and $\vartheta(u)=\sum_{p\le u}\log p$. Each fixed $A_j=O_{a,c,m,j}(L)$ by counting integers. For a fixed prime $p$ the full integral of its kernel is
+\[
+ \int_{p\e^{-(j+1)h}}^{p\e^{-jh}}\frac{\dd y}{b\e^{jh}y}=\frac{h}{b\e^{jh}}=1+o(1).
+\]
+The boundary layers have length $O_j(H)$ with $a,c,m$ fixed. The prime number theorem therefore gives $\E A_j=M+o(1)$. We will prove
+\begin{align}
+ \limsup_{x\to\infty}\E\left|\sum_j u_j X_j\right|^2
+ &\le \frac{\sigma m}{c}\sum_j|u_j|^2
+ &&\text{for every finitely supported complex $u$},\tag{2}\\
+ \limsup_{x\to\infty}\E A_0^2&\le BM,\qquad B=3.4541. \tag{3}
+\end{align}
+Section 3 gives (2) with $\sigma=1$. Section 4 gives $\sigma=5/6$. Section 5 gives (3).
+
+\hd{Passage to the circle.} On any sequence $x\to\infty$ take a diagonal subsequence along which every $\E X_iX_j$ converges. Boundedness follows from (2). Since $X_{j+k}(y)=X_j(\e^{kh}y)$, shifting both indices by a fixed $k$ changes the integral by $o(1)$. Indeed the normalized boundary measure is $O_k(h)$ and $hL^2=o(1)$, and the Jacobian tends to one. Thus the limiting matrix is positive semidefinite and Toeplitz. By Herglotz's theorem a finite positive measure $\mu$ on $\T=\R/\bb Z$ satisfies
+\[
+ \lim \E\left|\sum_j u_j X_j\right|^2 =
+ \int_{\T}|\widehat u(\theta)|^2\dd\mu(\theta),\qquad
+ \widehat u(\theta)=\sum_j u_j\e^{2\pi i j\theta}.
+\]
+In particular, with Lebesgue measure of mass one on $\T$,
+\[
+ \boxed{\quad \mu(\T)\le (B-1)M,\qquad 0\le\dd\mu\le (\sigma m/c)\dd\theta.\quad} \tag{4}
+\]
+The first bound uses (3) and the first moment. For the second, apply (2) and Parseval to trigonometric polynomials. Approximate the square root of each nonnegative continuous function uniformly by such polynomials. This proves domination as measures.
+
+\hd{Clipping.} For every real continuous $R$ and $\lambda\ge0$, (4) gives
+\[
+ \int_{\T}R\dd\mu\le (B-1)M\lambda
+       +\frac{\sigma m}{c}\int_{\T}(R-\lambda)_+\dd\theta . \tag{5}
+\]
+The two terms have different normalizations. In particular the second has no factor $M$.
+\newpage
+\sect{03}{A signed mean-square inequality under RH}
+We give details because the leading constant in (2) is essential. First replace $\vartheta$ by $\psi(u)=\sum_{n\le u}\Lambda(n)$. Prime powers of exponent at least two contribute $O(x^{-1/2}L^2)$ to the normalized first moment, by the kernel integral in Section 2. Their normalized window counts are $O(L)$ pointwise, so their $L^2$ norms tend to zero.
+
+\hd{Explicit formula.} List all nontrivial zeros $\rho=1/2+i\gamma$ with multiplicity and both signs. Off the countable set of endpoints the von Mangoldt formula [4] gives for the $\psi$ version of $\sum u_jX_j$
+\[
+ -\frac{1}{b\sqrt y}\lim_{T\to\infty}\sum_{|\gamma|\le T} B_h(\gamma)y^{i\gamma}+o(1),
+\qquad B_h(t)=\int_{\R}F_h(v)\e^{itv}\dd v,
+\]
+\[
+ F_h(v)=\sum_j u_j\e^{-jh+v/2}\ind_{[jh,(j+1)h)}(v).
+\]
+The constant term cancels. The trivial-zero term comes from differencing $-\tfrac12\log(1-y^{-2})$ and is $O_u(x^{-3})$ after normalization on $I$.
+
+\hd{The kernel.} Write $w=\log(y/x)$ so $\dd y/y=\dd w$. For fixed $V>0$ choose $W(w)=\exp(-w^2/(2V^2))$, $K(t)=\int W(w)\e^{itw}\dd w$. Then $K$ is a positive Gaussian and $\int K=2\pi$. For every $\epsilon>0$,
+\[
+ \sum_{\gamma'}K(t-\gamma')\le (1+\epsilon)\log(2+|t|)+O_{V,\epsilon}(1).
+ \tag{6}
+\]
+To prove this, use Riemann--von Mangoldt and Littlewood's $S(T)=o(\log T)$ on RH [4,5]. Subtract the even density
+$\log(\max(2,|t|)/(2\pi))\dd t/(2\pi)$ from the zero counting measure on the real axis. The primitive of the difference, taken from zero, is $o(\log(2+|t|))$ as $|t|\to\infty$. The cutoff at $2$ changes that primitive by only a bounded amount. Integration against $K'$ gives $o(\log(2+|t|))$ at infinity, and the density convolved with $K$ is $\log(2+|t|)+O_V(1)$.
+
+\hd{Schur bound.} Expanding the finite square and using $2|uv|\le |u|^2+|v|^2$ bounds its integral against $W(w)\dd w$ by
+$\sum_\gamma |B_h(\gamma)|^2\sum_{\gamma'} K(\gamma-\gamma')$.
+Indeed, with $b_\gamma=B_h(\gamma)x^{i\gamma}$, the finite integral over the full real line equals
+\[
+ \sum_{|\gamma|, |\gamma'|\le T} b_\gamma\overline{b_{\gamma'}}K(\gamma-\gamma').
+\]
+Take absolute values, apply the elementary inequality above and extend the nonnegative kernel sum. The phases $x^{i\gamma}$ disappear in this bound. Fatou's lemma on the fixed $w$-interval justifies the limit with this majorant. Divide by $xb^2\min_{y\in I}W(\log(y/x))$ to bound the normalized mean square of the zero term.
+\newpage
+\sect{03}{Evaluation of the diagonal sum}
+Put $L_h=\log(1/h)$ and $\ell(t)=\log(2+|t|)$. We claim that
+\[
+ \sum_\gamma |B_h(\gamma)|^2\ell(\gamma)
+   = h L_h^2\left(\sum_j |u_j|^2+o(1)\right),
+ \qquad \sum_\gamma|B_h(\gamma)|^2=O_u(hL_h). \tag{7}
+\]
+One integration by parts on each component gives
+$|B_h(t)|+h^{-1}|B'_h(t)|\ll_u\min(h,1/|t|)$.
+Integrating $|B_h|^2\ell$ against the zero measure in Section 3, the error from its primitive is
+\[
+ \ll_u\int_{\R}\min(h^2,t^{-2})
+   \left(h\,\ell(t)^2+\frac{\ell(t)}{2+|t|}\right)\dd t
+ \ll_u h^2(1+L_h^2).
+\]
+This follows by splitting at $|t|=1/h$. Boundary terms vanish. The difference between the density logarithm and $\ell$ is bounded, giving a further $O_u(hL_h)$. Thus the main term is $(2\pi)^{-1}\int |B_h(t)|^2\ell(t)^2\dd t$. At $t=v/h$,
+\[
+ h^{-1} B_h(v/h)\ \longrightarrow\ 
+ \int_{\R}\sum_j u_j\ind_{[j,j+1)}(w)\e^{ivw}\dd w.
+\]
+For $v\ne0$, $\ell(v/h)/L_h\to1$. After scaling, an integrable majorant is a constant times $\min(1,|v|^{-2})(1+\ell(v))^2$. Dominated convergence and Plancherel give the first estimate in (7). Omitting $\ell$ from the sum gives the second by the same bounds.
+
+Combining (6) and (7), first let $x\to\infty$ with fixed $V,\epsilon$. Use $hL_h^2/(xb^2)\to m/c$. Then let $\epsilon\downarrow0$ and $V\to\infty$. The minimum of $W$ on the fixed interval tends to one. This proves (2) with $\sigma=1$ for all fixed finite coefficient vectors. No estimate uniform in their length is required.
+
+\hd{Normalization check.} The diagonal estimate above is for $\sum B_h(\gamma)x^{i\gamma}\exp(i\gamma w)$ without the factor $1/(b\sqrt y)$ from the explicit formula. The square of this factor supplies $1/b^2$ and the change of variable $\dd y/y=\dd w$. The factor $1/x$ comes from $\E$. Keeping this normalization is important when the $y$ interval is restricted.
+
+\hd{Next step.} Taking absolute values of the zero phases costs information. In the next section we subtract a sum whose integrated square is negligible before taking absolute values. This gives a smaller diagonal majorant for the original integral.
+\newpage
+\sect{04}{Cancellation from the correlations of zeros}
+The purpose of this section is to replace the coefficient $1$ in (2) by $5/6$. This part can be omitted throughout by setting $\sigma=1$. Let $T=1/h$, $Y=\log T$ and $e(t)=\exp(2\pi it)$. In this section the indices $i,j,k$ enumerate zeros with multiplicity. Fix a bounded nondegenerate interval $J$ and take all ordinates with $\gamma_i/T\in J$. Write
+\[
+ u_{ij}=Y(\gamma_j-\gamma_i)/(2\pi),\quad
+ z_i=\exp(\mathrm i\gamma_i Y),\qquad n_J\sim |J|TY/(2\pi).
+\]
+We write $\mathrm i$ for the imaginary unit when $i$ is also an index. For a real $f\in C_c^\infty(0,1)$ with $f(1-s)=-f(s)$, define
+\[
+ A(u)=\int_0^1 f(s)e(su)\dd s,\qquad
+ a_i=\sum_{j\in J} A(u_{ij}).
+\]
+The shorthand $j\in J$ refers to the scaled ordinate. Substituting $1-s$ for $s$ gives the exact identity
+\[
+ z_i A(u_{ij})=-z_j A(u_{ji}).\tag{8}
+\]
+\hd{Two moments.} With sums over this same interval,
+\[
+ \frac1{n_J}\sum_i a_i\to c_f=\int_0^1 s f(s)\dd s,\qquad
+ \frac1{n_J}\sum_i|a_i|^2\to d_f=\int_0^1 s f(s)^2\dd s. \tag{9}
+\]
+We detail the input. For $n=2,3$, use [8, Theorem 3.1, (3.8)--(3.9), and the indicator extension in the proof of Theorem 3.2, pp.~36--37 of the linked manuscript]. Its degree parameter is one. It sums over \emph{all} tuples, including equal indices. A translation-invariant test function represented by
+\[
+ \int_{\R^n}\Phi(\xi)\,\delta(\textstyle\sum\xi_j)\,
+ e(-v\cdot\xi)\dd\xi,\quad v_j=Y\gamma_j/(2\pi),
+\]
+with smooth compact frequency support $\sum|\xi_j|<2$, has limiting sum divided by $n_J$ equal to
+$\Phi(0)+\sum_{p<q}\int_{\R}|t|\Phi(t(e_p-e_q))\dd t$.
+Here $e_p$ is the $p$th coordinate vector. Reversing all signs has no effect. A smooth density on the hyperplane compactly inside the support region extends using a smooth cutoff equal to one on its support.
+
+For $A(u_{ij})$ the frequency vector is $(s,-s)$. For $A(u_{ij})\overline{A(u_{ik})}$ it is $(s-t,-s,t)$ with density $f(s)f(t)$. The absolute sum is $2\max(s,t)<2$. The origin contributes zero. Only the pair $j,k$ contributes in the triple formula, setting $s=t$. This proves (9), including its normalization.
+\newpage
+\sect{04}{Removing a term of negligible norm}
+Let $P_i=\sum_{j\in J}(1+|u_{ij}|)^3|A(u_{ij})|$. Then
+\[
+ \sum_{i\in J} P_i^2=O_{J,f}(TY). \tag{10}
+\]
+Indeed choose a nonnegative Schwartz function $g\ge1$ on $[-1,1]$ with Fourier support in $(-1/10,1/10)$ by dilating and scaling the squared modulus of a band-limited Schwartz function nonzero at zero. Set $h_n=\sup_{|v-n|\le1}(1+|v|)^3|A(v)|$ for $n\in\bb Z$. The function $\sum_n h_n g(u-n)$ is Schwartz, has the same support bound in frequency and majorizes the summand. The product of two such majorants is admissible in the triple formula just used, proving (10).
+
+\hd{The weighted sum.} With the Gaussian $W$ and transform $K$ from Section 3, put
+\[
+ b_i=T B_h(\gamma_i)\exp(\mathrm i\gamma_i\log(x/T)),\quad
+ Z(w)=\sum_{i\in J} z_i b_i a_i\exp(\mathrm i\gamma_i w).
+\]
+Then $|b_i|\ll_u 1$ and $|b_i-b_j|\ll_u (1+\log Y)|\gamma_i-\gamma_j|$ by the derivative estimate used to prove (7) and $x/T\sim cL^2/m$. We claim
+\[
+ \|Z\|_{L^2(W\dd w)}^2=o(TY^2).\tag{11}
+\]
+Expand the square, insert $a_i$ and average with the expression obtained by interchanging $i,j$ in that factor. By (8) the result is
+\[
+ \tfrac12\sum_{i,j,k\in J} z_i A(u_{ij})\overline{z_k b_k a_k}
+ \big[b_i K(\gamma_i-\gamma_k)-b_j K(\gamma_j-\gamma_k)\big].
+\]
+As $K,K'$ decay rapidly, the bracket in absolute value is bounded by
+\[
+ C\frac{1+\log Y}{Y}\,(1+|u_{ij}|)^3(1+|\gamma_i-\gamma_k|)^{-2}.
+\]
+Indeed along the segment between the two arguments of $K$, the weight $(1+|\cdot|)^{-2}$ grows by at most a factor $(1+|\gamma_i-\gamma_j|)^2$, and $|\gamma_i-\gamma_j|=2\pi|u_{ij}|/Y$. The matrix $(1+|\gamma_i-\gamma_k|)^{-2}$ has row sums $O_J(Y)$ by unit-interval zero counts. Since $|a_k|\le P_k$, use $2P_i P_k\le P_i^2+P_k^2$ and (10). The bound is $O(TY(1+\log Y))$, proving (11). All constants here may depend on the fixed test function and Gaussian.
+\newpage
+\sect{04}{The factor five sixths}
+By (11), on this band the sum $\sum B_h(\gamma_i)x^{i\gamma_i}\exp(\mathrm i\gamma_i w)$ changes by $o(Y/\sqrt T)$ in the weighted norm if each coefficient is multiplied by $1-(c_f/d_f)a_i$, for fixed nonzero $f$. By (9),
+\[
+ \frac{1}{n_J}\sum_{i\in J}\left|1-\frac{c_f}{d_f}a_i\right|^2
+ \longrightarrow 1-\frac{c_f^2}{d_f}.
+\]
+For clarity, fix $R_0>0$ and partition $[-R_0,R_0]$ into finitely many fixed intervals $J$. Define the correction separately in each, leaving all outside coefficients unchanged. Endpoints may be made half-open. A boundary ordinate has multiplicity $O(Y)$ and removing or inserting such an endpoint changes the correlation sums by $o(TY)$ by rapid decay and unit-interval zero counts. The total norm change is still $o(Y/\sqrt T)$.
+
+Apply the Schur bound (6) once to the entire modified sum. On $[-R_0,R_0]$, $T B_h(Tv)$ tends uniformly to
+$B_*(v)=\sum_j u_j\int_j^{j+1}\exp(ivt)\dd t$
+by the defining integral, and $\ell(Tv)\le Y+O_{R_0}(1)$. Thus after division by $Y^2/T$, the contribution from these bands to the diagonal majorant has limit superior at most
+\[
+ (1+\epsilon)\left(1-\frac{c_f^2}{d_f}\right)
+ \frac1{2\pi}\sum_J |J|\sup_{v\in J}|B_*(v)|^2 .
+\]
+The omitted tail of the majorant is $O_{u,V,\epsilon}(1/R_0)$ in the limit superior for $R_0\ge 2$. Indeed, sum $O_u(\ell(t)^2/t^2)$ per unit interval above $R_0 T$, including both signs. All corrections on the central bands are finite. For a zero cutoff above $R_0T$ the same bound is uniform in the cutoff, so Fatou's lemma applies to the modified sum on the original $w$ interval. The norm error just estimated is negligible there by the triangle inequality.
+
+Now refine the partition, then take $R_0\to\infty$. Plancherel gives $(2\pi)^{-1}\int |B_*|^2=\sum_j|u_j|^2$. Normalize by $xb^2\min_I W(\log(y/x))$ as in Section 3 and send $\epsilon\downarrow0$, $V\to\infty$. Finally take $f(s)=(2s-1)\chi(s)$ with smooth symmetric cutoffs $0\le\chi\le1$ supported inside $(0,1)$ tending pointwise to one. Both $c_f$ and $d_f$ tend to $1/6$ by integration. This proves (2) for
+\[
+ \boxed{\sigma=1-(1/6)^2/(1/6)=5/6.}
+\]
+The cutoffs are fixed before passing to the large-$x$ limit. The argument never requires a correlation theorem on the boundary of its support range.
+\newpage
+\sect{05}{A sieve estimate for the spectral mass}
+For a positive integer $d$, put $\Sg(d)=0$ for odd $d$. For even $d$ define
+\[
+ \Sg(d)=2\prod_{p>2}\left(1-\frac1{(p-1)^2}\right)
+             \prod_{\substack{p\mid d\\p>2}}\frac{p-1}{p-2}.
+\]
+Use the Fouvry--Grupp bound in the form stated in [1, (14) and its discussion] and [7, Lemma 2 and the subsequent paragraph]. Define $Z(X;d)$ by the sum below for every integer $d\ge1$. Uniformly for positive even $d\le (\log X)^3$,
+\[
+ Z(X;d)=\sum_{\substack{p,p+d\le X\\p,\,p+d\ {\rm prime}}}\log p\log(p+d)
+ \le (3.454+o(1))\Sg(d)X.\tag{12}
+\]
+This input bounds initial intervals. We avoid taking differences of upper bounds by smoothing the shorter, variable-length prime counts before integrating.
+
+\hd{Fixed lengths.} Take $T_0=L^{3/2}$ and $g(t)=(\vartheta(t+T_0)-\vartheta(t))/T_0$. Put $X=(1+b)(1-a)x+T_0$. Expanding the square gives
+\[
+ \int_0^{X-T_0}g(t)^2\dd t
+ \le O(XL/T_0)+\frac{2}{T_0^2}\sum_{1\le d<T_0}(T_0-d) Z(X;d)
+ \le (3.454+o(1))X.
+\]
+The diagonal uses the prime number theorem. Odd differences require the prime 2 and contribute $O(L^2)$. For the last inequality, expanding the odd-prime divisor product gives $\sum_{d\le Y}\Sg(d)\sim Y$. Indeed the mean multiplier over even integers is $\prod_{p>2}(1+1/(p(p-2)))$, by convergence of the positive divisor series after division by the divisor. This product cancels the fixed product in $\Sg$. Partial summation gives $2\sum_{d<Y}(Y-d)\Sg(d)\sim Y^2$.
+
+\hd{Variable lengths.} Each prime in $(y,(1+b)y]$ contributes its full logarithmic weight to $\int_{y-T_0}^{(1+b)y}g(t)\dd t$. Uniformly on $I$, $T_0/(by)=o(1)$. Thus by Cauchy--Schwarz
+\[
+ A_0(y)^2\le\frac{1+o(1)}{by}\int_{y-T_0}^{(1+b)y}g(t)^2\dd t .
+\]
+On exchanging integrals, the weight at $t\ge ax-T_0$ is at most $b^{-1}\log((1+b)(1+T_0/t))=1+o(1)$ before division by $x$. Consequently
+$\limsup\E A_0^2\le 3.454(1-a)<3.4541 M$
+at our fixed $a=10^{-5}$. This proves (3).
+\newpage
+\sect{06}{A quadratic inequality for many windows}
+Fix integers $q,K\ge1$, $s\ge2$ and set $m=qs+1$. Window $i$, $0\le i\le K$, consists of the cells $is,\ldots,(i+q)s$. Use the following $2(q+K)+1$ coordinates of a real vector $v$:
+\[
+ v_{2j}=A_{js}\quad(0\le j\le q+K),\qquad
+ v_{2j+1}=\frac1{s-1}\sum_{l=1}^{s-1} A_{js+l}\quad(0\le j<q+K).
+\]
+The windows containing coordinate $t$ are precisely $T_t=\{i:2i\le t\le 2(i+q)\}$ among the window indices. For a subset $S$ of windows set $I_S=\{t:T_t\subseteq S\}$. These are the only coordinates that could be nonzero if all windows outside $S$ were empty.
+
+Let $G$ be real symmetric, $d$ a vector of the same dimension, $w_i>0$ and $W_0=\sum_i w_i$. Suppose that for every $S$ with $I_S\ne\varnothing$,
+\[
+ \begin{pmatrix}G_{I_S I_S}&-d_{I_S}\\-d_{I_S}^{\top}&\sum_{i\in S}w_i\end{pmatrix}
+ \quad\text{is positive definite}. \tag{13}
+\]
+Choose $\ell_t\ge d_t+\sqrt{G_{tt}W_0}\ge0$, where nonnegativity follows by taking the full set in (13). Define $f_i=\sum_{t:\,i\in T_t}\ell_t v_t$. For every nonnegative $v$ we have the pointwise bound
+\[
+ \boxed{v^\top Gv-2d^\top v\ \ge -\sum_i\min(w_i,f_i).} \tag{14}
+\]
+\hd{Proof.} For a fixed $S$ write $I'=I_S$. Let $u$ be supported on $I'$ with $G_{I'I'}u_{I'}=d_{I'}$, taking $u=0$ for empty $I'$. By (13), $u^\top Gu=d^\top u\le\sum_{i\in S}w_i$. At $u$ the gradient of the left side of (14) vanishes on $I'$. To bound its other entries, use the inner product given by the full matrix in (13). The squared lengths of $(e_t,0)$ and $(2u,1)$ are $G_{tt}$ and $W_0$ respectively, since $u^\top Gu=d^\top u$. Hence
+\[
+ 2(d_t-(Gu)_t)\le d_t+\sqrt{G_{tt}W_0}\le \ell_t .
+\]
+The supporting affine function at $u$ bounds the left side of (14) below by
+$-\sum_{i\in S}w_i-\sum_{t\notin I'}\ell_t v_t$.
+Each coordinate omitted from $I'$ lies in at least one window outside $S$. Thus the last sum can be increased to $\sum_{i\notin S} f_i$. Maximizing this lower bound over $S$ proves (14). \hfill\qedsymbol
+
+The minimum in (14) lets us use the size of a prime count even when it is very small. There is no threshold parameter to send to zero.
+\newpage
+\sect{06}{Reflection and a quantitative lower bound}
+Write $f_i(y)=\sum_{l=0}^{m-1} \eta_{il} A_{is+l}(y)$ using the coordinate averages above. Set
+\[
+ C=\sum_{i=0}^{K}\frac{\|\eta_i\|_1\|\eta_i\|_\infty}{w_i},\qquad
+ P_x=\frac1x\sum_{x<n\le x+H} r_a(n;x).
+\]
+Translation by $y\mapsto\e^{ish}y$ changes the normalized integral of a bounded truncated function by $o(1)$, so in $\E\min(w_i,f_i)$ we may remove the index shift $is$. Call the resulting unshifted form $F_i=\sum_l\eta_{il} A_l$. Reflection $y\mapsto x-y$ preserves $I$. For $u,v\ge0$ and $w>0$, $\min(w,u)+\min(w,v)\le w+uv/w$, by multiplying the two nonnegative remainders. Therefore
+\[
+ \E\min(w_i,f_i)\le\tfrac12 M w_i+
+ (2w_i)^{-1}\E[F_i(y)F_i(x-y)]+o(1).\tag{15}
+\]
+The two windows cover $(y,(1+H/x)y]$ and $(x-y,(1+H/x)(x-y)]$. All pairs counted have primes $p,p'>ax$ and sum in $(x,x+H]$. Fix such an ordered pair. If $p\le p'$, then in cell $l$ the allowed $y$ for $p$ have length $bp\exp(-(l+1)h)\le bp$. At each such $y$ at most one cell contains $p'$ on the other side. The two denominators are at least $bp/(1+b)$ and $bp'/(1+b)$. Since $p'>x/2$, the contribution of this pair to the normalized integral of the product is at most
+\[
+ \frac{(1+b)^2\log^2(2x)}{xbp'}\|\eta_i\|_1\|\eta_i\|_\infty
+ \le\frac{2m+o(1)}{cx}\|\eta_i\|_1\|\eta_i\|_\infty.
+\]
+For $p>p'$ use the reflected variable. No unordered-pair factor is inserted.
+
+\hd{Combining the bounds.} Let $\rho_*=\liminf P_x$. If it is finite take a realizing subsequence and the further subsequence in Section 2. Define $V_t(\theta)$ by substituting $\exp(2\pi i j\theta)$ for $A_j$ in $v_t$, and put
+\[
+ R=V^*GV,\quad D=2\sum_t d_t-W_0/2-\sum_{t,u}G_{tu},\qquad
+ J=m\int_{\T}(R-\lambda)_+\dd\theta .
+\]
+Each coordinate has limiting mean $M$. Centering $v$ at the vector of ones subtracts $M\sum G_{tu}$ from the limiting quadratic integral. By (14)--(15) this gives $\int R\dd\mu\ge MD-m C\rho_*/c$. Applying (5), for $C>0$ we obtain
+\[
+ \boxed{\displaystyle\rho_*\ge\frac{cM(D-(B-1)\lambda)-\sigma J}{m C}.}\tag{16}
+\]
+The inequality also holds trivially for an infinite limit inferior.
+\newpage
+\sect{07}{Rational parameters and strict inequalities}
+The accompanying \texttt{weights.json} is the finite witness. It specifies $q=4$, $K=14$, $s=85$ (key \texttt{L}), so $m=341$, with 15 windows and 37 coordinates. The arrays \texttt{G}, \texttt{d}, \texttt{w} and the entry \texttt{lambda\_scaled} are integers divided by $Q=10^{11}$. The value $\ell_t$ uses the square root in Section 6 rounded upwards to the next multiple of $1/Q$, leaving an exact multiple unchanged. The weights were found by numerical optimization. Their verification does not depend on convergence or optimality of that search.
+
+\hd{Matrix test.} The program enumerates all $2^{15}=32\,768$ subsets of windows. If $I_S\ne\varnothing$, the subset $S'=\bigcup_{t\in I_S}T_t$ has $I_{S'}=I_S$ and no larger cost. It suffices to check (13) for these minimal subsets, since moving back to $S$ adds a nonnegative value to one diagonal entry. The verifier checks all 1,045 nonempty minimal blocks. After multiplication by $Q$, fraction-free Gaussian elimination with exact division tests strict positivity of every leading principal minor. This is Sylvester's criterion.
+
+\hd{Integral parameters.} For $0\le j\le1530$ let $t(j)=2\lfloor j/s\rfloor+\ind_{s\nmid j}$ and $b_j=1$ if $s\mid j$, $1/(s-1)$ otherwise. In the expansion $R(\theta)=\sum_k r_k\cos(2\pi k\theta)$, symmetry gives
+\[
+ r_k=(2-\ind_{k=0})\sum_{j=0}^{1530-k} b_j b_{j+k} G_{t(j),t(j+k)}.
+\]
+In particular $\sum_k r_k=\sum_{t,u}G_{tu}$. The exact and outward-rounded quantities are
+\[
+ D=\frac{4885999}{19531250},\quad \lambda=0.03731875437,\quad
+ C\le 8.360765179898,\quad J\le 0.106360734800.
+\]
+The next page justifies the integral bound. In the table $\Delta=cM(D-(B-1)\lambda)-\sigma J$, using the full rational upper bound for $J$ from \texttt{checked.txt}. Only the final lower bound in the third column is rounded down. Each row has $\Delta>m C\rho$ and so $P_x\ge\rho$ for all sufficiently large $x$, by (16). Section 8 proves the corresponding distinct-sum assertion with the last two columns in place of the constants in (1).
+\begin{center}
+\begin{tabular}{@{}crrrrr@{}}
+\toprule
+$\sigma$ & $c$ & lower bound for $\Delta$ & $\rho$ & $\eta$ & $\nu$\\
+\midrule
+$5/6$ & $0.559$ & $0.000010050697$ & $2\cdot10^{-9}$ & $10^{-9}$ & $10^{-12}$\\
+$5/6$ & $0.560$ & $0.000168626719$ & $5\cdot10^{-8}$ & $4\cdot10^{-8}$ & $4\cdot10^{-11}$\\
+$1$   & $0.671$ & $0.000043776040$ & $10^{-8}$ & $7\cdot10^{-9}$ & $6\cdot10^{-12}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The last row requires only Sections 2--3 and 5--8, independently of the zero-correlation argument. The middle row trades a small increase in interval length for larger certified counts.
+\newpage
+\sect{07}{Bounding the integral by integers}
+Let $N=262144$, $S_0=10^{22}$ and
+\[
+ E=\frac{(44/7)^2}{8N^2}\sum_{k=0}^{1530} k^2|r_k|,\qquad
+ F=R-\lambda+E .
+\]
+Linear interpolation of $R$ on this grid has error at most $E$ by the bound on its second derivative. The positive part of an affine interpolation is bounded above by the interpolation of the endpoint positive parts by convexity. Hence
+\[
+ J\le \frac mN\sum_{j=0}^{N-1} F(j/N)_+. \tag{17}
+\]
+This avoids differentiating the positive part at corners. Here $E\le0.000001199402$.
+
+\hd{Fixed-point rotations.} Enclose $\pi$ by Machin's identity $\pi=16\arctan(1/5)-4\arctan(1/239)$ and adjacent 20- and 21-term alternating sums. For $2\pi/N$, the degree 6 cosine and degree 7 sine polynomials give lower estimates, with errors bounded by the next terms. Use the upper angle for cosine, the lower for sine, and floor in units of $1/S_0$. The verifier checks that both coordinate errors are below $2/S_0$. Thus the one-step complex error is below $3/S_0$. Rotate successively from one and floor both coordinates to that grid each time. While the current modulus is at most two, each rotation increases the error by at most $(6+\sqrt2)/S_0$. Since $8N/S_0<1$, induction gives a cosine table $c_j$ with error below $8N/S_0$ at each node. Use indices modulo $N$.
+
+\hd{Sparse evaluation.} Put $U=(2-2\cos(2\pi\theta))F$. If $a_k$ are the symmetric exponential coefficients of $F$ extended by zero, its product $U$ has cosine coefficients
+$u_k=(2-\ind_{k=0})(2a_k-a_{k-1}-a_{k+1})$ for $k\ge0$. Only 55 nonconstant terms survive. At $1\le j\le N/2$ use
+\[
+ F(j/N)_+\le
+ \frac{\left(\sum_k u_k c_{jk}+(8N/S_0)\sum_k|u_k|\right)_+}
+      {2-2c_j-16N/S_0}.
+\]
+The denominator is checked positive. Round each quotient upwards to a multiple of $10^{-24}$. Use the exact value at zero and evenness to include the other nodes of (17). The rational result gives the stated upper bound on $J$.
+
+\hd{Controls.} Run \texttt{python3 -B verify.py --controls}. Changing a linear coefficient or making a diagonal negative causes rejection. The same upper bound does not certify $c=0.5589$ with $\sigma=5/6$. This gives no lower limit on other methods. A separate floating-point script tests every nonempty block and integrates the feature filters directly as a diagnostic.
+\newpage
+\sect{08}{From ordered pairs to distinct sums}
+For the even integers under consideration put $P(n)=\prod_{p\mid n,\ p>2}(1+1/(p-2))$. The classical Bombieri--Davenport estimate, as recorded in [6, p.~215, following (1.2)], gives the following convenient upper bound for large $x$:
+\[
+ r_a(n;x)\le 10P(n)x/L^2.
+\]
+Indeed the estimate for all ordered pairs has coefficient $8+o(1)$ times $P(n)$ times a product below one, and $n/x\to1$ uniformly here.
+
+\hd{Controlling large factors.} We prove, uniformly for our fixed coefficients,
+\[
+ \sum_{x<n\le x+H} P(n)^8\le 10^4 H. \tag{18}
+\]
+Apply the same product definition to odd integers. Prime factors $p>L$ contribute $1+o(1)$ uniformly, since there are at most $\log(2x)/\log L$ of them and the logarithm of their combined factor in the eighth power is $O(1/\log L)$. For $2<p\le L$ put $g(p)=(1+1/(p-2))^8-1$. Expand over odd squarefree divisors supported on these primes. Counting multiples with error at most one gives an upper bound of
+\[
+ (1+o(1))\left[H\prod_{2<p\le L}(1+g(p)/p)+
+                         \prod_{2<p\le L}(1+g(p))\right].
+\]
+The second product is $O((\log L)^8)=o(H)$ by Mertens' theorem. For the first, the factors for $3,5,7$ have product below $355$. For $p\ge11$, the mean value theorem gives
+$g(p)\le 8(10/9)^7(11/9)/p<21/p$.
+Thus the first product is at most $355\exp(21\sum_{n\ge11}n^{-2})\le355\exp(2.1)<10^4$. This proves (18).
+
+\hd{Counting the sums.} All pairs counted by $r_a$ give even sums once $ax>2$. For any row of Section 7, discard the integers with fewer than $\eta x/L^2$ representations. At most $(H+1)\eta x/L^2$ pairs are lost. Since $2c\eta<\rho$, at least $\rho x/2$ remain for all sufficiently large $x$. If $k$ sums remain, Hölder's inequality and (18) give
+\[
+ \rho x/2\le (10x/L^2) k^{7/8}(10^4 c L^2)^{1/8},
+ \qquad k\ge\left(\frac{(\rho/20)^8}{10^4 c}\right)^{1/7}L^2.
+\]
+The verifier checks $10^4 c\nu^7<(\rho/20)^8$ by rational arithmetic. This proves (1).\hfill\qedsymbol
+
+The proof depends on $H$ growing with $x$. In particular the smoothing in Section 5 requires a scale longer than $\log x$ and shorter than a cell. These estimates give no decision procedure for a specified even integer.
+\newpage
+\sect{09}{References and verification scope}
+\begingroup\small\raggedright
+[1] D. A. Goldston, \emph{Linnik's theorem on Goldbach numbers in short intervals}, Glasgow Math. J. 32 (1990), 285--297. \href{https://doi.org/10.1017/S001708950000937X}{DOI 10.1017/S001708950000937X}.
+
+[2] A. Vynohradov, \emph{Goldbach numbers in intervals of length $\log^2 x$ under the Riemann hypothesis}, \href{https://hexagonmath.org/2611.00885v2}{Hexagon 2611.00885v2} (2026). Comparison only.
+
+[3] S. Hubbard, \emph{Goldbach numbers in intervals of length $2.19\log^2 x$ under the Riemann hypothesis}, \href{https://hexagonmath.org/2612.06118v1}{Hexagon 2612.06118v1} (2026). See its discussion of shorter lengths on pp.~1--2.
+
+[4] E. C. Titchmarsh, \emph{The Theory of the Riemann Zeta-Function}, 2nd ed., revised by D. R. Heath-Brown, 1986, Chapters IX and XIV. For the symmetric explicit formula see also A. Strömbergsson, \href{https://www2.math.uu.se/~ast10761/analtalt08/www_notes.pdf}{analytic number theory notes}, Theorem 13.1.
+
+[5] E. Carneiro and A. Chirre, \emph{Bounding $S_n(t)$ on the Riemann hypothesis}, \href{https://arxiv.org/abs/1702.04099}{arXiv:1702.04099}, introduction and references on Littlewood's bound.
+
+[6] J. Wu, \emph{Chen's double sieve, Goldbach's conjecture and the twin prime problem}, Acta Arith. 114 (2004), 215--273. \href{https://www.impan.pl/shop/en/publication/transaction/download/product/82961}{See p.~215 for the ordered count and the Bombieri--Davenport bound}.
+
+[7] D. Bazzanella, A. Languasco and A. Zaccagnini, \emph{Prime numbers in logarithmic intervals}, \href{https://arxiv.org/abs/0809.2967}{arXiv:0809.2967}, (1)--(2) and remarks after Lemma 2. The bound 3.454 is due to É. Fouvry and F. Grupp, \emph{On the switching principle in sieve theory}, J. Reine Angew. Math. 370 (1986), 101--126.
+
+[8] Z. Rudnick and P. Sarnak, \emph{Zeros of principal $L$-functions and random matrix theory}, Duke Math. J. 81 (1996), 269--322. \href{https://empslocal.ex.ac.uk/people/staff/mrwatkin/zeta/rudnick-sarnak.pdf}{Linked manuscript}, Section 3, Theorems 3.1 and 3.2. We use (3.8)--(3.9) with the extension to interval cutoffs, before the combinatorial sieving of distinct tuples.
+\endgroup
+
+\medskip
+\hd{Verification scope.} This is an AI-generated research draft with internal computational and analytic checks. It has not undergone external peer review. The numerical certificate verifies finite inequalities under the analytic inputs. It does not formalize those inputs or establish priority. No paper has been submitted to a journal.
+
+\hd{Reading paths.} To inspect the new analytic step, compare (8)--(11) with [8]. To check the overlap argument independently, use $\sigma=1$ in (2), skip Section 4, and check the last row of Section 7. For a short noncomputational version, see Appendix A.
+
+\hd{Files.} The complete rational data are in \texttt{weights.json}. The primary verifier uses only the Python standard library. The optional \texttt{crosscheck.py} needs NumPy. Reproduction instructions, the expected transcript and file digests accompany the source.
+\newpage
+\sect{A}{A hand calculation below coefficient one}
+This shorter argument uses only (2) for one vector, (3) with $B=4$, and the reflection and counting arguments in Sections 6 and 8. It needs neither the spectral measure nor numerical integration. Take $m=8$ and write
+\[
+ U=\tfrac18(A_0+\cdots+A_7),\qquad
+ V=\tfrac18(A_1+\cdots+A_8).
+\]
+For the same reason as in (15), if the total number of ordered pairs were $o(x)$ on some sequence, then
+$\E[U(y)U(x-y)]=o(1)$.
+Writing $U^\ast(y)=U(x-y)$, reflection and the first moments give
+\[
+ 2\E U^2+o(1)=\E(U+U^\ast)^2
+    \ge \frac{(\E(U+U^\ast))^2}{M}=4M+o(1).
+\]
+Thus $\E (U-1)^2\ge M+o(1)$. The same lower bound holds for $V$ by the multiplicative translation $y\mapsto\e^hy$. The parallelogram identity now gives
+\[
+ 4M+o(1)\le \E(U+V-2)^2+\E(U-V)^2.
+\]
+The first expression averages adjacent counts with the two edge coefficients $1/8$ and seven interior coefficients $2/8$. Applying (2) yields
+\[
+ \limsup \E(U+V-2)^2\le \frac{8\sigma}{c}\,\frac{2+7\cdot4}{64}=\frac{15\sigma}{4c}.
+\]
+For the second, the seven shared cells cancel. Nonnegativity and (3) imply
+\[
+ \limsup \E(U-V)^2=\tfrac1{64}\limsup \E(A_0-A_8)^2
+ \le \frac{2\cdot4M}{64}=\frac M8.
+\]
+Consequently $4M\le 15\sigma/(4c)+M/8$, or
+\[
+ \boxed{\qquad c(1-2a)\le 30\sigma/31 .\qquad}
+\]
+For $a=10^{-5}$ this is impossible with either choice below.
+\[
+ \begin{array}{c|c|c}
+  \text{Input}&\text{Threshold on }c(1-2a)&\text{Sufficient }c\\ \hline
+  \sigma=1 &30/31&0.968\\
+  \sigma=5/6&25/31&0.807
+ \end{array}
+\]
+The nonnegative pair ratio therefore has positive limit inferior for each choice. Section 8 converts this into a positive proportion with some positive representation constant, without using the matrix certificate.
+
+\hd{Source of the saving.} The RH estimate alone bounds the difference by $\sigma/(4c)$. Once the shared cells cancel, the sieve bounds it by $M/8$. The second row uses the zero-correlation estimate in addition to this cancellation.
+\end{document}

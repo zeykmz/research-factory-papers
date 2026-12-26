@@ -1,0 +1,18 @@
+PASS: 32768 masks checked, including 1045 positive definite minimal blocks
+Nonconstant terms in second difference: 55
+m = 341   N = 262144   degree = 1530   dimension = 37
+D = 4885999/19531250   lambda = 3731875437/100000000000
+Chord error <= 0.000001199402    numerator evaluation error <= 0.000000000001
+J exact upper bound: 561569240053189699846354670517828835397/5279854836580352000000000000000000000000
+J <= 0.106360734800
+C <= 8.360765179898
+sigma = 5/6  c = 559/1000  sufficient threshold <= 0.558936619063
+PASS: positive gap >= 0.000010050697  and pair ratio >= 0.000000003525
+PASS: rho = 1/500000000  eta = 1/1000000000  nu = 1/1000000000000
+sigma = 5/6  c = 14/25  sufficient threshold <= 0.558936619063
+PASS: positive gap >= 0.000168626719  and pair ratio >= 0.000000059146
+PASS: rho = 1/20000000  eta = 1/25000000  nu = 1/25000000000
+sigma = 1  c = 671/1000  sufficient threshold <= 0.670723942875
+PASS: positive gap >= 0.000043776040  and pair ratio >= 0.000000015354
+PASS: rho = 1/100000000  eta = 7/1000000000  nu = 3/500000000000
+PASS: two corrupt matrices rejected, stricter comparison not certified, original restored
