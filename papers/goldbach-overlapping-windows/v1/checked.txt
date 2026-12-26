@@ -1,0 +1,13 @@
+m = 301   N = 131072   degree = 400
+D = 404668971/237250000   lambda = 91/500
+Truncated displays (12 places). Exact comparisons follow.
+chord error 0.000015091918    rotation error < 10^-12: True
+upper certificate J = 0.922958148495
+J exact upper bound: 67745423446206856916671739938698203133621003107/73400320000000000000000000000000000000000000000
+threshold upper bound (a = 0.00001) = 0.737988801426
+PASS: J < 0.922959 < 0.738 * 0.99998 * (D - 2.5 lambda)
+PASS: B = 4 with c = 0.796 and a = 0.00001
+PASS: B = 7/2 with c = 0.74 and a = 0.001
+PASS: same upper certificate rejects c = 0.73 and B = 4 at c = 0.738
+PASS: wrong atom sign fails normalization
+PASS: restored weights give the original rational polynomial

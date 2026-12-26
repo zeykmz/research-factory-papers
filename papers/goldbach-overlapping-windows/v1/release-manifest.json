@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "slug": "goldbach-overlapping-windows",
+  "version": "v1",
+  "title": "Two overlapping windows for Goldbach numbers under RH",
+  "draft": "a68fa75be9b125863c57db13f13eda23b57f48d7f384a075b0b42e6b7b747d39",
+  "pdf_sha256": "11f283ad7bdd202c1620490da5cf91ef6837104fe202065bc2d8d61f907b6457",
+  "rights_notice": "Original mathematical research draft and computational materials. No additional open license is granted. Cited third-party works remain with their rights holders.",
+  "files": [
+    {
+      "path": "Goldbach.tex",
+      "sha256": "a68fa75be9b125863c57db13f13eda23b57f48d7f384a075b0b42e6b7b747d39",
+      "rights": "Original material for this research draft.",
+      "category": "supplement"
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "6e13f31ca977bb9fd8ce7c9305a27244cca3c309f7068704c221f4d72d3f4bd7",
+      "rights": "Original material for this research draft.",
+      "category": "supplement"
+    },
+    {
+      "path": "checked.txt",
+      "sha256": "e78e7b053ad0179ebc64ab8fe6e760817a38e7f1bfeb04a35b25703c378a7fab",
+      "rights": "Reproduction materials and calculated bounds for the conditional research draft.",
+      "category": "reproduction"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "d5a1dd784c9eb4b7fb8b10aa6defd12e69ec10d7171a77864637cfff454c0895",
+      "rights": "Reproduction materials and calculated bounds for the conditional research draft.",
+      "category": "reproduction"
+    }
+  ],
+  "replay": [
+    {
+      "script": "verify.py",
+      "args": [
+        "--controls"
+      ],
+      "expect": [
+        "PASS: J < 0.922959 < 0.738 * 0.99998 * (D - 2.5 lambda)",
+        "PASS: B = 4 with c = 0.796 and a = 0.00001",
+        "PASS: B = 7/2 with c = 0.74 and a = 0.001",
+        "PASS: same upper certificate rejects c = 0.73 and B = 4 at c = 0.738",
+        "PASS: wrong atom sign fails normalization",
+        "PASS: restored weights give the original rational polynomial"
+      ]
+    }
+  ],
+  "reproduction_sha256": "3ecd3515e52e7704f1a62bc7f872a9e1fca1a2e3a0d5a08f7cd4b1b8fb92839e",
+  "journal_submission": "NOT_SUBMITTED"
+}
