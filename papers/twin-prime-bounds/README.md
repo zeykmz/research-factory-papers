@@ -1,0 +1,51 @@
+# Verification of the twin-prime bounds
+
+[Research preprint and code](v1/) · [Pinned PDF](https://github.com/zeykmz/research-factory-papers/blob/3e328a87773d2c1d38c4d10e55e6150c102d07ae/papers/twin-prime-bounds/v1/paper.pdf) · [Verification package](https://github.com/zeykmz/research-factory-papers/blob/3e328a87773d2c1d38c4d10e55e6150c102d07ae/papers/twin-prime-bounds/v1/reproduction.zip)
+
+**27 December 2026.** This note records local checks of the [v1 source tree](https://github.com/zeykmz/research-factory-papers/tree/3e328a87773d2c1d38c4d10e55e6150c102d07ae/papers/twin-prime-bounds/v1). Independent implementations here are programs written and run within the same research project. This is a computational record, with no external referee or formal proof implied.
+
+## Independent integer replay
+
+From the v1 directory run `python3 -B sieve/check_direct.py 1000`. This calculation reads no switched-price table. The Python code generates the cells, computes the section-volume numerators by binomial inclusion-exclusion and forms all proper subproducts via combinations. Its final comparisons use columns 1–4 of [the C++ output](v1/sieve/box1000.txt). The four fields after the status message are the factor count, grid size, number of positive-deficit cells and the lower numerator at scale $10^{18}$.
+
+~~~text
+independent sums agree 4 1000 1213397 1748192507158125
+independent sums agree 5 1000 6512971 207250261458526
+~~~
+
+All 7,726,368 active cells are represented in these sums. The two cell counts and both lower numerators agree exactly. The coarser [grid 400](v1/sieve/check400.log) also agreed. These checks compare the totals at each factor count. They do not compare every cell individually.
+
+A separate recompile of [certify.cpp](v1/count/certify.cpp) and [refine.cpp](v1/count/refine.cpp) reproduced the stored baseline, correction, fourth and fifth bounds. To repeat those runs with GCC and OpenMP, start in v1/count.
+
+~~~sh
+g++ -O3 -fopenmp -std=c++17 certify.cpp -o certify
+g++ -O3 -fopenmp -std=c++17 refine.cpp -o refine
+./certify 0 400000 | diff - baseline400000.log
+./certify 8000 120000 | diff - replay8000.log
+cat gain4b.out gain5b.out > expected-gains.txt
+./refine 3200 1600 | diff - expected-gains.txt
+~~~
+
+The direct integer bound after both Buchstab terms is 3.176293537425312966. Subtracting the two independently evaluated savings gives **3.174338094656696315**. The smaller value 3.173112103139756006 requires the additional external inequalities identified in [Section IV](v1/sieve/TRANSFER.md). Neither number is a lower bound on the frequency of twin primes.
+
+## Other checks
+
+Running `python3 -B maynard/search.py` from v1 with python-flint 0.9.0 regenerated the supplied vector.
+
+~~~text
+trial 571 [-0.2608535449273160295837443 +/- 1.01e-26]
+PASS rebuilt all integer coefficients
+~~~
+
+This discovery run does not include a rigorous quadrature error. The relevant scalar enclosures are in [the trapezoidal verification](v1/maynard/primary.log) and [the adaptive verification](v1/maynard/direct_integral.log). They use the same arithmetic library.
+
+The scan for twin pairs of the form $30m\pm1$ returned the same four fields for each of ten blocks in [C++](v1/brun/scan/counts.txt) and [C](v1/brun/scan/recount.txt). The sum is 37,037,150 pairs. Earlier counts required by the finite-prefix argument are explicitly external inputs.
+
+## Release integrity
+
+The Git objects of the 86 v1 files were checked against the local release after publication. The verification package was extracted into a fresh directory and its default replay passed. Source hashes and the external license are in [the manifest](v1/release-manifest.json).
+
+| GitHub artifact | SHA-256 |
+|---|---|
+| paper.pdf | `b4d058fa83d6a14d8f31f74a4dfa0a56509755af5a5b460213c181606ac20b6d` |
+| reproduction.zip | `b44ba08748ae6769bfd4ce5a2a5cae89d6b0acd2c532615861a803f174f5e5e6` |
