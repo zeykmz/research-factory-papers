@@ -1,0 +1,6 @@
+V1 saved inputs 2.075814702579 -> 2.075798097500
+V2 saved inputs 2.075814702560 -> 2.075798097476
+secant majorant for P0    0.229178214702247562040923242771
+Gu complement             2.07579173237506315157785324277
+Mingus complement         2.07576184364499585893919683698
+PASS: arithmetic conditional on the inputs in UPPER.md

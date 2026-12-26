@@ -1,0 +1,20 @@
+switched saving >= 0.001422658951192906
+alternative under [B] >= 0.002792264306489184
+grids 2400 and 1200
+fourth + fifth gains >= 0.018163042920241073
+upper before switched improvement <= 3.177792189706996904
+upper with elementary switched improvement <= 3.176369530755803998
+margin vs 3.176883 >= 0.000513469244196002
+alternative upper under [B] <= 3.174999925400507720
+grids 3200 and 1200
+fourth + fifth gains >= 0.018613713410661894
+upper before switched improvement <= 3.177341519216576083
+upper with elementary switched improvement <= 3.175918860265383177
+margin vs 3.176883 >= 0.000964139734616823
+alternative upper under [B] <= 3.174549254910086899
+grids 3200 and 1600
+fourth + fifth gains >= 0.019661695201925011
+upper before switched improvement <= 3.176293537425312966
+upper with elementary switched improvement <= 3.174870878474120060
+margin vs 3.176883 >= 0.002012121525879940
+alternative upper under [B] <= 3.173501273118823782

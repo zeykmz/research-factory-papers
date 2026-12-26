@@ -1,0 +1,2 @@
+Integrated pole majorant [0.2291782146347326028782 +/- 2.08e-23]
+PASS: independent enclosure

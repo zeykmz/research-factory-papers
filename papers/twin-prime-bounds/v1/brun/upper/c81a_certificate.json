@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "constant_id": "C_81a",
+  "description": "Upper bound on Brun's constant B_2 via hypoexponential survival sieve weight W_5(x) = (5*exp(-x) - exp(-5*x))/4, exact reciprocal density F(v) = (1 + eps*E_v)/(v*(v + eta_0)^2), and direct z^(-1/2) weight-sum error theorem.",
+  "external_inputs": {
+    "zero_theorem": "OAI26e (Theorem 1.1 and Corollary 1.2 for zeta and primitive Dirichlet L-functions)",
+    "V": [43399, 1000],
+    "h": [35, 100],
+    "B_rem_upper": [184158884967281558953693, 100000000000000000000000],
+    "C_twin_upper": [1320324, 1000000],
+    "wheel_W": 105
+  },
+  "sieve_weight": {
+    "family": "hypoexponential_survival_2",
+    "lambda": [5, 1]
+  },
+  "parameters": {
+    "t": [201, 1000],
+    "a": [5668, 10000],
+    "B0": [233, 1000],
+    "x0_b": [313, 100],
+    "x1_b": [335, 100],
+    "x0_r": [227, 100],
+    "x1_r": [190, 100],
+    "P_split": 100,
+    "M_ramp": 64,
+    "t_grid_num": 103,
+    "t_grid_den": 100,
+    "t0": [1, 25],
+    "t_end": [6, 1],
+    "N_zeta": 100,
+    "P0_euler": 150
+  },
+  "target_upper_bound": [2075815, 1000000],
+  "positive_control_v2": {
+    "description": "Single-exponential W(x) = exp(-x) baseline matching Tir2026-81a-v2 parameters",
+    "t": [24, 100],
+    "a": [568, 1000],
+    "B0": [22, 100],
+    "x0_b": [31, 10],
+    "x1_b": [32, 10],
+    "x0_r": [23, 10],
+    "x1_r": [21, 10],
+    "target_upper_bound": [2076042, 1000000]
+  }
+}

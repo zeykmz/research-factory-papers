@@ -1,0 +1,31 @@
+Subtotal before 2Q <= 15.966906020131 final <= 3.176882036028
+Subtotal before 2Q <= 15.966906020127 final <= 3.176882036027
+Combined known-factor tables match
+Fourth pieces 141
+rank 4 through 3 simplices 3352 >= 0.017816016104
+rank 4 through 4 simplices 26431 >= 0.028543119926
+rank 4 through 5 simplices 59787 >= 0.030974129467
+rank 4 through 6 simplices 98127 >= 0.031251017705
+rank 4 through 7 simplices 140095 >= 0.031272407291
+through 21/20 simplices 622 credit >= 0.000000749496
+through 31/20 simplices 15340 credit >= 0.000221833150
+through 41/20 simplices 46997 credit >= 0.000937741909
+through 47/20 simplices 86704 credit >= 0.001611545178
+through 49/20 simplices 127078 credit >= 0.002512811079
+through 51/20 simplices 167710 credit >= 0.003885399271
+through 53/20 simplices 208716 credit >= 0.005566189952
+through 11/4 simplices 249430 credit >= 0.007338580619
+through 57/20 simplices 290756 credit >= 0.008908073830
+through 59/20 simplices 332334 credit >= 0.009872949989
+through 299/100 simplices 348978 credit >= 0.009975512705
+Cuts 21000 26231 27420
+   G <= 15.430528360332
+   adjusted E <= 0.003450184851
+   C >= 0.032613540979
+   J >= 0.011307568449
+   M <= 0.192421369233
+   four-prime credit >= 0.002161393113
+   payment <= 0.620769693300
+   subtotal before 2Q <= 15.966906020124
+   final with Ibarra Q <= 3.183398176025
+Recomputed final bound <= 3.176882036027
