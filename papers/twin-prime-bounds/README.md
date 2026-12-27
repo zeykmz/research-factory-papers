@@ -1,5 +1,13 @@
 # Verification of the twin-prime bounds
 
+## Version 7 · 27 December 2026
+
+[Research preprint and code](v7/) · [PDF](v7/paper.pdf) · [Source and verification archive](v7/reproduction.zip) · [Final arithmetic](v7/main.md)
+
+The directed upper endpoint is **3.158590715610077181**, a decrease of 0.002863559711317024 from v6. The [new weight](v7/grid/integration.md) has 31 positive heights. A [new placement](v7/first/note.md) uses the first remaining prime in the sieve divisor. Two algorithms obtain exactly the same rational [mass of the deficit](v7/switch/mass.md). Separate ledgers verify the [component totals](v7/account.txt).
+
+See the [scope and reproduction steps](v7/README.md). The preprint is unrefereed. This upper estimate provides no positive lower bound on the count. Worldwide priority remains unconfirmed.
+
 ## Version 6 · 27 December 2026
 
 [Research preprint and code](v6/) · [PDF](v6/paper.pdf) · [Source and verification archive](v6/reproduction.zip) · [Final arithmetic](v6/main.md)

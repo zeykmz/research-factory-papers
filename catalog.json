@@ -73,9 +73,9 @@
     },
     {
       "slug": "twin-prime-bounds",
-      "version": "v6",
-      "title": "Delaying a factorization decision in the twin-prime sieve",
-      "path": "papers/twin-prime-bounds/v6",
+      "version": "v7",
+      "title": "Reweighting a sieve for the twin-prime count",
+      "path": "papers/twin-prime-bounds/v7",
       "status": "PUBLIC_PREPRINT",
       "submission_status": "RESEARCH_DRAFT",
       "journal_submission": "NOT_SUBMITTED",
