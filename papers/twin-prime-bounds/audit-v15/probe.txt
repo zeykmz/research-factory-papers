@@ -1,0 +1,7 @@
+Local inputs checked 6
+Product deficit before normalization 110931/100000
+Positive pair intervals below 0.250 29385
+Convolution indices checked through 4096
+Fourier axes checked 120
+Split sign inequalities tested 214928
+No finite counterexample found in these checks

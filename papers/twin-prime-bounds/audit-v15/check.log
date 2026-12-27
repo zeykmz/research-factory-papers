@@ -1,0 +1,15 @@
+Ordered profiles with positive volume
+4 34344
+5 177580
+6 100079
+7 9227
+8 44
+Rank, positive, deficit > 1, deficit divided by symmetry > 1, largest numerator
+4 29560 0 0 50000
+5 45796 69 1 150000
+6 0 0 0 0
+7 0 0 0 0
+8 0 0 0 0
+Distinct bins (13, 15, 16, 17, 18) deficit 110931/100000
+Unchanged coefficients 75356
+PASS
