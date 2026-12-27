@@ -1,0 +1,2 @@
+N blocks positive zero cells raw crossing clipped tied
+20000 1540 468 1072 2750649 70399364033931 30000 18133 48495

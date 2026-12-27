@@ -1,0 +1,12 @@
+slices 4 3 1540 0
+slices 5 3 84700 12
+slices 5 4 8855 172
+slices 6 3 1222643 0
+slices 6 4 673927 0
+slices 6 5 42504 3434
+slices 7 3 109760 0
+slices 7 4 500061 0
+slices 7 5 862986 0
+slices 7 6 373801 46255
+slices 8 7 1943 1943
+slices 8 8 36269 36269

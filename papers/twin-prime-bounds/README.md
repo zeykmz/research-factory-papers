@@ -1,5 +1,13 @@
 # Verification of the twin-prime bounds
 
+## Version 11 · 27 December 2026
+
+[Research preprint and code](v11/) · [PDF](v11/paper.pdf) · [Source and verification archive](v11/reproduction.zip) · [Argument](v11/main.md)
+
+The directed upper endpoint is **3.157460738656992458**, a decrease of 0.000006568155162358 from v10. A [rational dual certificate](v11/dual.md) bounds what all nonnegative triple weights can achieve with twenty fixed intervals and the specified earlier density rule. The [product constraint](v11/mass/ratio.md) gives a larger deduction than that ceiling. A [second arithmetic check](v11/audit/note.md) verifies all 1,540 constraints and all 3,918,989 positive-volume product profiles.
+
+See the [scope and reproduction steps](v11/README.md). This is an unrefereed counting upper estimate. Infinitude and worldwide priority remain unestablished.
+
 ## Version 10 · 27 December 2026
 
 [Research preprint and code](v10/) · [PDF](v10/paper.pdf) · [Source and verification archive](v10/reproduction.zip) · [Argument](v10/main.md)

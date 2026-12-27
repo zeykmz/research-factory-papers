@@ -1,0 +1,7 @@
+dual sections 4644 shapes [((3, 0), 438), ((3, 1), 42), ((4, 0), 704), ((5, 0), 3460)]
+constraints 1540 positive integrals 468 dual at 10^24 37706093423478400950
+all positive-volume sections 3918989 charged 88085
+exact mass checks at lengths 5 6 7 8
+old ceiling at 10^18 37706093423479
+new income, charge, net at 10^18 38440041578574 525458586698 37914582991876
+strict separation at 10^18 208489568397

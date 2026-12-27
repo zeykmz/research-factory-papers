@@ -1,0 +1,7 @@
+expanded.txt coarse 3918989 slices, charged lengths [7, 8] price 3917366231
+expanded.txt fine 3918989 slices, charged lengths [7, 8] price 3593115724
+coefficients.txt fine 3918989 slices, charged lengths [5, 6, 7, 8] price 755364659465
+zero.txt fine 3918989 slices, charged lengths [] price 0
+sparse.txt fine 3918989 slices, charged lengths [4, 5, 6, 7, 8] price 152871418351908213182232091121020323052723133076
+mixed.txt fine 3918989 slices, charged lengths [4, 5, 6, 7, 8] price 835344654031201
+high.txt fine 3918989 slices, charged lengths [4, 5, 6, 7, 8] price 142290845015966357
