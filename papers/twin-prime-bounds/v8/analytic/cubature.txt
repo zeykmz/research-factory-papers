@@ -1,0 +1,3 @@
+positive and negative subdomains 42 18
+integer enclosure at 10^24 39460883328170979203 39460883328170979204
+The direct integral lies strictly inside the moment enclosure.

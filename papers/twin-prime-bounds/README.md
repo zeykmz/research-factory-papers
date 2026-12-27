@@ -1,5 +1,13 @@
 # Verification of the twin-prime bounds
 
+## Version 8 · 27 December 2026
+
+[Research preprint and code](v8/) · [PDF](v8/paper.pdf) · [Source and verification archive](v8/reproduction.zip) · [Final arithmetic](v8/main.md)
+
+The directed upper endpoint is **3.157711914716242216**, a decrease of 0.000878800893834965 from v7. Moving the sifting threshold to 0.120 requires a [signed correction](v8/analytic/delay.md). Two integrations agree to an interval of width 10⁻²⁴. The [fourth factor](v8/fourth/note.md) gives a further deduction after a positive replacement of an inactive lower bound. Two independent traversals reproduce the [switched credits](v8/switch/credit.md) from the same underlying tables.
+
+See the [scope and reproduction steps](v8/README.md). This unrefereed upper estimate does not establish infinitude or worldwide priority.
+
 ## Version 7 · 27 December 2026
 
 [Research preprint and code](v7/) · [PDF](v7/paper.pdf) · [Source and verification archive](v7/reproduction.zip) · [Final arithmetic](v7/main.md)
