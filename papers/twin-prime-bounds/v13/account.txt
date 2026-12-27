@@ -1,0 +1,14 @@
+v6 intersecting positive old cells, unused rounding excess 105976149 6905292246559/300000
+v12 density floor, revised floor, gain 966646273776540 1100744286359532 134098012582992
+switch at v9 mass, v12 and updated, gain 90547247307757625 90546705116498114 542191259511
+Slice, volume, mean, variance, third central moment 4 1 1/6 1/4 3/80 1/160
+Slice, volume, mean, variance, third central moment 4 2 2/3 1/2 3/40 0
+Slice, volume, mean, variance, third central moment 4 3 1/6 3/4 3/80 -1/160
+Slice, volume, mean, variance, third central moment 5 1 1/24 1/5 2/75 4/875
+Slice, volume, mean, variance, third central moment 5 2 11/24 2/5 58/825 72/9625
+Slice, volume, mean, variance, third central moment 5 3 11/24 3/5 58/825 -72/9625
+Slice, volume, mean, variance, third central moment 5 4 1/24 4/5 2/75 -4/875
+mass times cap, floor below and ceiling above 90897919960056577 90897919961477325
+former gross, revised, gain 90898270180548518 90897919961477325 350219071193
+revised switch 90546354897426921
+v12, combined reduction, endpoint 3156479631190354386 134990422913696 3156344640767440690

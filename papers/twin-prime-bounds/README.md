@@ -1,5 +1,13 @@
 # Verification of the twin-prime bounds
 
+## Version 13 · 27 December 2026
+
+[Research preprint and code](v13/) · [PDF](v13/paper.pdf) · [Source and verification archive](v13/reproduction.zip) · [Argument](v13/main.md)
+
+The upper coefficient for the count of twin primes is **3.156344640767440690**, a decrease of 0.000134990422913696 from v12. Two traversals recover [247 rows of disjoint contributions](v13/cross/note.md) in previously excluded blocks. An [affine integral](v13/switch/note.md) sharpens the first stopping estimate. Two independent summations of [reciprocal moments](v13/mass/note.md) agree on 22 exact rational terms. A [centroid calculation](v13/mass/fine.md) checks the resulting enclosure of one auxiliary mass.
+
+See [scope and reproduction](v13/README.md). This is an unrefereed upper estimate. It does not establish worldwide priority or the infinitude of twin primes.
+
 ## Version 12 · 27 December 2026
 
 [Research preprint and code](v12/) · [PDF](v12/paper.pdf) · [Source and verification archive](v12/reproduction.zip) · [Argument](v12/main.md)
