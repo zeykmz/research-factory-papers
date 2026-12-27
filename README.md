@@ -10,5 +10,5 @@
 - [Extremal trees for the modulus of a subtree root](papers/extremal-subtree-roots/v1/) (v1) · [PDF](papers/extremal-subtree-roots/v1/paper.pdf)
 - [Should the Second Attempt Use a Different Agent? Trial Pairing in the Original tau2-Bench Results](papers/trial-pairing-in-historical-agent-retries/v1/) (v1) · [PDF](papers/trial-pairing-in-historical-agent-retries/v1/paper.pdf)
 - [Overlapping windows and zero correlations for Goldbach numbers under RH](papers/goldbach-overlapping-windows/v2/) (v2, unrefereed) · [PDF](papers/goldbach-overlapping-windows/v2/paper.pdf) · [v1](papers/goldbach-overlapping-windows/v1/)
-- [Changing factor placements in an upper sieve for twin primes](papers/twin-prime-bounds/v3/) (v3, unrefereed) · [PDF](papers/twin-prime-bounds/v3/paper.pdf) · [v2](papers/twin-prime-bounds/v2/) · [v1](papers/twin-prime-bounds/v1/)
+- [Choosing where to stop an upper sieve for twin primes](papers/twin-prime-bounds/v4/) (v4, unrefereed) · [PDF](papers/twin-prime-bounds/v4/paper.pdf) · [v3](papers/twin-prime-bounds/v3/) · [v2](papers/twin-prime-bounds/v2/) · [v1](papers/twin-prime-bounds/v1/)
 <!-- research-factory:catalog:end -->

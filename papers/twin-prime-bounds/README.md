@@ -1,5 +1,13 @@
 # Verification of the twin-prime bounds
 
+## Version 4 · 27 December 2026
+
+[Research preprint and code](v4/) · [PDF](v4/paper.pdf) · [Source and verification archive](v4/reproduction.zip) · [Final arithmetic](v4/main.md)
+
+The new directed endpoint is **3.162251601650749382**, a decrease of 0.000170321757344553 from v3. We compare the direct third estimate with the expansion it would displace, extend the principal expansion through the eleventh step and average the switched estimates over sections.
+
+The [certificate](v4/trade/selected.txt) selects 1,897 cubes. Run [the independent integer check](v4/trade/certificate.py) to recompute the value of that decision without solving a flow problem. See [reproduction instructions](v4/README.md). This is an unrefereed upper bound. Infinitude and worldwide priority remain unestablished.
+
 ## Version 3 · 27 December 2026
 
 [Research preprint and code](v3/) · [PDF](v3/paper.pdf) · [Source and verification archive](v3/reproduction.zip) · [Final arithmetic](v3/main.md)
