@@ -1,0 +1,20 @@
+Inactive example J,t,m,u,d/u 3/5 201/1000 399/2000 801/4000 265/267
+Whole-section alternative excluded (170, 195, 239, 395) D 619/1000
+Whole-section alternative excluded (160, 180, 190, 220, 249) D 311/500
+direct first 42
+direct inherited 42
+exact delay comparisons 75050
+fallback first 56
+fallback inherited 56
+inactive midpoints 37500
+large label tail 69
+nonqualifying labels 94
+one label 294
+pair fallback 125
+rejected chord ranges 518
+retained sections 10
+single first 42
+single inherited 42
+small label tail 16
+two labels 7
+PASS

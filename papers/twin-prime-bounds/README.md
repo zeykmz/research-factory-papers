@@ -1,5 +1,13 @@
 # Verification of the twin-prime bounds
 
+## Version 16 · 27 December 2026
+
+[Research preprint and code](v16/) · [PDF](v16/paper.pdf) · [Source and verification archive](v16/reproduction.zip) · [Argument](v16/main.md)
+
+The upper coefficient is **3.156042929040122825**, a decrease of 0.000039598281903129 from v15. An [additional subtraction on shifted products](v16/end/note.md) and a [new placement at the eighth step](v16/eight/proof.md) enter this calculation. An alternative [shorter argument](v16/brief_cross/note.md) gives **3.159624045825177364**. Its larger deduction from a different starting price cannot be added to the extended result.
+
+See the [checks of earlier substitutions](v16/legacy/review.md), [reproduction instructions](v16/README.md) and [comparisons](v16/comparison.md). These upper estimates are unrefereed. They do not imply infinitude or establish worldwide priority.
+
 ## Version 15 · 27 December 2026
 
 [Research preprint and code](v15/) · [PDF](v15/paper.pdf) · [Source and verification archive](v15/reproduction.zip) · [Argument](v15/main.md)

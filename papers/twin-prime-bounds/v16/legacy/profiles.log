@@ -1,0 +1,10 @@
+v 9 active integral bins 10 positive coefficients 9 gross 31350345195749
+v 9 ordered interior sections 323044 charged [((7, 6), 198), ((8, 7), 5), ((8, 8), 29)] old plus new 0
+base negative profiles [(4, 29560), (5, 45796)] largest deficit and one support (150000, (195, 195, 195, 195, 200))
+base refined counts [(4, 522735, 522648, 522446, 1567829), (5, 1855471, 1799294, 1742545, 1685771, 7083081)]
+v 9 exterior payment 3917366231
+v 9 net deduction 31346427829518
+v 11 active integral bins 468 positive coefficients 438 gross 38440041578574
+v 11 ordered interior sections 3918989 charged [((5, 3), 12), ((5, 4), 172), ((6, 5), 3434), ((7, 6), 46255), ((8, 7), 1943), ((8, 8), 36269)] old plus new 0
+v 11 exterior payment 525458586698
+v 11 net deduction 37914582991876

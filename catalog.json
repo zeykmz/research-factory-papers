@@ -73,9 +73,9 @@
     },
     {
       "slug": "twin-prime-bounds",
-      "version": "v15",
-      "title": "An upper bound for twin primes with up to eleven prescribed factors",
-      "path": "papers/twin-prime-bounds/v15",
+      "version": "v16",
+      "title": "A further upper bound for the count of twin primes",
+      "path": "papers/twin-prime-bounds/v16",
       "status": "PUBLIC_PREPRINT",
       "submission_status": "RESEARCH_DRAFT",
       "journal_submission": "NOT_SUBMITTED",

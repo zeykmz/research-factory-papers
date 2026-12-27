@@ -1,0 +1,7 @@
+double-triple counterexample in units 1/10000 (1201, 1202, 1203, 6394) R and both P in units 1/100000 72508 [46254, 64656] illegal final -38402
+no duplicate labels in enlarged regions {'extra fifth': 12, 'inactive fourth': 72, 'old high first': 30, 'ordinary': 36, 'v15 short': 10, 'v15 side': 30, 'v16 eighth': 4}
+extra units if descendants not restored at strip deletion 660729252771
+extra units from summing rival whole-section prices 133277318077192
+extra exact units from summing both short prices 1514094187492388593/12500
+eighth common grid cells 4320 removed old rows 270 avoided double count 4192404040539
+PASS

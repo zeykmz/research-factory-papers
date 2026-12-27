@@ -1,0 +1,5 @@
+positive ordered bins 468 tetrahedra 2636 nodes 553560
+weighted lower floor and upper ceiling 38440041578574 38440041578575
+enclosure width ceiling times 10^9 in ledger units 906
+archived enclosures containing new result 468
+all 468 archived intervals intersect, PASS
