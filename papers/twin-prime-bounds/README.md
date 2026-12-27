@@ -1,5 +1,13 @@
 # Verification of the twin-prime bounds
 
+## Version 17 · 27 December 2026
+
+[Research preprint and code](v17/) · [PDF](v17/paper.pdf) · [Source and verification archive](v17/reproduction.zip) · [Argument](v17/main.md)
+
+The [continuation of the competing product estimates](v17/prices/robust.md) yields **3.156040591679242234**, a decrease of 0.000002337360880591 from v16. A [separate proof through four prescribed factors](v17/four/proof.md) yields **3.176764108751099120**. Its inputs can be extracted independently of all later grids. Two traversals agree on 755 rows. The [review of the analytic assumptions](v17/analytic/review.md) includes counterexamples to dropping separation or a distribution assumption.
+
+See [verification and scope](v17/README.md) and [comparisons](v17/comparison.md). These are unrefereed upper bounds. They do not establish infinitude or worldwide priority.
+
 ## Version 16 · 27 December 2026
 
 [Research preprint and code](v16/) · [PDF](v16/paper.pdf) · [Source and verification archive](v16/reproduction.zip) · [Argument](v16/main.md)

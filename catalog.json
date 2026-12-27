@@ -73,9 +73,9 @@
     },
     {
       "slug": "twin-prime-bounds",
-      "version": "v16",
-      "title": "A further upper bound for the count of twin primes",
-      "path": "papers/twin-prime-bounds/v16",
+      "version": "v17",
+      "title": "Twin primes with a refined product estimate and a four-step alternative",
+      "path": "papers/twin-prime-bounds/v17",
       "status": "PUBLIC_PREPRINT",
       "submission_status": "RESEARCH_DRAFT",
       "journal_submission": "NOT_SUBMITTED",

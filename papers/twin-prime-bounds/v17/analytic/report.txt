@@ -1,0 +1,23 @@
+6d0a3cd61a9903f1b6114498ca6b475f2148f26e73e154db0e25d4a6bd1f4ba6 v14/compact/signed.md
+4359337ce1012158d3a780a12b3f83134a22301428e5c82d2b4bd996b018f7a5 v14/compact/base/placement.md
+d58c207b58308ea59f652db3afaf0f0386b350126f56166b9ce0ca558d877813 v14/compact/sieve/note.md
+994fae97c84ba56b97f2cc79e253b6b571d8c63f3bc74838cbea4b7d761958b2 v14/compact/base/principal.md
+5a92b376170dfbb5f405a255277dbf608a3eef4f40b3a01b6a0c9d1f1e96602c v14/compact/base/weights.txt
+ccb94b11e6e5bfabbb79205792c794182784e62f72d716b9574d2a0939825afb v1/count/supplement.md
+b9f7bafa7166309e4d40b2fbef40cfa9bc505464a4fe77fb3e9349e3f6d586f3 release/main.md
+5ffff27e8ff04bccc05efc4a676c81dfa24bfdbd6b44481a06744d33d1fd4d42 release/switch/SWITCH.md
+641d6ab0c3c69e7a3d0293cea407a71c745a0fbbe8df3726829bb00d2b25eab7 v16/brief_cross/note.md
+f9c43bd2b14af7142eed03d4b46b6f69432f01d5fdcf0970291c5aaa365c0b0e v16/main.md
+No SW: N, twice discrepancy, primes 32 152915 7
+No SW: N, twice discrepancy, primes 64 2271919 13
+No SW: N, twice discrepancy, primes 128 32156323 23
+No SW: N, twice discrepancy, primes 256 480946873 43
+P(5.7) outside stated range: 77/200
+empty-prefix upper tests 129999
+infeasible 1931
+prescribed placement tests 789259
+special only 2950
+special third lists 13777
+square capacity tests 820708
+v14 positive unit pairs 33983
+v2 positive unit pairs 32528
