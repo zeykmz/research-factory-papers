@@ -1,5 +1,13 @@
 # Verification of the twin-prime bounds
 
+## Version 9 · 27 December 2026
+
+[Research preprint and code](v9/) · [PDF](v9/paper.pdf) · [Source and verification archive](v9/reproduction.zip) · [Final arithmetic](v9/main.md)
+
+The directed upper endpoint is **3.157477696567040249**, a decrease of 0.000234218149201967 from v8. A [weight on triples](v9/triple_proof.md) requires a payment on 232 positive-volume sections. Two enumerations and two volume formulas agree on this cost. The calculation also [truncates the previous tables](v9/slab/note.md), [selects the fourth estimate by block](v9/fourth/note.md) and [recomputes competing credits](v9/bonus/note.md).
+
+See the [scope and reproduction steps](v9/README.md). This unrefereed upper estimate does not establish infinitude or worldwide priority.
+
 ## Version 8 · 27 December 2026
 
 [Research preprint and code](v8/) · [PDF](v8/paper.pdf) · [Source and verification archive](v8/reproduction.zip) · [Final arithmetic](v8/main.md)
