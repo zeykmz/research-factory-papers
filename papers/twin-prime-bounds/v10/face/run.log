@@ -1,0 +1,8 @@
+N, blocks, cells, positive-weight cells, raw numerator 2000 74 18721 18721 54532740906266
+N, blocks, cells, positive-weight cells, raw numerator 8000 81 360754 360754 16512485550075
+N, blocks, cells, positive-weight cells, raw numerator 32000 83 5927178 5927178 4326496055558
+Weighted recovery and lower numerator 32467984016980337/3125 10389754885433
+N=2000, selected t+v 8411, u+v 10310, both cut 948, both profitable 669
+N=8000, selected t+v 175059, u+v 185695, both cut 4041, both profitable 3116
+N=32000, selected t+v 2869046, u+v 3058132, both cut 16410, both profitable 12889
+All v7 table entries agree. No positive recovery exceeded its v7 terminal price.

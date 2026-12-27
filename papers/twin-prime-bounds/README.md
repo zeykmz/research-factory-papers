@@ -1,5 +1,13 @@
 # Verification of the twin-prime bounds
 
+## Version 10 · 27 December 2026
+
+[Research preprint and code](v10/) · [PDF](v10/paper.pdf) · [Source and verification archive](v10/reproduction.zip) · [Argument](v10/main.md)
+
+The directed upper endpoint is **3.157467306812154816**, a decrease of 0.000010389754885433 from v9. [Exact volume integration](v10/face/face.md) gives a saving in 5,927,178 cells. A [second integration](v10/face/audit.md) checks each recovery against the original price. Two shorter arguments give [3.198723542785995875](v10/brief/note.md) and [3.176432354971420521](v10/short/note.md) with fewer numerical inputs.
+
+See the [scope and reproduction steps](v10/README.md). The result is an unrefereed counting upper estimate. It establishes neither infinitude nor worldwide priority.
+
 ## Version 9 · 27 December 2026
 
 [Research preprint and code](v9/) · [PDF](v9/paper.pdf) · [Source and verification archive](v9/reproduction.zip) · [Final arithmetic](v9/main.md)
