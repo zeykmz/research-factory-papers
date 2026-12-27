@@ -1,5 +1,13 @@
 # Verification of the twin-prime bounds
 
+## Version 15 · 27 December 2026
+
+[Research preprint and code](v15/) · [PDF](v15/paper.pdf) · [Source and verification archive](v15/reproduction.zip) · [Argument](v15/main.md)
+
+The upper coefficient for the count of twin primes is **3.156082527322025954**, a decrease of 0.000213893221400430 from v14. A [shorter calculation](v15/reduced.txt) using only the compact proof of v14 and two of the three new estimates gives **3.162087611538584931**. The two traversals match on 2,647 [ordinary rows](v15/grids/note.md), 786 [short rows](v15/grids/short.md) and 15,466 [rows in a second region](v15/side/proof.md). An [integer replay](v15/exact/note.md) gives a counterexample to omitting the parent-level allowance.
+
+See [verification and scope](v15/README.md) and [comparison](v15/comparison.md). These are unrefereed estimates. They do not establish worldwide priority or the infinitude of twin primes.
+
 ## Version 14 · 27 December 2026
 
 [Research preprint and code](v14/) · [PDF](v14/paper.pdf) · [Source and verification archive](v14/reproduction.zip) · [Argument](v14/main.md)

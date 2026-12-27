@@ -1,0 +1,5 @@
+From v11 before density and new region 3157441223878455862
+Joint lower estimate, floor 16654768819132767127/12500 1332381505530621
+Complete ordinary grids before rounding 3067931415507531614083/100000
+Region from first-coordinate totals 26315050899287
+Reduced and extended endpoints 3162087611538584931 3156082527322025954

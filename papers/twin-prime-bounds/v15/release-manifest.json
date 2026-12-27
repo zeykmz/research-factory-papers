@@ -1,0 +1,406 @@
+{
+  "schema": 1,
+  "slug": "twin-prime-bounds",
+  "version": "v15",
+  "title": "An upper bound for twin primes with up to eleven prescribed factors",
+  "draft": "5f8e9f3614a55fcdd32c3a008dfc4466ec2d20cedd851fd352f4312512b3cafa",
+  "pdf_sha256": "75dcb40a6254d675d191352c13e8ed5ef0b17f8076e097f8ede93a70badef569",
+  "rights_notice": "Research material. See the references and source credits. No additional license is granted.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "4e45889ba6c865e41feb1b760efba03bd74aa36aa7c7f316f20d2d256c64064b",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "SHA256SUMS",
+      "sha256": "cdc757d73064d0dba74c7d2b5007e0dee5b3ae9c6ca8a652861ff6ae11af1939",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "account.md",
+      "sha256": "b032613f9156772c1ffa32f6a82abd41a0033946d1a84d64725ba3fa137f7ffe",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "account.py",
+      "sha256": "abc0daf5df6120c884e8b747ad71c96e9bd74f76b34cb86f20d15a437651d4b7",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "account.txt",
+      "sha256": "4b7a023f2d01270d980f5c5ff7ef7b099e0b583043a466d19b486cd69e8b4306",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "build_paper.py",
+      "sha256": "d2a1d04927dacc0dd81e4aba8bddd2de9fa1924774b25b35c5339189a702895c",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "comparison.md",
+      "sha256": "9bdfee138ca11e1a2f49a3555c524239de7ccb8cefcbc75bee47fc210ccb6fd3",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "cover.typ",
+      "sha256": "bd8ff7f591ed41c674b2679e736c49cec2b9d3252212fd35fd6a9576a7278140",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "cross.py",
+      "sha256": "e7c43d1b3b4d06bf1936b420ba7bbed8c94d2668689d514cf26fb07b117ce4c5",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "cross.txt",
+      "sha256": "8127ffd643f80d208bd46abe53848dfaf64f5e463210748379e8b9aeae617421",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "endpoint.txt",
+      "sha256": "f5de32eeedce37b8525d220bd5610983f87730b2f379158d0028f071fbf1463d",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "exact/note.md",
+      "sha256": "d15fba7ac37ab7868e914741e229a4aa1fdcd6f41ca26f3fbcf05b66a934836d",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "exact/replay.log",
+      "sha256": "85a7860bf2006efb20808a75ebf458a39a7d7d7d91fcfe3428fdfaa282d78d5d",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "exact/replay.py",
+      "sha256": "76cc06d3eafa7a4fa67e6a7eb00fc97d43c45ba9f34a32c615cf133f62da4ef9",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "faults.py",
+      "sha256": "916edf4069c51e4b5d180f091c43f3288f1f0a3ff5696eda2741d0931b264c6a",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "grids/check.log",
+      "sha256": "6f9cc22f1af5da63f77bbcd00eea3d19cd52a9a913daa35a5e82547cd61af2f9",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "grids/check.py",
+      "sha256": "581a637525ffbc43b485407e26100e8fd64ba36fa7e81a43a69fb43a2bef9e21",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "grids/direct.cpp",
+      "sha256": "c4a17fa1da16046c56a6add87b635f24bb24a9e7eda8f3636384317d93821059",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "grids/grid4.txt",
+      "sha256": "115614fc0f8f4df9333a247ae74d23c00f9825ffac18087e14a0fa49721965eb",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "grids/grid5.txt",
+      "sha256": "0daabaf122dbfc0838fc33edcc442d1864864a5163268f3570e4298e016e776d",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "grids/grid6.txt",
+      "sha256": "4f30e6a77d71f5db2e2c55e5d2602b0de6e6a600b7febf73cd0f2652465a0658",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "grids/grid7.txt",
+      "sha256": "bc8abd49578ea13eeffb203388d1259e80c8982a5a8815254831ce0d1c5e78d7",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "grids/layer.cpp",
+      "sha256": "de2804931873e30cb4bc907dfa4ea19deaa421fbabf4f841220efb39e8c86e6c",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "grids/logic.log",
+      "sha256": "746a5f2f42fbde2b66296343ba66712db67e40dd7522fffd10aae9a320875670",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "grids/logic.py",
+      "sha256": "3f9fb2884bdd69a5f63e9ba56dc3c04573333f61622b95728dcc48f9ed77b8df",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "grids/note.md",
+      "sha256": "534b9ba09f66b7f39a94312fbabed970a1fa784918a4d4c4da9b038176522a31",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "grids/ranges.py",
+      "sha256": "382647665210e42914a1b1f51181052dd4c77986ef3d07101cf48d1f3fa1b03e",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "grids/short.md",
+      "sha256": "8f0f8f98c8100cd66bf7fb1af9ce48e3e073b1397ec9daa1e12b97082def21fe",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "grids/short5.txt",
+      "sha256": "83f32c235fc23c6dc84b03efa5e5a5456d3890657975020d457adf7f972982d6",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "grids/short6.txt",
+      "sha256": "bd5b429725ea48a3a5f25f7fb7feea2140a53d61786f7fde8ee6c3772323fb0b",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "grids/short7.txt",
+      "sha256": "af7523a66ceffd13027b460d68a4a951ff6561cac09cf12eeac318dbd358ad10",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "grids/small4.txt",
+      "sha256": "c4aa9c4c2f73371ad1852d12a01f5a00b1fc529cfa3c3425ef68174eacc3711a",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "grids/small5.txt",
+      "sha256": "5908919606d76440c78679e61967a11d0d8fd5b7efc08bc56871c3f5b736b56e",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "grids/small6.txt",
+      "sha256": "96a21cf23cfa31a8f8c86fe1110fe76611e8dcb9934ab3f1840de75d01ac10ef",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "grids/small7.txt",
+      "sha256": "62969e2526bf17f2d5cd12aeb27d3852a4cf2ca4925d1d41270c04e8b01294e7",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "grids/test4.txt",
+      "sha256": "b55b9359b1936d088c7d8bbac047faf06a345313cd0503409d23dd8c2f714ece",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "grids/test5.txt",
+      "sha256": "2b120ab3efe4627123be4f3eaeaa5eadcb05db5cfad590b75dd7c08a7dbaed73",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "grids/test6.txt",
+      "sha256": "6b983716f0fc1930ff3186fe2ddf5c83996dade0c857b1c52c75e24b9a81f563",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "grids/test7.txt",
+      "sha256": "01ba19d2356651d3f23bdda5ae9001815ca79368f64d07b9914c03c9878b2bad",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "main.md",
+      "sha256": "5f8e9f3614a55fcdd32c3a008dfc4466ec2d20cedd851fd352f4312512b3cafa",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "paper.pdf",
+      "sha256": "75dcb40a6254d675d191352c13e8ed5ef0b17f8076e097f8ede93a70badef569",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "reduced.txt",
+      "sha256": "c6de901a5675064c32d2daaa9667d427684f5f984429a58fdd041138df2ae7b5",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "regions.md",
+      "sha256": "6617665187e936d41816fda080f0b77ebcee80806c8d9e6638f79019f6bf8551",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "reproduction.zip",
+      "sha256": "7b5aed485f1e99624965c27a9c172c5912efe136ee493d4d74082acac5f2d39a",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/check.py",
+      "sha256": "45cc504ec7e742e605dcaac24732023afc33b5713af03b8bc6decb0900e6946e",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/corners.log",
+      "sha256": "383b829ac073887b13723567db6c1c09fcf6766e42f55964f5860d63ba3e5fc5",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/corners.py",
+      "sha256": "dda095e06051e7b6c533ad420fe990ebfe8cb745d305081a1fbcc05f6052a229",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/corr.cpp",
+      "sha256": "ce2b10523dad96537cabf83d0b477e44de5aab22dc30ce839127e43365a2069c",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/forward.log",
+      "sha256": "2a1c713d59bc846cbf5713cfc6edc7fc2ec31e0191f3ce369d5782bc6cba9080",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/leading.txt",
+      "sha256": "f549ff3f2e12714b4924ae1160dec5880d9af82a602e5ee9d38309a16620408c",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/leading800.txt",
+      "sha256": "43bfc70e0934999bb2ffc202169602d7a77c41e2cf2c88c13438f50fbeda1871",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/proof.md",
+      "sha256": "95ca6330c957df124a0268354c3b1eda0ddd038bdcfe4aa055552b4ef793adba",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/reverse.log",
+      "sha256": "43b2135e8660ee0d3ab8451a46a09b1283b114b7163c12e166d0ac0aaa3b485b",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/t10-600.txt",
+      "sha256": "8b85ded85c54674b697b93ebdc6c743cef5d3297db2112650e4fbd1521005bac",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/t10-800.txt",
+      "sha256": "b79e25305b991febd8e8b58a44ee0d3b9c9342dcf989549981c9d035fc5d46e1",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/t11-600.txt",
+      "sha256": "e22ebe429e26f4783c419326129f138f4c776f3fc1f79f985552f5e53757db22",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/t11-800.txt",
+      "sha256": "622bb276044a56c689c4b072d642582a04e32893e1324af2877c10618ba08c67",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/t4-400.txt",
+      "sha256": "e8892d48c12ddff97213473ad98edd95dae9c286bebfe3306707cc1f6a45b9c0",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/t4-4000.txt",
+      "sha256": "cb8612d8a11175ff68acfe45a2bb9ac001f24d6c0826013217174027a9788f40",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/t4-600.txt",
+      "sha256": "f993a93b648731d89f7229a7b8458ed315fa9d41f5d834e98bc33fc3c6555fee",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/t5-2200.txt",
+      "sha256": "327af63b9c193527fc0e18db682ba1e4a5935ebaa70e862e48ee3e74e54f0615",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/t5-400.txt",
+      "sha256": "7b40b97bca4deb66dce4e3056f092791c191be85931f9714c4b5c55d6915a27d",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/t5-600.txt",
+      "sha256": "0536918107ade55d6989d89c34becb9ff6f0d81d9298fbf8aa98c66329ce5e78",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/t6-1600.txt",
+      "sha256": "984f86273ea67877b8e58a0774adde520fedc927f2e1846774f5ebee53d54359",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/t6-400.txt",
+      "sha256": "7a4b16af7e080380f990a0809f76a9d0f58df10d629181cc379f2984440ca20e",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/t6-600.txt",
+      "sha256": "2ad751c8bbd3ae161133c90f48a94c270e781cb7855911a72f0cee6aa0180106",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/t7-1200.txt",
+      "sha256": "7b61dbb8e6fd4681b9738c7772fc2ec8f27b406b99afce0158905eb8410863ab",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/t7-400.txt",
+      "sha256": "489e3e341c84cbca6f37e1c370191eff26d2f1caf0e595bcf01a4b8ff2e456a1",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/t7-600.txt",
+      "sha256": "1b7694520fbcd1f954cf49506d50110c8576a9adc81390ee831ee6c5c2233f3b",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/t8-1000.txt",
+      "sha256": "af73e9af1e5e6485d42e7a5358fb9468be23dbd1942e889e4a81fb4c6d71de02",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/t8-400.txt",
+      "sha256": "8a46657ddb6bddd7f6aee34b00e47fde1d02aa27a57c14146904c0bc18af975b",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/t8-600.txt",
+      "sha256": "337fbeb242068195683346b5cd69d74088518199fe78a498cb43a3effc4a7851",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/t9-1000.txt",
+      "sha256": "a7c75fb237bccce87868fd9ad8b9538561d9efaed2cb53e82e7ce6f06361a04c",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/t9-400.txt",
+      "sha256": "49eed3b03766500958574c35b8c3603f4b3d63029b84bfdcc473928086c4c945",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/t9-600.txt",
+      "sha256": "0165c81db4479e5a637d2e0528dc2a55e064e8d3332c431c97cc2c042b918684",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/tight.cpp",
+      "sha256": "efaced0200ffe8e006faf02c8b73ce1d624e667b249a50ba68f4789a8d83dd8a",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/verify.py",
+      "sha256": "dc623d73b98777dc9c5ab1b907632afdb446d31dd7860b70eea980e4030d047c",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "side/weights.txt",
+      "sha256": "5a92b376170dfbb5f405a255277dbf608a3eef4f40b3a01b6a0c9d1f1e96602c",
+      "rights": "Research material. Source credits in paper and README."
+    },
+    {
+      "path": "verify.py",
+      "sha256": "a69e6744a418f36d06491e8cfa80328de90988d8176de8f1ee80372b113dd945",
+      "rights": "Research material. Source credits in paper and README."
+    }
+  ]
+}

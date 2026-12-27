@@ -1,0 +1,14 @@
+Grid and cell 200 23 22 14 12
+Corner witness, low parent, child 988 980 1000
+No allowance, directed point lower, with 4K 53739127995 56180813284 120799434811
+Mode, depth, positive cells, positive surplus, positive extra, larger payment
+ordinary 4 10840 9783 9783 9783
+ordinary 5 32277 25724 25724 25724
+ordinary 6 20375 15214 15214 15214
+ordinary 7 7956 3199 3199 3199
+short 4 0 0 0 0
+short 5 161 102 102 102
+short 6 1019 861 859 859
+short 7 669 597 597 576
+Positive ordinary and short cells 71448 1849
+PASS
