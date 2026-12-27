@@ -8,6 +8,12 @@ The [continuation of the competing product estimates](v17/prices/robust.md) yiel
 
 See [verification and scope](v17/README.md) and [comparisons](v17/comparison.md). These are unrefereed upper bounds. They do not establish infinitude or worldwide priority.
 
+### Stand-alone verification supplement
+
+[Direct fifth-term proof](direct-five/proof.md) · [Programs and data](direct-five/) · [Download the complete verification package](direct-five/reproduction.zip)
+
+A calculation from one weight file gives **3.176734156792086133**. Holding the fourth level fixed removes the need for a fourth grid. The fifth term uses only an elementary logarithm. Two separate implementations agree on all 571 production rows. The proof gives a weaker bound than the main v17 result and shares its external analytic inputs. The two deductions must not be combined.
+
 ## Version 16 · 27 December 2026
 
 [Research preprint and code](v16/) · [PDF](v16/paper.pdf) · [Source and verification archive](v16/reproduction.zip) · [Argument](v16/main.md)

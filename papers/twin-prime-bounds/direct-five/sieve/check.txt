@@ -1,0 +1,4 @@
+small patterns, large incidence, joint incidence 480 29692 4914240
+exact model sums, perturbed shift tests 180 720
+false lower products rejected 2
+finite normalization identities 1360

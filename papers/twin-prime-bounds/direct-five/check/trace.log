@@ -1,0 +1,9 @@
+Weight hash 5a92b376170dfbb5f405a255277dbf608a3eef4f40b3a01b6a0c9d1f1e96602c
+N, rows and units 200 363 1806044350172384
+Coarse cells {'paid': 16642, 'all_distinct': 9833, 'terminal_tied': 2439, 'fixed_winner': 5455, 'clipped_start': 0, 'clipped_end': 2400}
+Control conditional ((29, 23, 22, 19, 7), 1968, 1928)
+Control shared ((29, 23, 22, 19, 7), 1968, 1992, 1992, 45791468029)
+Control tie ((21, 21, 21, 13, 13), 12, 21188858948)
+N, rows and units 1000 567 16314402763594651
+N, rows and units 1400 571 18683784612649955
+PASS
