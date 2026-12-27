@@ -1,5 +1,13 @@
 # Verification of the twin-prime bounds
 
+## Version 6 · 27 December 2026
+
+[Research preprint and code](v6/) · [PDF](v6/paper.pdf) · [Source and verification archive](v6/reproduction.zip) · [Final arithmetic](v6/main.md)
+
+The directed upper endpoint is **3.161454275321394205**, a decrease of 0.000106290575216994 from v5. The [packing argument](v6/packing/note.md) postpones the choice of a filled group. A [criterion using 36 pairs of gaps](v6/criterion/criterion.md) is exact for that rule. A [stronger sufficient condition](v6/large/extension.md) uses the order of the tail factors.
+
+See the [accounting for displaced estimates](v6/third/integration.md) and [reproduction instructions](v6/README.md). This work is unrefereed. The upper estimate cannot imply infinitely many twin primes. Worldwide priority remains unconfirmed.
+
 ## Version 5 · 27 December 2026
 
 [Research preprint and code](v5/) · [PDF](v5/paper.pdf) · [Source and verification archive](v5/reproduction.zip) · [Final arithmetic](v5/main.md)

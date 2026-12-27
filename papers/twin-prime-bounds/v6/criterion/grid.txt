@@ -1,0 +1,12 @@
+N 240
+region triples levels old additional old-triples new-triples no-B with-B max-increment
+inactive-out 260 4652 3 3 1 1 0 3 3
+inactive-in 117 2572 300 188 30 38 0 188 14
+active-out 18335 286419 1737 6379 160 861 5045 1334 24
+active-in 2283 48486 421 2773 50 323 2680 93 24
+N 400
+region triples levels old additional old-triples new-triples no-B with-B max-increment
+inactive-out 1266 35076 36 45 6 11 0 45 14
+inactive-in 563 19132 1994 1319 129 153 0 1319 26
+active-out 90195 2255111 11176 50188 678 4180 40479 9709 39
+active-in 11287 390663 4362 22345 282 1598 21240 1105 42

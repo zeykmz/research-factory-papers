@@ -73,9 +73,9 @@
     },
     {
       "slug": "twin-prime-bounds",
-      "version": "v5",
-      "title": "Three prescribed factors in an upper sieve for twin primes",
-      "path": "papers/twin-prime-bounds/v5",
+      "version": "v6",
+      "title": "Delaying a factorization decision in the twin-prime sieve",
+      "path": "papers/twin-prime-bounds/v6",
       "status": "PUBLIC_PREPRINT",
       "submission_status": "RESEARCH_DRAFT",
       "journal_submission": "NOT_SUBMITTED",
