@@ -73,9 +73,9 @@
     },
     {
       "slug": "twin-prime-bounds",
-      "version": "v11",
-      "title": "A limit on reweighting and a sharper twin-prime bound",
-      "path": "papers/twin-prime-bounds/v11",
+      "version": "v12",
+      "title": "Upper bounds for twin primes by ordered integration and early stopping",
+      "path": "papers/twin-prime-bounds/v12",
       "status": "PUBLIC_PREPRINT",
       "submission_status": "RESEARCH_DRAFT",
       "journal_submission": "NOT_SUBMITTED",

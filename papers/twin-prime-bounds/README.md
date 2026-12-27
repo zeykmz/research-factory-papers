@@ -1,5 +1,13 @@
 # Verification of the twin-prime bounds
 
+## Version 12 · 27 December 2026
+
+[Research preprint and code](v12/) · [PDF](v12/paper.pdf) · [Source and verification archive](v12/reproduction.zip) · [Argument](v12/main.md)
+
+The upper coefficient for the count of twin primes is **3.156479631190354386**, a decrease of 0.000981107466638072 from v11. [Ordered integration](v12/density/note.md) uses six values to bound a term on a multidimensional cell. [Stopping at an earlier factor](v12/switch/note.md) replaces every later charge on the same region. Two programs agree on all 2,642 nonzero grid rows and two calculations agree on the charges summed over 8,650,910 product sections.
+
+A [shorter argument](v12/short/principal.md) with two [pointwise deductions](v12/short/point.md) gives **3.175738523821185646** without any earlier numerical tables. The arguments share the [distribution input](v12/source/signed.md) and [localization theorem](v12/sieve/note.md). See [scope and reproduction](v12/README.md). This preprint is unrefereed. Neither estimate proves infinitude or establishes worldwide priority.
+
 ## Version 11 · 27 December 2026
 
 [Research preprint and code](v11/) · [PDF](v11/paper.pdf) · [Source and verification archive](v11/reproduction.zip) · [Argument](v11/main.md)

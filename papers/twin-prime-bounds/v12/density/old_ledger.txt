@@ -1,0 +1,6 @@
+excluded 3490 63
+4 removed old blocks 49 417101608500416 kept 505 delta*1e5 3679354185524852555 unfiltered numerator in charged blocks 856432270922497437
+5 removed old blocks 44 67357041072937 kept 601 delta*1e5 30010916877982171313 unfiltered numerator in charged blocks 1847127877241675609
+6 removed old blocks 41 9513058907034 kept 639 delta*1e5 41092842249791324188 unfiltered numerator in charged blocks 2715709485376236587
+7 removed old blocks 34 1475723004914 kept 647 delta*1e5 21881514064355732038 unfiltered numerator in charged blocks 1621519085231933776
+units, remainder (966646273776540, 80094)
