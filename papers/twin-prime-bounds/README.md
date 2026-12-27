@@ -1,5 +1,13 @@
 # Verification of the twin-prime bounds
 
+## Version 3 · 27 December 2026
+
+[Research preprint and code](v3/) · [PDF](v3/paper.pdf) · [Source and verification archive](v3/reproduction.zip) · [Final arithmetic](v3/main.md)
+
+The directed endpoint is **3.162421923408093935** in the same normalization, a decrease of 0.002340277019500534 from v2. The [placement lemma](v3/placement/placement.md) gives a new positive contribution on a region where the old third term vanished. The calculation includes cell averages, smaller last factors and expansions through the ninth step.
+
+The finite placement check covered 558,024 scale assignments. Separate small-grid implementations test the integral calculations. See [reproduction instructions](v3/README.md) and the [review of the earlier reduction](v3/placement/review.md). The checks are internal. The analytic argument remains unrefereed. This upper bound does not establish infinitude or worldwide priority.
+
 ## Version 2 · 27 December 2026
 
 [Research preprint and code](v2/) · [PDF](v2/paper.pdf) · [Source and verification archive](v2/reproduction.zip) · [Final arithmetic](v2/main.md)

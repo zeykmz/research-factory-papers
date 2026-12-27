@@ -73,9 +73,9 @@
     },
     {
       "slug": "twin-prime-bounds",
-      "version": "v2",
-      "title": "A smaller upper coefficient for the twin-prime count",
-      "path": "papers/twin-prime-bounds/v2",
+      "version": "v3",
+      "title": "Changing factor placements in an upper sieve for twin primes",
+      "path": "papers/twin-prime-bounds/v3",
       "status": "PUBLIC_PREPRINT",
       "submission_status": "RESEARCH_DRAFT",
       "journal_submission": "NOT_SUBMITTED",
