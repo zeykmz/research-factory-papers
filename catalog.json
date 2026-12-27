@@ -73,9 +73,9 @@
     },
     {
       "slug": "twin-prime-bounds",
-      "version": "v4",
-      "title": "Choosing where to stop an upper sieve for twin primes",
-      "path": "papers/twin-prime-bounds/v4",
+      "version": "v5",
+      "title": "Three prescribed factors in an upper sieve for twin primes",
+      "path": "papers/twin-prime-bounds/v5",
       "status": "PUBLIC_PREPRINT",
       "submission_status": "RESEARCH_DRAFT",
       "journal_submission": "NOT_SUBMITTED",

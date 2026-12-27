@@ -1,0 +1,15 @@
+b in thousandths 275 argument floors 5/2 73/50 max pair sum in thousandths 430
+b in thousandths 277 argument floors 123/50 77/50 max pair sum in thousandths 430
+cutoff upper bound 50000 / 70! < 10^-50
+polynomial scale 1000000000000000000000000000000 degree 24 panels per function 88
+uniform analytic error numerator 3417154601
+F nodes 2200001 bounds on exact minus table, units of 1/S (-246359828354805128, 2389029) (380329084380577646, 720159)
+F absolute error <= 190164542190288823/50000000000000000 units of 1/Q
+F table(12) 5614594835671 endpoint interval in 1/S (561459483566940545336987153956, 561459483566940545343821463182)
+f nodes 2200001 bounds on exact minus table, units of 1/S (-1025106101904045383, 596857) (98342624037654959, 400074)
+f absolute error <= 1025106101904045383/100000000000000000 units of 1/Q
+f table(12) 5614594835671 endpoint interval in 1/S (561459483566829798519265614931, 561459483566829798525865387885)
+SHA256 signed int64 LE, indices M through 12M 62846224ac87e05af6353ad4c500fbbd1031a400c073805b451b09a43168c12c
+SHA256 signed int64 LE, indices M through 12M 646147f3628a067cffe5c56b6209d88b2d5827cce92a2453db805584e51a1c9c
+both complete arrays agree sharper.cpp
+PASS

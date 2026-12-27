@@ -1,5 +1,13 @@
 # Verification of the twin-prime bounds
 
+## Version 5 · 27 December 2026
+
+[Research preprint and code](v5/) · [PDF](v5/paper.pdf) · [Source and verification archive](v5/reproduction.zip) · [Final arithmetic](v5/main.md)
+
+The directed upper endpoint is **3.161560565896611199**, a decrease of 0.000691035754138183 from v4. The [placement proposition](v5/third/lemma.md) gives a sharp criterion in a restricted model for three prescribed primes. We account for the displaced estimates, improve six later lower sums and verify the sieve tables independently.
+
+The [switched argument](v5/analysis/switch.md) supplies the missing localization of boundary strips in the prime factors of the product. See the [distribution argument](v5/analysis/primes.md) and [reproduction instructions](v5/README.md). The work is unrefereed. The one-sided estimate cannot establish infinitude. Worldwide priority is unconfirmed.
+
 ## Version 4 · 27 December 2026
 
 [Research preprint and code](v4/) · [PDF](v4/paper.pdf) · [Source and verification archive](v4/reproduction.zip) · [Final arithmetic](v4/main.md)
