@@ -1,5 +1,13 @@
 # Verification of the twin-prime bounds
 
+## Version 14 · 27 December 2026
+
+[Research preprint and code](v14/) · [PDF](v14/paper.pdf) · [Source and verification archive](v14/reproduction.zip) · [Argument](v14/main.md)
+
+The [stand-alone calculation](v14/compact/) gives **3.162177757381564458** with no need for the preceding numerical files. The [extended calculation](v14/extension.md) gives **3.156296420543426384**, a decrease of 0.000048220224014306 from v13. Two integrations of the [third coordinate](v14/compact/section/note.md) agree on all 1,201 blocks at each of three resolutions. The [four subsequent deductions](v14/compact/continuation.md) have been recomputed by two programs on 2,647 production rows.
+
+See [scope and reproduction](v14/README.md). The estimates are unrefereed. The comparison does not establish worldwide priority or the infinitude of twin primes.
+
 ## Version 13 · 27 December 2026
 
 [Research preprint and code](v13/) · [PDF](v13/paper.pdf) · [Source and verification archive](v13/reproduction.zip) · [Argument](v13/main.md)

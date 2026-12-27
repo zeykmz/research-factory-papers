@@ -73,9 +73,9 @@
     },
     {
       "slug": "twin-prime-bounds",
-      "version": "v13",
-      "title": "A sharper upper bound for twin primes from disjoint cells and product moments",
-      "path": "papers/twin-prime-bounds/v13",
+      "version": "v14",
+      "title": "A seven-factor sieve estimate for twin primes",
+      "path": "papers/twin-prime-bounds/v14",
       "status": "PUBLIC_PREPRINT",
       "submission_status": "RESEARCH_DRAFT",
       "journal_submission": "NOT_SUBMITTED",

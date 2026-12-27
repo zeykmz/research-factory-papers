@@ -1,0 +1,16 @@
+Slice, volume, mean, variance, third central moment 4 1 1/6 1/4 3/80 1/160
+Slice, volume, mean, variance, third central moment 4 2 2/3 1/2 3/40 0
+Slice, volume, mean, variance, third central moment 4 3 1/6 3/4 3/80 -1/160
+Slice, volume, mean, variance, third central moment 5 1 1/24 1/5 2/75 4/875
+Slice, volume, mean, variance, third central moment 5 2 11/24 2/5 58/825 72/9625
+Slice, volume, mean, variance, third central moment 5 3 11/24 3/5 58/825 -72/9625
+Slice, volume, mean, variance, third central moment 5 4 1/24 4/5 2/75 -4/875
+B C boundary mass start 3049112845227181922 52447736819282454 1 93766215481725695 3195326797528190072
+depth N rows old new 4 4800 570 1327152223631824986802 1327557742168355662538
+depth N rows old new 5 2000 665 1284737149777327327725 1286496705153646247387
+depth N rows old new 6 1000 701 347779749505215541185 349396229132623231818
+depth N rows old new 7 800 711 97422067386082654936 98097659844882467931
+previous whole deduction and endpoint 30570911903004505 3164755885625185567
+whole deduction and endpoint 30615483362995076 3164711314165194996
+Third integral at 1000, 20000, 60000 50514628463633826 49915822729226402 49914180035651916
+Stand-alone estimate 3162177757381564458
