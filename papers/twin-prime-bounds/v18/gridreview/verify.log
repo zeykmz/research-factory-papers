@@ -1,0 +1,19 @@
+Production witness 785 442 406 353 parent >= 599198/25 new masks <= 599112/25 conditional surplus 0, reserve 1215902977632
+Mesh, ordered projections, distinct, repeated 4800 737280 737280 0
+Mesh, ordered projections, distinct, repeated 2000 92574 57674 34900
+Mesh, ordered projections, distinct, repeated 1000 27552 8620 18932
+Mesh, ordered projections, distinct, repeated 800 3490 3490 0
+Mesh, ordered projections, distinct, repeated 1600 27552 27552 0
+Mesh, ordered projections, distinct, repeated 600 11558 2172 9386
+Historical excess withdrawal, kept intact 6905292246559/300000
+grid4.txt rows, eligible change, excluded change 570 34309258906126967 257808689617969
+grid5.txt rows, eligible change, excluded change 665 268596087559956702 1543159435473012
+grid6.txt rows, eligible change, excluded change 701 675277366050294336 4130841763180363
+grid7.txt rows, eligible change, excluded change 711 518248139636601031 1616024146364733
+short5.txt rows, eligible change, excluded change 189 71426986659833 0
+short6.txt rows, eligible change, excluded change 249 6318302967105381 0
+short7.txt rows, eligible change, excluded change 348 78502533924124324 0
+Joint numerators old, new 133238150553062137016 134819473669093005590
+Overpayment if overlap ignored 75478340346
+Extended and separate decreases 15813231160309 15039786861876
+PASS

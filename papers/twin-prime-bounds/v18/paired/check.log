@@ -1,0 +1,11 @@
+test 4 {'total': 16364, 'quadratic_extra': 16364, 'log_extra': 16329, 'fixed_loss': 0, 'pair_table': 2567, 'enhanced_pairs': 2567}
+test 5 {'total': 37684, 'quadratic_extra': 37684, 'log_extra': 37513, 'fixed_loss': 0, 'pair_table': 9021, 'enhanced_pairs': 9021}
+test 6 {'total': 18506, 'quadratic_extra': 18506, 'log_extra': 18491, 'fixed_loss': 0, 'pair_table': 7543, 'enhanced_pairs': 7543}
+test 7 {'total': 3464, 'quadratic_extra': 3464, 'log_extra': 3463, 'fixed_loss': 0, 'pair_table': 2395, 'enhanced_pairs': 2395}
+test total {'total': 76018, 'quadratic_extra': 76018, 'log_extra': 75796, 'fixed_loss': 0, 'pair_table': 21526, 'enhanced_pairs': 21526}
+small 4 {}
+small 5 {'total': 102, 'quadratic_extra': 102, 'log_extra': 94, 'fixed_loss': 0, 'pair_table': 102, 'enhanced_pairs': 102}
+small 6 {'total': 861, 'quadratic_extra': 853, 'log_extra': 698, 'fixed_loss': 0, 'pair_table': 861, 'enhanced_pairs': 861}
+small 7 {'total': 597, 'quadratic_extra': 569, 'log_extra': 485, 'fixed_loss': 0, 'pair_table': 553, 'enhanced_pairs': 553}
+small total {'total': 1560, 'quadratic_extra': 1524, 'log_extra': 1277, 'fixed_loss': 0, 'pair_table': 1516, 'enhanced_pairs': 1516}
+PASS

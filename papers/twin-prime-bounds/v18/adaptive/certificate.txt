@@ -1,0 +1,26 @@
+weight heights 81350 34083 9164 0 deficit 9164
+short-tail cover 0 3150
+designated label 4 group 3 joint 0 cover 3080 6210
+designated label 1 group 3 joint 1 cover 5850 8960
+designated label 2 group 1 joint 1 cover 6985 10095
+designated label 1 group 2 joint 1 cover 7735 10865
+designated label 3 group 1 joint 1 cover 9685 12795
+designated label 1 group 1 joint 0 cover 11655 14785
+designated label 4 group 1 joint 1 cover 14425 17535
+final excess 2625
+subset 1 obstruction length 2 min overflow 50
+subset 2 obstruction length 2 min overflow 1066
+subset 3 obstruction length 2 min overflow 2010
+subset 4 obstruction length 6 min overflow 216
+subset 12 obstruction length 0 min overflow 996
+subset 13 obstruction length 0 min overflow 3696
+subset 14 obstruction length 0 min overflow 8436
+subset 23 obstruction length 0 min overflow 13916
+subset 24 obstruction length 0 min overflow 18656
+subset 34 obstruction length 0 min overflow 21356
+subset 123 obstruction length 0 min overflow 28706
+subset 124 obstruction length 0 min overflow 33446
+subset 134 obstruction length 0 min overflow 36146
+subset 234 obstruction length 0 min overflow 46366
+infeasible subsets 14 assignments checked 2298
+local one-step gain over fixed-subset rule exceeds 2291/69522857666015625000

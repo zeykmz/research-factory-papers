@@ -73,9 +73,9 @@
     },
     {
       "slug": "twin-prime-bounds",
-      "version": "v17",
-      "title": "Twin primes with a refined product estimate and a four-step alternative",
-      "path": "papers/twin-prime-bounds/v17",
+      "version": "v18",
+      "title": "Adaptive sieve assignments in an upper bound for twin primes",
+      "path": "papers/twin-prime-bounds/v18",
       "status": "PUBLIC_PREPRINT",
       "submission_status": "RESEARCH_DRAFT",
       "journal_submission": "NOT_SUBMITTED",

@@ -1,0 +1,10 @@
+Ordinary row upper bound 82656/15625
+Depth, denominator, positive and negative score bits with final K^2 4 4800 89 90
+Short excess and row upper bound 4 50/3 2202927104/3662109375
+Depth, denominator, positive and negative score bits with final K^2 5 2000 97 100
+Short excess and row upper bound 5 250/3 6908379398144/2288818359375
+Depth, denominator, positive and negative score bits with final K^2 6 1000 105 109
+Short excess and row upper bound 6 150 43329355585159168/11920928955078125
+Depth, denominator, positive and negative score bits with final K^2 7 800 114 120
+Short excess and row upper bound 7 350 475583006902707027968/111758708953857421875
+PASS

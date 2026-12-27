@@ -1,0 +1,7 @@
+Exact match against a second table
+sha256 8552e8ebe14b554896a4831de78826923aee00b8bccd142a7a5f37b5c7e26524
+Length, rows, profiles, old, new, difference 4 390 1567829 330061483622115 330116601726606 55118104491
+Length, rows, profiles, old, new, difference 5 320 7083081 21503580428289 21504057166041 476737752
+Rows with a strict increase 491
+v17 with only the mixed price replaced, decrement and endpoint 55594842243 3156040536084399991
+PASS

@@ -1,0 +1,14 @@
+terminal pairing, exact and invalid 80 90
+paired mass, valid price, true upper, duplicate price 21 5078813/216216 43635263/1250000
+wall, invalid upper, true lower, valid upper 384706333820163451/110120395806301224960000 6927434630379717912221/1978565896624361473793064960 22091218176103891070655451/6308771156968399471965634560000
+ordinary 4 {'cap_lower': 9783, 'larger': 10136, 'omitted': 61, 'pair_gt_mean': 3202, 'pair_positive': 9783, 'positive': 10840, 'split_better': 8682, 'surplus': 9783, 'terminal_tie': 353}
+ordinary 5 {'cap_lower': 25724, 'larger': 26051, 'omitted': 16, 'pair_gt_mean': 13764, 'pair_positive': 25724, 'positive': 32277, 'split_better': 24665, 'surplus': 25724, 'terminal_tie': 327}
+ordinary 6 {'cap_lower': 15214, 'larger': 15819, 'omitted': 8, 'pair_gt_mean': 11922, 'pair_positive': 15214, 'positive': 20375, 'split_better': 15192, 'surplus': 15214, 'terminal_tie': 605}
+ordinary 7 {'cap_lower': 3199, 'larger': 3201, 'omitted': 0, 'pair_gt_mean': 2934, 'pair_positive': 3199, 'positive': 7956, 'split_better': 3199, 'surplus': 3199, 'terminal_tie': 2}
+weighted full, eligible, omitted at denominator 100000 7952107657029280570 7927093573939735482 25014083089545088
+short 4 {}
+short 5 {'cap_lower': 102, 'larger': 102, 'omitted': 0, 'pair_gt_mean': 102, 'pair_positive': 102, 'positive': 161, 'split_better': 102, 'surplus': 102}
+short 6 {'cap_lower': 861, 'larger': 861, 'omitted': 0, 'pair_gt_mean': 861, 'pair_positive': 861, 'positive': 1019, 'split_better': 861, 'surplus': 861}
+short 7 {'cap_lower': 597, 'larger': 597, 'omitted': 0, 'pair_gt_mean': 597, 'pair_positive': 597, 'positive': 669, 'split_better': 597, 'surplus': 597}
+weighted full, eligible, omitted at denominator 100000 174545295742104 174545295742104 0
+PASS

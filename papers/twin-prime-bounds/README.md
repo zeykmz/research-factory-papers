@@ -1,5 +1,13 @@
 # Verification of the twin-prime bounds
 
+## Version 18 · 27 December 2026
+
+[Research preprint and code](v18/) · [PDF](v18/paper.pdf) · [Source and verification archive](v18/reproduction.zip) · [Argument](v18/main.md)
+
+The extended upper estimate is **3.156024453624991470**. A shorter route gives **3.159348665813577339**. We allow [the label subset to depend on separated sieve-tail boxes](v18/adaptive/adaptive.md), compare [complete product estimates](v18/join/proof.md) on each section and use [reflected pairs](v18/paired/argument.md) in the density calculation. [Reproduction and scope](v18/README.md) describes the common analytic assumptions. Neither infinitude nor worldwide priority is established.
+
+**Erratum for version 17.** In the witness of [the continuation note](v17/prices/robust.md), index 280 has weight 3537. The value 1607 belongs to index 281. The [corrected example](v18/erratum.log) preserves the endpoint comparisons. The production computations read the original table and require no change.
+
 ## Version 17 · 27 December 2026
 
 [Research preprint and code](v17/) · [PDF](v17/paper.pdf) · [Source and verification archive](v17/reproduction.zip) · [Argument](v17/main.md)

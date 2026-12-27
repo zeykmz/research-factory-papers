@@ -1,0 +1,9 @@
+Byte-exact row comparison 710 05f0e24add3a68d9a0633d6a56220616dfd682dd3ec16155230357077c76b0c5
+Profiles, original region, updated region, terminal, joint 8650910 351565064050404 351620658892647 27779847309803 379669734450662
+Regional change, recaptured saving, carry, net 55594842243 269224933042 3315170 324823090455
+Section count with a strictly larger price 1537346
+With the independently checked grid difference 15813231160309 3156024453624991470
+Adjusted v17 example (120, 245, 280, 354) [90836, 36977, 3537, 0] 3537 349358614 1874976702 37176
+Winning chord control (134, 236, 276, 353) L,G,safe,new 17443989672 70506295 38444834 17482434506
+Independent trace checks {'rates': 9369, 'fused': 9369, 'need_safe': 4689, 'protected_chord': 1988, 'updated_region': 107, 'positive_price_increase': 2016}
+PASS
