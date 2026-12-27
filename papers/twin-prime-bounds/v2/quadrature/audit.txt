@@ -1,0 +1,2 @@
+2000 decimal comparisons passed
+378 first ties, 587 last ties, 87 triple ties

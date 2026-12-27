@@ -1,0 +1,1 @@
+reflected depth 7 grid 800 min 16 gain * 10^18 >= 579852634135676

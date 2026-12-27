@@ -1,5 +1,17 @@
 # Verification of the twin-prime bounds
 
+## Version 2 · 27 December 2026
+
+[Research preprint and code](v2/) · [PDF](v2/paper.pdf) · [Source and verification archive](v2/reproduction.zip) · [Final arithmetic](v2/main.md)
+
+The new directed enclosure is **3.164762200427594469** in units of the Hardy–Littlewood main term. This lowers the direct v1 endpoint by 0.009575894229101846. The calculation uses new outer bins, two more Buchstab terms and an internal bound for switched products.
+
+The two section programs agree on 7,786,532 contributing sorted cells and both aggregate credits at each factor count. A separate polynomial interpolation reproduces the exact switched mass. The independent coarse implementation matches the four gain numerators at grid 200. A decimal diagnostic checked 2,000 quadrature cells. These are internal checks. The paper still requires mathematical review and makes no claim to worldwide priority or to a proof of infinitely many twin primes.
+
+Run `python3 -B verify.py` in v2 to check the hashes and recompute the final bound from the stored data. Add `--checks` for the small independent replays or `--full` for the production grids. See the [prerequisites](v2/README.md).
+
+## Version 1 · Original verification record
+
 [Research preprint and code](v1/) · [Pinned PDF](https://github.com/zeykmz/research-factory-papers/blob/3e328a87773d2c1d38c4d10e55e6150c102d07ae/papers/twin-prime-bounds/v1/paper.pdf) · [Verification package](https://github.com/zeykmz/research-factory-papers/blob/3e328a87773d2c1d38c4d10e55e6150c102d07ae/papers/twin-prime-bounds/v1/reproduction.zip)
 
 **27 December 2026.** This note records local checks of the [v1 source tree](https://github.com/zeykmz/research-factory-papers/tree/3e328a87773d2c1d38c4d10e55e6150c102d07ae/papers/twin-prime-bounds/v1). Independent implementations here are programs written and run within the same research project. This is a computational record, with no external referee or formal proof implied.

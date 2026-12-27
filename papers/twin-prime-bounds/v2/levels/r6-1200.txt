@@ -1,0 +1,1 @@
+reflected depth 6 grid 1200 min 24 gain * 10^18 >= 2833594108899603
